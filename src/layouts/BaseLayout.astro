@@ -10,19 +10,21 @@ interface Props {
   title: string;
   description: string;
   path?: string;
+  pageImage?: { src: string; alt: string };
+  pageEntity?: Record<string, unknown> | null;
   /** 隐私政策、条款、Cookie 设置等页面对旅客无搜索价值，设为 true 阻止收录 */
   noindex?: boolean;
 }
 
-const { title, description, path = '', noindex = false } = Astro.props;
+const { title, description, path = '', noindex = false, pageImage, pageEntity } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const htmlLang = htmlLangAttr(lang);
 const alts = buildAlternates(path);
 const canonical = alts[lang] ?? alts.zh;
 const { messages } = getI18n(Astro.url);
 
-const heroImageUrl = `${siteConfig.baseUrl}${attraction.heroImage}`;
-const heroImageAlt = `${attraction.fullName} - Main view in ${attraction.city}, ${attraction.country}`;
+const heroImageUrl = `${siteConfig.baseUrl}${pageImage?.src ?? attraction.heroImage}`;
+const heroImageAlt = pageImage?.alt ?? `${attraction.fullName} - Main view in ${attraction.city}, ${attraction.country}`;
 const localName = attraction.localNames[lang as keyof typeof attraction.localNames] ?? attraction.fullName;
 
 const jsonLd = {
@@ -137,8 +139,8 @@ const jsonLd = {
       .map(([, value]) => <meta property="og:locale:alternate" content={value} />)}
     <meta property="og:image" content={heroImageUrl} />
     <meta property="og:image:alt" content={heroImageAlt} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    {!pageImage && <meta property="og:image:width" content="1200" />}
+    {!pageImage && <meta property="og:image:height" content="630" />}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
@@ -168,8 +170,8 @@ const jsonLd = {
       gtag('config', 'G-HXM22WWPKP');
     </script>
 
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>
+    {pageEntity !== null && <script type="application/ld+json" is:inline set:html={JSON.stringify(pageEntity ?? jsonLd)}></script>}
+    {pageEntity === undefined && <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>}
 
     <script is:inline>
       (function () {

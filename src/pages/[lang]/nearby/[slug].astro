@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { languagesList } from '../../../i18n/ui';
+import { nearbyLabels, places } from '../../../data/nearby';
+
+export function getStaticPaths() {
+  return languagesList.flatMap((lang) =>
+    places.map((place) => ({ params: { lang, slug: place.slug }, props: { place } })),
+  );
+}
+
+const { lang, slug } = Astro.params;
+const { place } = Astro.props;
+const labels = nearbyLabels[lang];
+const copy = place.copy[lang];
+const path = `nearby/${slug}`;
+const image = { src: `/nearby/${slug}.jpg`, alt: copy.name };
+const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.mapQuery)}`;
+const url = new URL(`/${lang}/${path}/`, Astro.site).href;
+const entity = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  '@id': `${url}#attraction`,
+  name: copy.name,
+  description: copy.intro,
+  url,
+  image: new URL(image.src, Astro.site).href,
+  address: { '@type': 'PostalAddress', streetAddress: place.address, addressCountry: 'KR' },
+  hasMap: map,
+};
+const answers = [copy.hours, copy.fee, copy.transport, copy.photo, copy.stay];
+---
+
+<BaseLayout title={`${copy.name} | ${labels.title}`} description={copy.intro} path={path} pageEntity={entity} pageImage={image}>
+  <article class="mx-auto max-w-4xl px-4 py-8 leading-relaxed sm:py-12">
+    <a href={`/${lang}/nearby/`} class="underline underline-offset-4">{labels.title}</a>
+    <h1 class="mt-4 font-display text-3xl font-bold sm:text-5xl">{copy.name}</h1>
+    <p class="mt-3 text-lg">{copy.intro}</p>
+    <p class="mt-3">{copy.hours}</p>
+    <a class="mt-3 inline-block underline underline-offset-4" href={map}>{labels.map}</a>
+    <figure class="mt-6">
+      <img class="aspect-[3/2] w-full rounded-xl object-cover" src={image.src} alt={image.alt} fetchpriority="high" />
+      <figcaption class="mt-2 text-sm"><a class="underline" href={place.source}>{labels.source}</a></figcaption>
+    </figure>
+    <section class="mt-8 rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5">
+      <h2 class="font-display text-2xl font-semibold">{labels.facts}</h2>
+      <dl class="mt-3 grid gap-x-5 gap-y-2 sm:grid-cols-[max-content_1fr]">
+        <dt class="font-medium">{labels.map}</dt><dd>{place.address}</dd>
+        <dt class="font-medium">{labels.hours}</dt><dd>{copy.hours}</dd>
+        <dt class="font-medium">{labels.fee}</dt><dd>{copy.fee}</dd>
+        <dt class="font-medium">{labels.contact}</dt><dd><a class="underline" href={`tel:${place.phone}`}>{place.phone}</a></dd>
+      </dl>
+    </section>
+    {[
+      [labels.advice, copy.advice],
+      [labels.features, copy.features],
+      [labels.about, copy.about],
+      [labels.transport, copy.transport],
+    ].map(([heading, body]) => (
+      <section class="mt-8">
+        <h2 class="font-display text-2xl font-semibold">{heading}</h2>
+        <p class="mt-2">{body}</p>
+      </section>
+    ))}
+    <section class="mt-8">
+      <h2 class="font-display text-2xl font-semibold">{labels.route}</h2>
+      <ol class="mt-2 list-decimal space-y-1 pl-6">
+        {copy.route.map((step) => <li>{step}</li>)}
+      </ol>
+    </section>
+    {[
+      [labels.tips, copy.tips],
+      [labels.photo, copy.photo],
+      [labels.stay, copy.stay],
+    ].map(([heading, body]) => (
+      <section class="mt-8">
+        <h2 class="font-display text-2xl font-semibold">{heading}</h2>
+        <p class="mt-2">{body}</p>
+      </section>
+    ))}
+    <section class="mt-8">
+      <h2 class="font-display text-2xl font-semibold">{labels.faq}</h2>
+      {labels.questions.map((question, index) => (
+        <details class="mt-3 rounded-lg border border-[var(--border-color)] p-3">
+          <summary class="cursor-pointer font-medium">{question}</summary>
+          <p class="mt-2">{answers[index]}</p>
+        </details>
+      ))}
+    </section>
+    <section class="mt-8">
+      <h2 class="font-display text-2xl font-semibold">{labels.map}</h2>
+      <a class="mt-2 inline-block underline underline-offset-4" href={map}>{place.address}</a>
+    </section>
+    <nav class="mt-10 border-t border-[var(--border-color)] pt-5" aria-label={labels.title}>
+      <h2 class="font-display text-2xl font-semibold"><a class="underline" href={`/${lang}/nearby/`}>{labels.title}</a></h2>
+      <ul class="mt-3 space-y-2">
+        {places.filter((other) => other.slug !== slug).map((other) => (
+          <li><a class="underline" href={`/${lang}/nearby/${other.slug}/`}>{other.copy[lang].name}</a></li>
+        ))}
+      </ul>
+    </nav>
+  </article>
+</BaseLayout>
