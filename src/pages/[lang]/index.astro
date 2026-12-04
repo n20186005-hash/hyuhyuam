@@ -28,12 +28,17 @@ import Downloads from '../../components/Downloads.astro';
 import FAQ from '../../components/FAQ.astro';
 import SourcesSection from '../../components/SourcesSection.astro';
 import { getI18n, languagesList } from '../../i18n/ui';
+import { nearbyLabels, places } from '../../data/nearby';
+import { nearbyUi } from '../../data/nearby-ui';
 
 export function getStaticPaths() {
   return languagesList.map((lang) => ({ params: { lang } }));
 }
 
 const { messages } = getI18n(Astro.url);
+const { lang } = Astro.params;
+const nearby = nearbyLabels[lang];
+const localPlaces = places.slice(0, 3);
 const faq = messages.faq;
 const faqLd = (() => {
   const categories = faq?.categories ?? [];
@@ -80,5 +85,18 @@ const faqLd = (() => {
   <FeaturedQuotes />
   <Reviews />
   <VisitorResponsibility />
+  <section id="nearby" class="mx-auto max-w-6xl scroll-mt-24 px-4 py-12">
+    <h2 class="font-display text-3xl font-semibold">{nearby.title}</h2>
+    <p class="mt-3 max-w-2xl">{nearby.intro}</p>
+    <ul class="mt-5 grid gap-3 sm:grid-cols-3">
+      {localPlaces.map(({ slug, copy }) => (
+        <li class="rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-4">
+          <a class="font-semibold underline underline-offset-4" href={`/${lang}/nearby/${slug}/`}>{copy[lang].name}</a>
+          <p class="mt-2">{copy[lang].intro}</p>
+        </li>
+      ))}
+    </ul>
+    <a class="mt-5 inline-block font-semibold underline underline-offset-4" href={`/${lang}/nearby/`}>{nearbyUi[lang].all}</a>
+  </section>
   <SourcesSection />
 </BaseLayout>

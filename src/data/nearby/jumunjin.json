@@ -1,0 +1,611 @@
+[
+  {
+    "slug": "jumunjin-fish-market",
+    "mapQuery": "주문진수산시장 강릉 주문진읍 시장길 38",
+    "address": "강원특별자치도 강릉시 주문진읍 시장길 38",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=90550",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/90/1162090_image2_1.jpg",
+    "phone": "+82-33-661-7302",
+    "copy": {
+      "ko": {
+        "name": "주문진수산시장",
+        "intro": "어선이 드나드는 주문진항 옆에서 동해산 수산물과 건어물, 회를 한 번에 살펴보세요.",
+        "hours": "한국관광공사 안내 기준 평일 07:00–22:00입니다. 주말 및 개별 점포 영업시간은 점포에 문의하세요.",
+        "fee": "구경은 무료이며 수산물과 상차림은 주문 전에 각각 가격을 확인하세요.",
+        "advice": "항구와 시장을 함께 둘러볼 땐 시장 입구를 먼저 찾아 두세요. 식사 전에 활어 코너와 건어물 코너를 한 바퀴 돌면 가격과 물건을 비교하기 좋습니다.",
+        "features": "활어를 파는 상인, 건어물 가판, 회를 먹을 수 있는 공간이 모여 있습니다. 오징어와 고등어 등 계절에 따라 달라지는 품목을 살펴보세요.",
+        "about": "1936년 문을 연 시장은 오징어잡이 배가 드나드는 주문진항 옆에서 성장했습니다. 시장 골목의 건어물과 회 코너를 함께 보면 동해안 항구의 식문화를 느낄 수 있습니다.",
+        "transport": "휴휴암에서 남쪽 주문진읍으로 가서 시장길 38을 찍으세요. 한국관광공사 안내에는 주차장이 표시됩니다.",
+        "tips": "물기 있는 바닥에서는 미끄럼에 주의하고 시장 통로에서 배달 카트가 지나갈 공간을 남겨 주세요.",
+        "photo": "시장 입구 간판이나 상인에게 양해를 구한 뒤 수산물 진열대를 촬영하세요. 항구 전망은 작업 구역 밖에서 담습니다.",
+        "stay": "시장 식사와 저녁 산책을 한 번에 즐기려면 주문진항 인근에 묵으세요. 해변 접근이 우선이라면 주문진해변 쪽을 살펴보세요.",
+        "route": [
+          "시장길 입구에서 활어와 선어 좌판을 천천히 돌아봅니다.",
+          "건어물 가판에서 오징어 등 포장 상품과 보관 방법을 확인합니다.",
+          "회 코너에서 식사하거나 항구 보행 구역으로 나와 배가 정박한 모습을 봅니다."
+        ]
+      },
+      "zh": {
+        "name": "注文津水产市场",
+        "intro": "在渔船进出的注文津港旁，逛活鲜摊、干货区和生鱼片餐区，一次看齐东海渔获。",
+        "hours": "韩国观光公社列出的平日营业时间为 07:00–22:00。周末及各摊铺的营业时间可直接向摊商询问。",
+        "fee": "逛市场免费。点餐前分别问清海鲜和餐桌服务的价格。",
+        "advice": "想把渔港和市场排在一起，可以先认准市场入口。用餐前逛一圈活鲜区和干货区，方便比较品类和价格。",
+        "features": "市场里既有鲜鱼和贝类摊点，也有干货摊和生鱼片餐区。留意鱿鱼、鲭鱼等随季节变化的渔获。",
+        "about": "市场于 1936 年开办，依托停靠鱿鱼捕捞船的注文津港发展。把干货街和生鱼片餐区放在一起看，更能体会东海岸渔港的饮食特色。",
+        "transport": "从休休庵南下进入注文津邑，导航至市场路 38 号。韩国观光公社的景点信息列有停车位。",
+        "tips": "湿地面容易滑，市场通道里给运货小车留出空间。",
+        "photo": "可拍市场入口招牌，拍摊位前先征得摊商同意。拍渔港时站在作业区以外。",
+        "stay": "重视逛市场和晚间港边散步，可选注文津港一带。若打算多去沙滩，住宿可选注文津海滩附近。",
+        "route": [
+          "从市场路入口进来，先沿鲜鱼和活鲜摊位慢走一圈。",
+          "到干货区看看鱿鱼等可打包的商品，顺便问清保存方法。",
+          "在生鱼片餐区用餐，或从市场出来到港边公共步行区看停泊的渔船。"
+        ]
+      },
+      "en": {
+        "name": "Jumunjin Fish Market",
+        "intro": "Browse fresh East Sea catch, dried seafood and sliced raw fish beside the working harbor of Jumunjin.",
+        "hours": "VisitKorea lists weekday hours of 07:00–22:00. Ask vendors about weekends and individual stall hours.",
+        "fee": "The market is free to browse. Ask for seafood and table-service prices separately before ordering.",
+        "advice": "Locate the market entrance first if you are combining it with a harbor walk. Compare the live seafood and dried goods before choosing where to eat.",
+        "features": "Fresh seafood stalls, dried goods and raw-fish dining counters share the market. Watch for seasonal changes in catches such as squid and mackerel.",
+        "about": "The market opened in 1936 and grew alongside Jumunjin Port, where squid boats dock. Its dried-seafood vendors and sliced-fish counters offer two different views of the East Sea fishing economy.",
+        "transport": "From Hyuhyuam, head south into Jumunjin and navigate to 38 Sijang-gil. VisitKorea lists parking.",
+        "tips": "Take care on wet floors and leave room for delivery carts in market aisles.",
+        "photo": "Photograph the entrance sign or ask a vendor before photographing a seafood display. Shoot the harbor from outside working zones.",
+        "stay": "Stay near Jumunjin Port for market meals and an evening harborside walk. Look near Jumunjin Beach if you want easier access to the sand.",
+        "route": [
+          "Enter from Sijang-gil and walk past the live and fresh seafood stalls.",
+          "Browse portable dried goods such as squid and ask how to store them.",
+          "Eat in the raw-fish section or step out to the harbor's public walkway to see the fishing boats."
+        ]
+      },
+      "ja": {
+        "name": "注文津水産市場",
+        "intro": "漁船が出入りする注文津港の隣で、東海の鮮魚、干物、刺身を一度に見て回れます。",
+        "hours": "韓国観光公社の案内では平日07:00〜22:00。週末や店舗ごとの営業時間は各店にご確認ください。",
+        "fee": "市場の見学は無料です。注文前に魚介代と席・調理代をそれぞれ確認しましょう。",
+        "advice": "港も歩くなら、まず市場の入口を確認しておきましょう。食事の前に活魚と干物の売り場を回ると品ぞろえや値段を比べられます。",
+        "features": "鮮魚の屋台と干物店、刺身を食べられる区画が集まっています。イカやサバなど季節ごとに変わる魚介に注目してください。",
+        "about": "1936年に開設された市場は、イカ漁船が停泊する注文津港とともに発展しました。干物売り場と刺身の店を見比べると、東海岸の港の食文化が伝わります。",
+        "transport": "休休庵から南の注文津邑へ進み、市場キル38へ。韓国観光公社は駐車場ありと案内しています。",
+        "tips": "床がぬれている場所では足元に気をつけ、通路では荷運びの台車が通れる幅を空けてください。",
+        "photo": "入口の看板を撮るか、店には断ってから魚介の陳列を撮影しましょう。港は作業区域の外から撮ります。",
+        "stay": "市場の食事と夕方の港歩きを楽しむなら注文津港周辺へ。砂浜に行きやすい宿なら注文津海岸周辺を探せます。",
+        "route": [
+          "市場キル側から入り、活魚と鮮魚の屋台をゆっくり見ます。",
+          "干物売り場でイカなどの持ち帰り品を見て、保存方法を聞きます。",
+          "刺身の店で食事するか、港の一般歩道に出て漁船を眺めます。"
+        ]
+      }
+    },
+    "group": 4
+  },
+  {
+    "slug": "jumunjin-beach",
+    "mapQuery": "주문진해변 강릉 주문진북로 210",
+    "address": "강원특별자치도 강릉시 주문진읍 주문북로 210",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110970",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/90/2938890_image2_1.bmp",
+    "phone": "+82-33-640-5422",
+    "copy": {
+      "ko": {
+        "name": "주문진해변",
+        "intro": "강릉 북쪽 끝에서 완만한 모래사장과 소나무 그늘을 번갈아 즐기는 가족 해변입니다.",
+        "hours": "한국관광공사 기준 06:00–24:00, 수영 안내 시간은 06:00–18:00입니다. 입수는 현장 운영 공지를 따르세요.",
+        "fee": "해변 입장은 무료입니다. 캠핑이나 파라솔·튜브 대여는 이용 전에 요금을 확인하세요.",
+        "advice": "아이와 함께라면 먼저 구조 안내 표지와 그늘 위치를 확인하세요. 산책 위주라면 소나무 쪽으로 들어오고 나가는 동선을 잡아 보세요.",
+        "features": "얕은 물가 뒤로 소나무 숲이 이어집니다. 숲에는 운동 공간이 있으며 해변 쪽에는 샤워장과 대여 시설이 안내됩니다.",
+        "about": "북부 강릉의 휴양 해변으로 모래사장, 숲, 캠핑장과 가족 숙소를 한곳에서 이용하기 좋습니다.",
+        "transport": "휴휴암에서 남쪽으로 주문진읍 주문북로 210을 찾아가세요. 주차장이 마련되어 있습니다.",
+        "tips": "수심이 얕아도 입수 가능 여부는 당일 파도와 운영 표지에 따릅니다. 어린이는 어른과 함께 물가에 가까이 가세요.",
+        "photo": "소나무 가장자리에서 나무 줄기 사이로 모래사장과 바다를 함께 담으세요.",
+        "stay": "이른 해변 산책이나 아이와의 물놀이가 우선이면 해변 인근 가족 숙소를, 항구 식당이 중요하면 시장 쪽을 살펴보세요.",
+        "route": [
+          "해변 입구에서 당일 수영 구역과 운영 안내를 확인합니다.",
+          "모래사장을 따라 걸으며 파도와 완만한 해변을 봅니다.",
+          "소나무 숲으로 돌아와 그늘에서 쉬고 운동 공간이나 캠핑장 입구를 확인합니다."
+        ]
+      },
+      "zh": {
+        "name": "注文津海滩",
+        "intro": "到江陵最北端的海滩，在平缓沙岸和松树林荫之间散步歇脚。",
+        "hours": "韩国观光公社公布的开放时间为 06:00–24:00，列出的游泳时段为 06:00–18:00。是否可以下水以现场公告为准。",
+        "fee": "进入海滩免费。露营、租阳伞或泳圈前可先询价。",
+        "advice": "带孩子来先确认救生告示和遮阴位置。想专程散步，可以从松林边进出，往返都能休息。",
+        "features": "浅水沙滩后方连着松树林。林内有健身空间，沙滩一侧有淋浴和租赁设施。",
+        "about": "这片位于江陵北部的度假海滩把沙岸、松林、营地和家庭住宿集中在同一区域。",
+        "transport": "从休休庵往南，导航至注文津邑注文北路 210 号。海滩设有停车区。",
+        "tips": "水浅也要按当日海况与告示决定是否下水。孩子到水边应有成人陪同。",
+        "photo": "从松林边沿取景，用树干框住沙滩和海面。",
+        "stay": "以清晨散步或亲子戏水为主，可以选海滩附近的家庭住宿。更重视港边餐饮则住市场一带。",
+        "route": [
+          "在入口读当天公告，确认开放的游泳区。",
+          "沿沙滩散步，看看这里平缓的岸坡和近岸海浪。",
+          "回到松林歇脚，继续看看健身区或营地入口。"
+        ]
+      },
+      "en": {
+        "name": "Jumunjin Beach",
+        "intro": "Alternate between a gently sloping sandy shore and pine shade at Gangneung’s northernmost beach.",
+        "hours": "VisitKorea lists 06:00–24:00 and swimming hours of 06:00–18:00. Follow posted guidance on whether water entry is permitted that day.",
+        "fee": "Beach access is free. Ask about campsite and parasol or inner-tube rental prices before using them.",
+        "advice": "With children, first look for lifeguard signage and shade. For a walking visit, use the edge of the pine grove on your way in and out.",
+        "features": "A pine grove borders the shallow shore. The grove offers a fitness area, and the beach listing includes showers and rentals.",
+        "about": "This northern Gangneung summer destination brings a sandy beach, pine grove, campsite and family lodging together in one area.",
+        "transport": "Head south from Hyuhyuam and navigate to 210 Jumunbuk-ro in Jumunjin. Parking is available.",
+        "tips": "A shallow shore still requires checking sea conditions and posted swim rules. Keep children with an adult at the waterline.",
+        "photo": "From the grove edge, use the pine trunks to frame both the sand and the sea.",
+        "stay": "Choose family lodging near the beach for early walks or swimming with children. Stay near the market if harbor dining is your priority.",
+        "route": [
+          "Check the day's notices and swimming boundaries at the beach entrance.",
+          "Follow the sandy shore to see the gentle slope and waves.",
+          "Return through the pines for shade and look for the fitness area or campsite entrance."
+        ]
+      },
+      "ja": {
+        "name": "注文津海岸",
+        "intro": "江陵の北端で、ゆるやかな砂浜と松林の木陰を行き来できる家族向けの海岸です。",
+        "hours": "韓国観光公社の案内は06:00〜24:00、遊泳時間は06:00〜18:00です。入水の可否は当日の掲示をご確認ください。",
+        "fee": "海岸への入場は無料。キャンプ場やパラソル・浮き輪レンタルの料金は利用前に確認しましょう。",
+        "advice": "子連れなら救護の案内板と木陰を先に確認しましょう。散歩が中心なら、行き帰りに松林沿いを通ると休憩が取りやすくなります。",
+        "features": "遠浅の砂浜の背後に松林が続きます。林には運動スペースがあり、海岸にはシャワーやレンタル設備の案内があります。",
+        "about": "江陵北部の行楽地で、砂浜と松林、キャンプ場や家族向け宿泊施設が同じ一帯にあります。",
+        "transport": "休休庵から南へ向かい、注文津邑の注文北路210を目指します。駐車場があります。",
+        "tips": "遠浅でも入水は海況と掲示に従ってください。子どもが水際に近づくときは大人が付き添いましょう。",
+        "photo": "松林の縁から木の幹を額縁に見立て、砂浜と海を一枚に収めます。",
+        "stay": "早朝の散歩や子どもの水遊びを優先するなら海岸近くの家族向け宿へ。港で食事を楽しむなら市場周辺も便利です。",
+        "route": [
+          "入口で当日の案内と遊泳区域を確認します。",
+          "砂浜を歩いて、なだらかな岸と波の様子を見ます。",
+          "松林に戻って休憩し、運動広場やキャンプ場の入口を見て回ります。"
+        ]
+      }
+    },
+    "operator": {
+      "ko": "강릉시는 관할 읍·면 및 해수욕장 운영위원회와 함께 여름철 해수욕장 운영과 안전 관리를 맡습니다.",
+      "zh": "江陵市与属地邑、面及海水浴场运营委员会共同负责泳季开放与安全管理。",
+      "en": "Gangneung City coordinates summer bathing operations and safety with the local township and the beach operating committee.",
+      "ja": "江陵市は管轄の邑・面と海水浴場運営委員会と協力し、夏季の営業と安全管理を行います。"
+    },
+    "operatorSource": "https://www.kukinews.com/article/view/kuk202607100137",
+    "group": 4
+  },
+  {
+    "slug": "sacheonjin-beach",
+    "mapQuery": "사천진해변 강릉 진리해변길 111",
+    "address": "강원특별자치도 강릉시 사천면 진리해변길 111",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=188402",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/12/3341412_image2_1.jpg",
+    "phone": "+82-33-640-4414",
+    "copy": {
+      "ko": {
+        "name": "사천진해변",
+        "intro": "사천항 옆 얕은 모래사장을 걸으며 어항과 바다, 카페 거리를 한 번에 둘러보세요.",
+        "hours": "한국관광공사 기준 11–3월 07:00–17:00, 4–10월 06:00–24:00입니다. 수영 안내 시간은 09:00–18:00이며 당일 공지를 따르세요.",
+        "fee": "해변 산책에 별도 입장권 안내는 없습니다. 식당과 카페는 각각 결제하세요.",
+        "advice": "계획에 항구 점심을 넣고 싶다면 해변부터 들러 보세요. 걸어갈 때는 항구 작업 통로 대신 육지 쪽 보행 구간을 이용하세요.",
+        "features": "약 800m 모래사장이 사천항 옆으로 이어지고 해변 길에는 카페가 모여 있습니다.",
+        "about": "사천진리의 해수욕장으로 사천뒷불해수욕장이라고도 부릅니다. 가까운 사천항의 어업 풍경과 카페가 있는 해안 경관이 한 동선에 들어옵니다.",
+        "transport": "휴휴암에서 남쪽 강릉 사천면 진리해변길 111로 오세요. 주차와 화장실이 안내됩니다.",
+        "tips": "물에 들어가는 사람은 해변 운영 시간을 확인하고, 항구 방파제와 하역 구역에는 들어가지 마세요.",
+        "photo": "모래에서 항구 쪽을 향해 찍으면 모래사장, 바다, 항구 시설의 세 요소가 드러납니다.",
+        "stay": "사천진에서 해변과 항구 식사를 도보로 잇거나, 강릉 시내에 숙소를 두고 여러 해변을 묶어 보세요.",
+        "route": [
+          "진리해변길 쪽에서 모래사장으로 접근합니다.",
+          "해변을 따라 걷다가 사천항이 보이는 방향으로 시야를 돌립니다.",
+          "육지 쪽 보행로로 나와 카페 거리 또는 항구의 일반 보행 구역에 들릅니다."
+        ]
+      },
+      "zh": {
+        "name": "沙川津海滩",
+        "intro": "沿沙川港边的浅水沙滩走走，把渔港、海景和咖啡街排在同一趟。",
+        "hours": "韩国观光公社公布开放时间为 11 月至 3 月 07:00–17:00，4 月至 10 月 06:00–24:00。资料列出的游泳时段为 09:00–18:00，仍见当天公告。",
+        "fee": "沙滩散步没有单独购票的安排。餐饮各自付费。",
+        "advice": "打算在渔港吃午饭，可以先逛海滩。沿陆侧步行区前往港区，避开装卸作业通道。",
+        "features": "约 800 米长的沙岸紧邻沙川港，海滨路上有多家咖啡馆。",
+        "about": "这里是沙川津里的海水浴场，又称沙川后滩。邻港的作业景象和有咖啡馆的海岸可在一次散步中看到。",
+        "transport": "从休休庵向南，导航至江陵沙川面津里海边路 111 号。景点信息列有停车区和洗手间。",
+        "tips": "下水先看运营公告，并避开港区防波堤和装卸区域。",
+        "photo": "在沙滩上朝港口取景，可同时拍到沙滩、海面与港区设施。",
+        "stay": "想步行串起沙滩和港边午餐，可以住沙川津。想游览多个海滩，也可住在江陵市区。",
+        "route": [
+          "从津里海边路一侧走到沙滩。",
+          "沿沙岸步行，转向沙川港一侧，看看港湾怎样与沙岸相接。",
+          "回到陆侧步行道，再去咖啡街或渔港的公共步行区。"
+        ]
+      },
+      "en": {
+        "name": "Sacheonjin Beach",
+        "intro": "Walk the shallows beside Sacheon Port and combine the fishing harbor, beach and café strip in one visit.",
+        "hours": "VisitKorea lists 07:00–17:00 from November to March and 06:00–24:00 from April to October. It lists swimming from 09:00–18:00. Follow notices on the day.",
+        "fee": "VisitKorea lists no separate admission for a beach walk. Restaurants and cafés charge separately.",
+        "advice": "Start at the beach if you are planning lunch around the harbor. Walk along inland pedestrian routes and keep away from working quays.",
+        "features": "About 800 meters of sand extend beside Sacheon Port. Cafés line parts of the road behind the shore.",
+        "about": "Also called Sacheon Dwitbul Beach, this is the bathing beach in Sacheonjin-ri next to the fishing port. Harbor activity and a café-lined coast are within the same walking area.",
+        "transport": "Head south from Hyuhyuam to 111 Jillihaebyeon-gil in Sacheon-myeon, Gangneung. Parking and restrooms are listed.",
+        "tips": "For swimming, follow posted beach operations. Keep out of the working quays and harbor breakwaters.",
+        "photo": "Aim toward the harbor from the sand to frame the beach, water and harbor structures together.",
+        "stay": "Stay in Sacheonjin to walk between the sand and harbor meals. Use central Gangneung as a base for several different beaches.",
+        "route": [
+          "Approach the sand from Jillihaebyeon-gil.",
+          "Walk along the beach and turn toward Sacheon Port to see how the sand meets the harbor.",
+          "Use the inland pedestrian route to visit the cafés or the public part of the harbor."
+        ]
+      },
+      "ja": {
+        "name": "沙川津海岸",
+        "intro": "沙川港に隣接する浅い砂浜を歩き、漁港、海景色、カフェ通りを一緒に楽しめます。",
+        "hours": "韓国観光公社の案内では11〜3月07:00〜17:00、4〜10月06:00〜24:00です。遊泳の案内は09:00〜18:00ですが、当日の掲示に従ってください。",
+        "fee": "海岸散策に別途チケットの案内はありません。飲食代は各店舗で支払います。",
+        "advice": "港で昼食をとるなら浜の散歩を先にしましょう。港への移動は荷役通路を避けて陸側の歩道を利用してください。",
+        "features": "約800mの砂浜が沙川港の隣に伸び、浜の後ろの道にはカフェが点在します。",
+        "about": "沙川津里の海水浴場で、沙川トゥィッブル海水浴場とも呼ばれます。漁港の仕事風景とカフェがある海辺を一度に歩けます。",
+        "transport": "休休庵から南へ、江陵市沙川面チルリ海辺キル111へ。駐車場とトイレの案内があります。",
+        "tips": "泳ぐときは現地の案内を確認し、港の防波堤や荷役区域には入らないでください。",
+        "photo": "砂浜から港の方を向き、砂と海面、港の構造物を同じ画面に入れます。",
+        "stay": "海辺と港の食事を徒歩で結ぶなら沙川津周辺へ。いくつかの海岸を訪ねるなら江陵市内を拠点にできます。",
+        "route": [
+          "チルリ海辺キルから砂浜に出ます。",
+          "砂浜を歩き、沙川港の方向を向いて浜と港の位置関係を見ます。",
+          "陸側の歩道に戻り、カフェ通りか港の一般歩行区域に立ち寄ります。"
+        ]
+      }
+    },
+    "operator": {
+      "ko": "강릉시는 관할 읍·면 및 해수욕장 운영위원회와 함께 여름철 해수욕장 운영과 안전 관리를 맡습니다.",
+      "zh": "江陵市与属地邑、面及海水浴场运营委员会共同负责泳季开放与安全管理。",
+      "en": "Gangneung City coordinates summer bathing operations and safety with the local township and the beach operating committee.",
+      "ja": "江陵市は管轄の邑・面と海水浴場運営委員会と協力し、夏季の営業と安全管理を行います。"
+    },
+    "operatorSource": "https://www.kukinews.com/article/view/kuk202607100137",
+    "group": 4
+  },
+  {
+    "slug": "yeongok-beach",
+    "mapQuery": "연곡해변 강릉 해안로 1282",
+    "address": "강원특별자치도 강릉시 연곡면 해안로 1282",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=91276",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/84/1581284_image2_1.jpg",
+    "phone": "+82-33-660-3682",
+    "copy": {
+      "ko": {
+        "name": "연곡해변",
+        "intro": "동덕리의 넓은 모래사장, 소나무 숲과 연곡천 주변을 천천히 둘러봅니다.",
+        "hours": "한국관광공사 안내 기준 해변 개방 시간은 06:00–22:00입니다. 입수는 현장 안내를 따르세요.",
+        "fee": "해변 산책에 별도 입장권 안내는 없습니다. 캠핑장은 이용 요금을 별도로 확인하세요.",
+        "advice": "해변만 보고 갈 때는 숲 가장자리와 모래사장을 묶으세요. 오래 머문다면 연곡천 주변에서 식사하는 일정을 더해 보세요.",
+        "features": "700m 규모 모래사장 뒤쪽에 소나무 숲이 있고 연곡천은 소금강 쪽에서 흘러옵니다.",
+        "about": "동덕리에는 예전에 장과 철도역이 있었고, 지역 간 무역선이 이 해안을 드나들었습니다. 오늘날에는 모래사장과 솔숲이 여행자를 맞습니다.",
+        "transport": "휴휴암에서 남쪽 강릉 연곡면 해안로 1282로 가세요. 주차장과 화장실이 안내됩니다.",
+        "tips": "연곡천 하구나 물이 깊어지는 곳에 들어가지 말고 해수욕 운영 구역을 확인하세요.",
+        "photo": "숲 가장자리에서 나무와 모래, 바다가 층을 이루도록 수평으로 넓게 담으세요.",
+        "stay": "캠핑 계획이 있다면 연곡의 지정 캠핑 구역을 확인하세요. 실내 숙박은 연곡면이나 영진 쪽이 해안과 가깝습니다.",
+        "route": [
+          "해안로 입구에서 모래사장과 솔숲의 경계를 찾습니다.",
+          "모래사장을 따라 걷고 솔그늘에서 잠시 쉽니다.",
+          "여유가 있으면 육지 쪽 보행로를 이용해 연곡천 일대로 이동합니다."
+        ]
+      },
+      "zh": {
+        "name": "连谷海滩",
+        "intro": "在东德里的开阔沙滩、松林和连谷川一带慢慢走。",
+        "hours": "韩国观光公社列出的海滩开放时间为 06:00–22:00。下水遵循现场公告。",
+        "fee": "海滩散步没有单独购票的安排。露营地收费需另查。",
+        "advice": "只逛海滩时把松林边和沙滩串在一起。时间充裕可再到连谷川一带吃饭。",
+        "features": "约 700 米长的沙滩后方是一片松林，连谷川则从小金刚方向流来。",
+        "about": "东德里旧时有集市和车站，这段海岸曾有往来各地的商船出入。今天来访可以沿沙岸与松林散步。",
+        "transport": "从休休庵往南，导航至江陵连谷面海岸路 1282 号。景点信息列有停车区和洗手间。",
+        "tips": "不要进入连谷川入海口或容易突然变深的水域。下水前确认开放的浴场范围。",
+        "photo": "在松林边缘横向取景，把树、沙滩和海面拍成三层。",
+        "stay": "有露营计划可先查看连谷的指定营区。住室内旅宿可选连谷面或领津附近，便于前往海岸。",
+        "route": [
+          "从海岸路入口找到松林和沙地的交界。",
+          "沿沙滩散步，再到松荫里歇脚。",
+          "时间充裕可走陆侧步行道，到连谷川一带看看。"
+        ]
+      },
+      "en": {
+        "name": "Yeongok Beach",
+        "intro": "Explore Dongdeok-ri’s broad sandy shore and pine grove, then allow time for the Yeongokcheon area.",
+        "hours": "VisitKorea lists 06:00–22:00. Follow beach notices for water entry.",
+        "fee": "VisitKorea lists no separate ticket for a beach walk. Check campsite fees separately.",
+        "advice": "For a quick stop, combine the pine edge with the sand. Add a meal around Yeongokcheon if you have more time.",
+        "features": "The roughly 700-meter beach is backed by pines. Yeongokcheon flows down from the Sogeumgang area nearby.",
+        "about": "Dongdeok-ri once had a market and a railway station, and regional trading boats called along this coast. Visitors now come for the sandy shore and pine woods.",
+        "transport": "Head south from Hyuhyuam to 1282 Haean-ro in Yeongok-myeon. Parking and restrooms are listed.",
+        "tips": "Stay out of the stream mouth and water that deepens suddenly. Check the boundaries of any designated swim area.",
+        "photo": "Shoot wide from the grove edge to layer the trees, sand and sea.",
+        "stay": "Check designated camping areas for an overnight outdoors. For a room, look in Yeongok-myeon or near Yeongjin for easy coast access.",
+        "route": [
+          "Locate the line between the sand and pine grove near the Haean-ro entrance.",
+          "Walk along the sand, then rest in the shade of the pines.",
+          "If time allows, use inland pedestrian routes to see the Yeongokcheon area."
+        ]
+      },
+      "ja": {
+        "name": "連谷海岸",
+        "intro": "東徳里の広い砂浜と松林をのんびり歩き、時間があれば連谷川にも足を延ばします。",
+        "hours": "韓国観光公社の開放時間案内は06:00〜22:00です。入水は現地の掲示に従ってください。",
+        "fee": "海岸の散策に別途チケットの案内はありません。キャンプ場の料金は別にご確認ください。",
+        "advice": "短い滞在なら松林の縁と砂浜を一緒に回りましょう。時間があれば連谷川の周辺での食事を組み合わせられます。",
+        "features": "約700mの砂浜の背後を松林が縁取り、近くの連谷川は小金剛方面から流れてきます。",
+        "about": "東徳里にはかつて市場や鉄道駅があり、地方を結ぶ交易船がこの海岸を行き来しました。今は砂浜と松林の散策を楽しめます。",
+        "transport": "休休庵から南の江陵市連谷面海岸路1282へ。駐車場とトイレの案内があります。",
+        "tips": "川の河口や急に深くなる場所には入らず、遊泳可能な区域を確認してください。",
+        "photo": "松林の端から木々、砂浜、海を重ねるように横長に撮ります。",
+        "stay": "キャンプなら連谷の指定区画を確認しましょう。客室のある宿なら連谷面やヨンジン周辺が海岸に便利です。",
+        "route": [
+          "海岸路側の入口で砂浜と松林の境を探します。",
+          "砂浜を歩き、松の木陰で休憩します。",
+          "余裕があれば陸側の歩道を使って連谷川周辺へ向かいます。"
+        ]
+      }
+    },
+    "operator": {
+      "ko": "강릉시는 관할 읍·면 및 해수욕장 운영위원회와 함께 여름철 해수욕장 운영과 안전 관리를 맡습니다.",
+      "zh": "江陵市与属地邑、面及海水浴场运营委员会共同负责泳季开放与安全管理。",
+      "en": "Gangneung City coordinates summer bathing operations and safety with the local township and the beach operating committee.",
+      "ja": "江陵市は管轄の邑・面と海水浴場運営委員会と協力し、夏季の営業と安全管理を行います。"
+    },
+    "operatorSource": "https://www.kukinews.com/article/view/kuk202607100137",
+    "group": 4
+  },
+  {
+    "slug": "sodol-adeul-rock-park",
+    "mapQuery": "소돌아들바위공원 강릉 해안로 1976",
+    "address": "강원특별자치도 강릉시 주문진읍 해안로 1976",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174277",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/11/2921811_image2_1.jpg",
+    "phone": "+82-33-640-4535",
+    "copy": {
+      "ko": {
+        "name": "소돌아들바위공원",
+        "intro": "검은 바위 능선과 동물 모양의 해식암을 전망 동선에서 차례로 찾아보세요.",
+        "hours": "한국관광공사 안내 기준 24시간 개방합니다. 파도와 보행로 통제 상황은 현장 표지를 따르세요.",
+        "fee": "공원 산책에는 별도 입장권 안내가 없습니다.",
+        "advice": "빛이 좋은 낮에 방문해 도로 쪽 검은 바위부터 관찰하세요. 항구 일정을 함께 잡으면 모래 해변과 암석 해안의 차이도 비교할 수 있습니다.",
+        "features": "바람과 물결에 깎인 검은 돌 가운데 소처럼 보이는 바위와 코끼리처럼 생긴 바위가 눈에 띕니다.",
+        "about": "아들바위에는 노부부가 백일 동안 자손을 기원했다는 전설이 전해집니다. 바위의 모양과 이름을 알고 보면 풍경에 얽힌 소돌마을 이야기도 함께 보입니다.",
+        "transport": "휴휴암에서 남쪽 강릉 주문진읍 해안로 1976을 목적지로 잡으세요. 한국관광공사 안내에는 주차장이 표시됩니다.",
+        "tips": "젖은 바위로 내려가거나 파도가 닿는 구간에 들어가지 마세요.",
+        "photo": "육지 쪽 안전한 보행로에서 어두운 바위와 밝은 포말이 한 화면에 들어오도록 찍으세요.",
+        "stay": "암석 해안의 아침 풍경을 보려면 소돌마을과 주문진 북쪽이 편합니다. 저녁 식사까지 고려하면 주문진항 주변도 좋습니다.",
+        "route": [
+          "입구에서 도로 쪽의 각진 검은 바위를 찾습니다.",
+          "보행로를 따라 아들바위 쪽 전망에서 바위 형상을 찾아봅니다.",
+          "되돌아오며 작은 포구와 바다에 놓인 바위의 위치 관계를 살펴봅니다."
+        ]
+      },
+      "zh": {
+        "name": "小乭儿子岩公园",
+        "intro": "沿观景步道找一找黑色岩脊和形似动物的海蚀岩。",
+        "hours": "按韩国观光公社资料，公园 24 小时开放。遇海浪或步道临时封闭，以现场标志为准。",
+        "fee": "公园步行游览没有单独购票的安排。",
+        "advice": "选择光线充足的白天，从路边黑岩开始观察。也可与渔港行程搭配，对照沙岸与礁岸。",
+        "features": "黑色岩石经风浪雕琢，其中有轮廓像牛的，也有形似大象的。",
+        "about": "相传一对老夫妇在儿子岩祈求子嗣百日。结合岩石轮廓和名称阅读沿途解说，可以了解小乭村与这些礁石的故事。",
+        "transport": "从休休庵向南，导航至江陵注文津邑海岸路 1976 号。韩国观光公社标注有停车区。",
+        "tips": "请勿下到湿滑礁石或进入海浪能扫到的路段。",
+        "photo": "在陆侧安全步道取景，把深色岩石和白色浪花一起拍入画面。",
+        "stay": "想早晨看岩岸可住小乭村或注文津北侧，也可住在更方便晚餐的注文津港一带。",
+        "route": [
+          "从公园入口找靠道路一侧棱角分明的黑岩。",
+          "沿步道到儿子岩一带的观景处，留意石头的形状。",
+          "回程看看小渔港与水中岩礁之间的位置关系。"
+        ]
+      },
+      "en": {
+        "name": "Sodol Adeul Rock Park",
+        "intro": "Follow the coastal path to pick out animal-shaped rocks along Sodol's dark headland.",
+        "hours": "VisitKorea lists 24-hour access. Follow notices for wave conditions and any path closures.",
+        "fee": "The park walk has no separate ticket listed.",
+        "advice": "Start with the dark rock near the road when there is good daylight. Pair the park with a harbor stop to see how the rocky shoreline differs from the sandy beaches nearby.",
+        "features": "Wind and waves have sculpted dark outcrops that visitors liken to a bull, an elephant and other animals.",
+        "about": "A local legend tells of an older couple who prayed for a child here for 100 days. Match the rock shapes with their names to see how the village interprets this coast.",
+        "transport": "From Hyuhyuam, head south and navigate to 1976 Haean-ro, Jumunjin. VisitKorea lists parking.",
+        "tips": "Stay off wet rocks and keep away from paths reached by waves.",
+        "photo": "From the inland side of the walkway, frame dark rocks and white surf together.",
+        "stay": "Stay near Sodol or northern Jumunjin for an early look at the rock coast. Jumunjin Port is convenient for dinner.",
+        "route": [
+          "Look for the angular dark rock near the road at the entrance.",
+          "Follow the walkway to the Adeul Rock viewpoint and look for animal shapes.",
+          "On the way back, take in the position of the small harbor relative to the offshore rocks."
+        ]
+      },
+      "ja": {
+        "name": "ソドル息子岩公園",
+        "intro": "展望通路を歩き、黒い岩礁のなかに動物に似た形を探してみましょう。",
+        "hours": "韓国観光公社の案内では24時間開放。高波や通路の閉鎖は現地の掲示に従ってください。",
+        "fee": "園内散策に別途チケットの案内はありません。",
+        "advice": "明るい時間に道沿いの黒い岩から観察すると形が見やすくなります。港も回れば、近くの砂浜と岩場の違いが分かります。",
+        "features": "風と波が削った黒い岩の中には、牛やゾウなどに見えるものがあります。",
+        "about": "息子岩には、ある老夫婦が子を授かるよう百日祈ったという伝説があります。岩の名前と形を見比べると、ソドルの村の物語にも触れられます。",
+        "transport": "休休庵から南へ進み、江陵市注文津邑の海岸路1976へ。韓国観光公社は駐車場ありと案内しています。",
+        "tips": "ぬれた岩へ降りたり、波の届く通路に入ったりしないでください。",
+        "photo": "陸側の安全な遊歩道から、黒い岩と白い波しぶきを一緒に収めます。",
+        "stay": "早朝に岩礁の景色を見るならソドルや注文津北側が便利です。夕食は注文津港周辺に泊まると選びやすくなります。",
+        "route": [
+          "入口で道沿いに立つ角ばった黒い岩を探します。",
+          "遊歩道から息子岩側の展望地点に進み、岩の輪郭を観察します。",
+          "戻りながら小さな港と沖の岩礁の位置を見比べます。"
+        ]
+      }
+    },
+    "group": 4
+  },
+  {
+    "slug": "jumunjin-breakwater",
+    "mapQuery": "주문진 도깨비 촬영지 강릉 해안로 1609",
+    "address": "강원특별자치도 강릉시 주문진읍 해안로 1609",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=174269",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/55/2623455_image2_1.jpg",
+    "phone": "+82-33-640-4535",
+    "copy": {
+      "ko": {
+        "name": "주문진 방파제",
+        "intro": "드라마 《도깨비》 속 첫 만남 장면이 촬영된 바다 쪽 방파제를 찾아보세요.",
+        "hours": "한국관광공사 안내 기준 연중 24시간입니다. 파도나 통제 표지가 있으면 육지 쪽에서 보세요.",
+        "fee": "한국관광공사 안내에 별도 입장권이 표시되지 않습니다.",
+        "advice": "주문진수산시장과는 도로 주소가 다릅니다. 촬영지를 목적지로 잡고 밝은 시간에 둘러보세요.",
+        "features": "해안도로 앞에서 방파제가 파도 위로 뻗고, 정면에서는 구조물의 선이 바다 수평선과 만납니다.",
+        "about": "2016년 드라마 《도깨비》에서 주인공들이 마주친 장면의 배경이 되며 촬영 명소로 알려졌습니다.",
+        "transport": "휴휴암에서 남쪽 주문진읍 해안로 1609를 검색하세요. 한국관광공사 안내에는 주차장이 표시됩니다.",
+        "tips": "거센 파도나 젖은 콘크리트가 보이면 구조물 위로 가지 마세요. 삼각대로 보행로를 막지 마세요.",
+        "photo": "방파제와 정면으로 마주 보는 육지 쪽에서 끝이 바다로 길게 이어지는 구도를 찍어 보세요.",
+        "stay": "해안 촬영지를 여유 있게 돌려면 주문진 남쪽이나 영진 일대를, 시장 식사가 우선이면 주문진항 주변을 알아보세요.",
+        "route": [
+          "해안로 1609 일대에서 촬영지 표지를 찾습니다.",
+          "육지 쪽 관람 지점에서 수평선과 방파제 구도를 비교합니다.",
+          "다른 방문객에게 촬영 자리를 양보하고 도로변 보행 구역으로 돌아옵니다."
+        ]
+      },
+      "zh": {
+        "name": "注文津防波堤影视取景地",
+        "intro": "到《鬼怪》主角初遇场景的取景地，看看防波堤伸向东海的角度。",
+        "hours": "按韩国观光公社资料，全年 24 小时开放。遇风浪或有管制标志时从陆地一侧观看。",
+        "fee": "韩国观光公社未列单独门票。",
+        "advice": "这里与注文津水产市场的地址不同。把取景地设为目的地，白天抵达更容易找位置。",
+        "features": "从海岸公路前方可见防波堤伸向海面，正对结构取景时，堤身线条会与海平线交汇。",
+        "about": "这里拍摄了 2016 年韩剧《孤单又灿烂的神－鬼怪》中两位主角的初遇场景，后来成为影视取景参访点。",
+        "transport": "从休休庵向南导航至注文津邑海岸路 1609 号。韩国观光公社信息列有停车区。",
+        "tips": "风浪较强或混凝土堤面潮湿时，不要走上堤身。用三脚架时请留出人行通道。",
+        "photo": "从陆侧正对防波堤拍摄，突出堤身向海伸展的线条。",
+        "stay": "想逐个游览海岸取景地，可以住注文津南侧或领津一带。以市场吃海鲜为主可住注文津港附近。",
+        "route": [
+          "到海岸路 1609 号一带寻找取景地标志。",
+          "留在陆地一侧观察点，比较海平线与防波堤形成的构图。",
+          "给其他访客让出拍摄位置，然后回到公路旁的步行区。"
+        ]
+      },
+      "en": {
+        "name": "Jumunjin Breakwater Filming Site",
+        "intro": "Find the breakwater that framed the lead characters’ first meeting in the television drama Guardian.",
+        "hours": "VisitKorea lists year-round, 24-hour access. Watch from land during rough seas or when closures are posted.",
+        "fee": "VisitKorea does not list a separate admission ticket.",
+        "advice": "Use the filming-site address instead of the fish-market address and arrive in daylight to get your bearings.",
+        "features": "From the coast road, the breakwater projects out over the waves. Seen straight on, its concrete lines lead toward the ocean horizon.",
+        "about": "The breakwater became a screen-tourism stop after the first encounter between the lead characters was filmed here for the 2016 drama Guardian: The Lonely and Great God.",
+        "transport": "Head south from Hyuhyuam and search for 1609 Haean-ro in Jumunjin. VisitKorea lists parking.",
+        "tips": "Avoid the structure when waves are heavy or concrete is wet. Keep pedestrian routes clear of tripods.",
+        "photo": "Stand straight across from the breakwater on land and frame the lines running out to sea.",
+        "stay": "Stay around southern Jumunjin or Yeongjin for several coast filming stops, or close to Jumunjin Port if the market is your focus.",
+        "route": [
+          "Look for the filming location signs near 1609 Haean-ro.",
+          "Compare the horizon and breakwater alignment from a viewing spot on land.",
+          "Make room for the next visitor and return to the coast road's pedestrian area."
+        ]
+      },
+      "ja": {
+        "name": "注文津防波堤ドラマロケ地",
+        "intro": "ドラマ「トッケビ」で二人が初めて出会った、防波堤の海景色を訪ねます。",
+        "hours": "韓国観光公社の案内では通年24時間。高波や立入規制の表示が出た際は陸側から見てください。",
+        "fee": "韓国観光公社の案内に別途チケットは掲載されていません。",
+        "advice": "注文津水産市場とは住所が異なります。ロケ地を目的地に指定し、明るいうちに場所を確認しましょう。",
+        "features": "海岸道路の前から波の上へ防波堤が伸びています。正面から見るとコンクリートの線が海の水平線に向かいます。",
+        "about": "2016年のドラマ「トッケビ〜君がくれた愛しい日々〜」で主人公たちの初対面が撮影され、ロケ地として知られるようになりました。",
+        "transport": "休休庵から南の注文津邑海岸路1609を検索します。韓国観光公社の案内では駐車場があります。",
+        "tips": "高波やぬれた堤体を見たら上に乗らず、三脚は歩道をふさがない位置に置きます。",
+        "photo": "陸側から防波堤を正面に捉えて、海へ向かう線を強調します。",
+        "stay": "沿岸のロケ地を数か所回るなら注文津南側やヨンジンへ。市場で食事するなら注文津港周辺が便利です。",
+        "route": [
+          "海岸路1609の一帯で撮影地の表示を探します。",
+          "陸側の見学地点から堤体と水平線の位置を比べます。",
+          "次の見学者に撮影場所を譲って海岸道路脇の歩道に戻ります。"
+        ]
+      }
+    },
+    "group": 4
+  },
+  {
+    "slug": "sacheon-beach",
+    "mapQuery": "사천해변 강릉 해안로 877",
+    "address": "강원특별자치도 강릉시 사천면 해안로 877",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77686",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/05/2938905_image2_1.bmp",
+    "phone": "+82-33-640-5422",
+    "copy": {
+      "ko": {
+        "name": "사천해변",
+        "intro": "1975년에 개장한 300m 규모의 모래사장과 그 뒤 소나무 숲을 걸어 보세요.",
+        "hours": "해수욕장 이용 시간과 입수 여부는 현장 게시 안내를 따르세요.",
+        "fee": "한국관광공사는 무료 주차장을 안내합니다. 해변 산책에 별도 입장권 안내는 없습니다.",
+        "advice": "인근 사천진해변과 이름이 비슷하므로 내비게이션에 해안로 877을 입력하세요. 완만한 모래와 그늘을 모두 즐기려면 솔숲 쪽부터 둘러보세요.",
+        "features": "고운 백사장에 얕은 물가가 이어지고, 뒤편으로 빽빽한 소나무 숲이 자리합니다.",
+        "about": "사천해변은 1975년 7월에 문을 연 해수욕장입니다. 경포와 연곡 사이에서 짧은 산책과 그늘 휴식을 계획하기 좋습니다.",
+        "transport": "휴휴암에서 남쪽 강릉 사천면 해안로 877로 가세요. 주차장과 화장실이 안내됩니다.",
+        "tips": "낮은 수심이라도 파도가 높거나 현장에서 입수를 제한할 때는 물에 들지 마세요.",
+        "photo": "물가에서 떨어진 모래사장 쪽에서 흰 모래와 뒤편 솔숲을 함께 찍으세요.",
+        "stay": "여러 곳을 돌아볼 땐 강릉 북부나 사천면을 숙소 거점으로 삼고, 석식 장소를 고려해 선택하세요.",
+        "route": [
+          "해안로 877에서 사천해변 표지를 찾아 들어갑니다.",
+          "소나무 숲 가장자리에서 짧게 쉬었다가 모래사장을 따라 걷습니다.",
+          "바다 쪽에서 숲과의 거리감을 확인한 뒤 같은 길로 돌아옵니다."
+        ]
+      },
+      "zh": {
+        "name": "沙川海滩",
+        "intro": "沿 1975 年开放的约 300 米沙滩散步，再到沙岸背后的松林歇脚。",
+        "hours": "泳季开放与下水时段请看现场告示。",
+        "fee": "韩国观光公社标注有免费停车。逛海滩没有单独购票的安排。",
+        "advice": "这里与附近的沙川津海滩名称相近，导航输入海岸路 877 号。想同时走缓坡沙滩和林荫，可以从松林边开始。",
+        "features": "细软白沙接着浅水岸，外沿背靠茂密的松树林。",
+        "about": "沙川海水浴场于 1975 年 7 月开放，位置在镜浦与连谷之间，适合短时间散步和林荫休息。",
+        "transport": "从休休庵往南，导航至江陵沙川面海岸路 877 号。景点资料列有停车区和洗手间。",
+        "tips": "即便近岸水浅，遇到风浪或现场限制下水时也请留在岸上。",
+        "photo": "站在离水线较远的一段沙滩，把白沙和后方松林一起拍进画面。",
+        "stay": "计划游览多处海滩，可把旅宿选在江陵北部或沙川面，再结合晚餐地点安排。",
+        "route": [
+          "在海岸路 877 号认准沙川海滩入口。",
+          "先在松林边稍事休息，再沿沙滩步行。",
+          "在远离水线的位置回看树林与沙滩，再循原路返回。"
+        ]
+      },
+      "en": {
+        "name": "Sacheon Beach",
+        "intro": "Walk the 300-meter stretch of sand behind which Sacheon’s pine grove has shaded beachgoers since the bathing beach opened in 1975.",
+        "hours": "Check posted notices for beach operating times and permission to swim.",
+        "fee": "VisitKorea lists free parking and no separate ticket for a beach walk.",
+        "advice": "Use 877 Haean-ro when navigating, as nearby Sacheonjin Beach has a similar name. Start by the pine edge to combine shade with a walk on the gently sloping sand.",
+        "features": "Fine white sand meets shallow water, and a thick pine grove sits directly behind the shore.",
+        "about": "The bathing beach opened in July 1975. Between Gyeongpo and Yeongok, it makes a short stop for walking and a break in the shade.",
+        "transport": "Head south from Hyuhyuam to 877 Haean-ro in Gangneung’s Sacheon-myeon. Parking and restrooms are listed.",
+        "tips": "Even with shallow water, stay out during rough surf or posted swim restrictions.",
+        "photo": "Stay well back from the waterline and frame the white sand against the pines behind it.",
+        "stay": "Base yourself in northern Gangneung or Sacheon-myeon to link several beaches, with the evening dining location in mind.",
+        "route": [
+          "Find the Sacheon Beach sign at the 877 Haean-ro approach.",
+          "Stop in the shade at the edge of the pines, then walk the sand.",
+          "From well back from the water, look toward the trees before returning the same way."
+        ]
+      },
+      "ja": {
+        "name": "沙川海岸",
+        "intro": "1975年に海水浴場として開かれた約300mの砂浜と、その背後の松林を歩きます。",
+        "hours": "海水浴場の利用時間と入水の可否は現地の掲示を確認してください。",
+        "fee": "韓国観光公社の案内では駐車場は無料。海岸散策に別途チケットの案内はありません。",
+        "advice": "近くの沙川津海岸と名前が似ているため、地図には海岸路877と入力します。砂浜と木陰を楽しむなら松林の縁から歩き始めましょう。",
+        "features": "細かな白砂の先に遠浅の海が続き、浜の背後に密な松林が広がります。",
+        "about": "沙川海水浴場は1975年7月に開設されました。鏡浦と連谷の間で、短い散歩と木陰の休憩を楽しめます。",
+        "transport": "休休庵から南の江陵市沙川面海岸路877へ。駐車場とトイレの案内があります。",
+        "tips": "浅瀬でも高波のときや入水制限の掲示がある場合は浜にとどまってください。",
+        "photo": "波打ち際から離れた砂の上で、白砂とその背後の松林を一枚に収めます。",
+        "stay": "複数の海岸を回るなら江陵北部や沙川面を拠点にし、夕食の場所も考えて宿を選びましょう。",
+        "route": [
+          "海岸路877で沙川海岸の案内を見つけて入ります。",
+          "松林の縁でひと休みしてから、砂浜に沿って歩きます。",
+          "波打ち際から十分離れた場所で松林を振り返り、同じ道で戻ります。"
+        ]
+      }
+    },
+    "operator": {
+      "ko": "강릉시는 관할 읍·면 및 해수욕장 운영위원회와 함께 여름철 해수욕장 운영과 안전 관리를 맡습니다.",
+      "zh": "江陵市与属地邑、面及海水浴场运营委员会共同负责泳季开放与安全管理。",
+      "en": "Gangneung City coordinates summer bathing operations and safety with the local township and the beach operating committee.",
+      "ja": "江陵市は管轄の邑・面と海水浴場運営委員会と協力し、夏季の営業と安全管理を行います。"
+    },
+    "operatorSource": "https://www.kukinews.com/article/view/kuk202607100137",
+    "group": 4
+  }
+]

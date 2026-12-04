@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "jukdo-beach",
+    "mapQuery": "죽도해수욕장 양양 창리길 4",
+    "address": "강원특별자치도 양양군 현남면 창리길 4",
+    "source": "https://tour.yangyang.go.kr/pub/yy10view.do?mode=v&seq=124",
+    "photo": "https://tour.yangyang.go.kr/dzSmart/upfiles/2022June/24/1655427793_0b1a0376dc281a69283eedb4eeb49053_thumb.jpg",
+    "phone": "+82-33-670-2518",
+    "operator": {
+      "ko": "양양군 관광과 해수욕장운영팀",
+      "zh": "襄阳郡旅游科海水浴场运营组",
+      "en": "Yangyang County Tourism Division, Beach Operations",
+      "ja": "襄陽郡観光課 海水浴場運営担当"
+    },
+    "operatorSource": "https://www.yangyang.go.kr/gw/portal/yyc_opinfo_guide_reparation",
+    "copy": {
+      "ko": {
+        "name": "죽도해변",
+        "intro": "죽도 북쪽 백사장에서 서핑과 송림 산책을 한 번에 즐기는 해변입니다.",
+        "hours": "해변은 연중 개방합니다. 입수 구역과 운영 시간은 현장 안내를 따르세요.",
+        "fee": "해변 입장은 무료이며 강습과 장비 대여는 별도입니다.",
+        "advice": "서핑을 하려면 강습 집결 장소부터 확인하고, 산책이라면 죽도를 바라보는 남쪽 모래사장에서 시작하세요.",
+        "features": "백사장 뒤에는 소나무 숲이 있고, 남쪽에는 대나무가 자라는 죽도가 바다 위로 솟아 있습니다.",
+        "about": "해변은 육지와 이어진 죽도에서 이름을 얻었습니다. 숲과 모래사장이 가까워 서핑 전후에 서로 다른 지형을 한 번에 볼 수 있습니다.",
+        "transport": "휴휴암에서 북쪽으로 이동해 창리길 4로 향합니다. 인구해변과 반대편인 죽도 북쪽 해변을 목적지로 선택하세요.",
+        "route": [
+          "창리길 쪽 해변 진입로로 들어갑니다.",
+          "모래사장 남쪽으로 걸어 죽도의 숲과 파도선을 함께 봅니다.",
+          "솔숲 쪽으로 돌아와 해변가 서핑숍이나 카페에서 쉽니다."
+        ],
+        "tips": "서핑 구역과 수영 구역을 구분하고, 물에 들어가기 전에 현장 깃발과 파도 상태를 확인하세요.",
+        "photo": "백사장에서 죽도 방향으로 카메라를 돌려 모래의 곡선과 숲의 윤곽을 함께 담아보세요.",
+        "stay": "첫 강습을 일찍 시작하려면 창리길 인근, 식사와 카페도 함께 즐기려면 인구리 숙소가 편합니다."
+      },
+      "zh": {
+        "name": "竹岛海滩",
+        "intro": "到竹岛北侧的白沙滩冲浪，也可沿沙后松林散步。",
+        "hours": "海滩全年开放。下水范围和开放时段以现场公告为准。",
+        "fee": "海滩免费进入，冲浪课和装备租赁另付费。",
+        "advice": "准备冲浪时先确认教练集合点。只想散步，可从面向竹岛的南侧沙滩开始。",
+        "features": "白沙滩后方是松林，南侧则是长着竹林、伸入海面的竹岛。",
+        "about": "海滩因与陆地相连的竹岛得名。林地与沙岸相邻，冲浪前后都可以走一段看不同的地形。",
+        "transport": "从休休庵向北前往昌里路 4 号。导航时选竹岛北侧的竹岛海滩，仁邱海滩位于另一侧。",
+        "route": [
+          "从昌里路一侧入口进入海滩。",
+          "沿沙滩向南走，把竹岛树林和浪线一起收入视野。",
+          "转回松林一侧，在海滨冲浪店或咖啡馆休息。"
+        ],
+        "tips": "留意冲浪区和游泳区的划分。下水前看现场旗帜和浪况。",
+        "photo": "从沙滩朝竹岛拍，把岸线弧度和树林轮廓放在同一个画面里。",
+        "stay": "约了早课可住昌里路附近，也想就近吃饭和逛咖啡馆则可住仁邱里。"
+      },
+      "en": {
+        "name": "Jukdo Beach",
+        "intro": "Surf on the sand north of Jukdo or take a walk by the pines behind the beach.",
+        "hours": "The shore is open year-round. Follow posted instructions for swimming zones and hours.",
+        "fee": "Beach access is free. Surf lessons and rentals cost extra.",
+        "advice": "Confirm your lesson meeting point first. For a walk, start at the southern end of the sand, facing Jukdo.",
+        "features": "Pines line the back of the sandy shore. To the south, bamboo-covered Jukdo rises above the water.",
+        "about": "The shore takes its name from Jukdo, now joined to the mainland. Forest and sand sit close together, so you can see both landscapes on either side of a surf session.",
+        "transport": "Head north from Hyuhyuam to 4 Changni-gil. Choose Jukdo Beach on the north side of the headland. Ingu Beach lies on the other side.",
+        "route": [
+          "Enter from the beach access off Changni-gil.",
+          "Walk south on the sand for a view of Jukdo's woods and the breaking waves.",
+          "Loop back by the pines and pause at a beachside surf shop or café."
+        ],
+        "tips": "Keep swimming and surfing zones separate. Check posted flags and wave conditions before getting in.",
+        "photo": "From the sand, point the camera toward Jukdo to frame the beach's curve against the silhouette of the woods.",
+        "stay": "Stay near Changni-gil for an early lesson, or in Ingu-ri for meals and cafés nearby."
+      },
+      "ja": {
+        "name": "竹島海岸",
+        "intro": "竹島北側の砂浜でサーフィンを楽しみ、背後に広がる松林沿いを散策できます。",
+        "hours": "海岸は通年開放です。入水できる範囲と時間は現地の案内に従ってください。",
+        "fee": "海岸は入場無料です。サーフィンのレッスンと用具レンタルは別料金です。",
+        "advice": "レッスンを受ける場合は集合場所を先に確認。散歩なら竹島を望む砂浜の南側から歩き始めましょう。",
+        "features": "白砂の背後に松林が続き、南には竹に覆われた竹島が海に突き出ています。",
+        "about": "陸続きの竹島が海岸名の由来です。林と砂浜が隣り合い、サーフィンの前後に異なる風景を見られます。",
+        "transport": "休休庵から北へ進んでチャンリキル4へ。竹島の北側にある竹島海岸を目的地にしてください。仁邱海水浴場は反対側です。",
+        "route": [
+          "チャンリキル側の入口から砂浜に入ります。",
+          "砂浜を南へ歩き、竹島の林と波が崩れる線を眺めます。",
+          "松林側に戻り、海辺のサーフショップやカフェに立ち寄ります。"
+        ],
+        "tips": "遊泳とサーフィンの区画を守り、入水前には旗と波の状況を確認してください。",
+        "photo": "砂浜から竹島側を向き、浜のカーブと林の輪郭を一枚に収めましょう。",
+        "stay": "朝のレッスンならチャンリキル周辺、食事やカフェも楽しむなら仁邱里周辺の宿が便利です。"
+      }
+    },
+    "group": 0
+  },
+  {
+    "slug": "dongsan-beach",
+    "mapQuery": "동산해수욕장 양양 동산큰길 84-54",
+    "address": "강원특별자치도 양양군 현남면 동산큰길 84-54",
+    "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=e0cbc339-b2b1-4b81-98a7-d4884195a0ff",
+    "photo": "https://access.visitkorea.or.kr/bfvk_img/call?cmd=VIEW&id=40cee04d-05cb-45ab-85a2-578af9fc7f18&v=14122122",
+    "phone": "+82-33-670-2518",
+    "operator": {
+      "ko": "양양군 관광과 해수욕장운영팀",
+      "zh": "襄阳郡旅游科海水浴场运营组",
+      "en": "Yangyang County Tourism Division, Beach Operations",
+      "ja": "襄陽郡観光課 海水浴場運営担当"
+    },
+    "operatorSource": "https://www.yangyang.go.kr/gw/portal/yyc_opinfo_guide_reparation",
+    "copy": {
+      "ko": {
+        "name": "동산해수욕장",
+        "intro": "북분리와 동산포 사이에서 죽도를 바라보고 파도 타는 모습을 보기 좋은 해변입니다.",
+        "hours": "해변은 연중 개방하며 해수욕장 운영은 7~8월입니다. 입수 시간은 현장에서 확인하세요.",
+        "fee": "강습, 장비 대여, 야영 등은 이용 전 요금을 확인하세요.",
+        "advice": "산책이 목적이면 입구 주변부터 바다를 보세요. 장비를 가져왔다면 해변에 들어가기 전 사용할 구역을 확인하세요.",
+        "features": "모래에서 바다 쪽으로 시야가 열리고 가까운 해안 너머로 죽도가 보입니다. 여름에는 화장실, 샤워장과 급수대가 이용객을 맞습니다.",
+        "about": "북분리해변과 동산포해변 사이의 해수욕장입니다. 파도를 타기 좋은 바다를 찾아 온 서퍼들과 여름 피서객이 함께 이용합니다.",
+        "transport": "휴휴암에서 북쪽 동산리로 향해 동산큰길 84-54를 입력하세요. 한국관광공사 안내에 따르면 주 출입로는 턱 없이 진입할 수 있습니다.",
+        "route": [
+          "동산큰길의 주 출입로로 들어갑니다.",
+          "모래 가장자리를 걸으며 죽도가 보이는 각도를 찾습니다.",
+          "입구 쪽으로 돌아와 샤워장과 화장실 위치를 확인하거나 동산리에서 쉽니다."
+        ],
+        "tips": "파도가 높으면 초보자는 물가에서 벗어나고, 강습이나 입수는 현장 안내에 따라 결정하세요.",
+        "photo": "물기 없는 모래에 서서 죽도를 배경에 놓고, 포말이 밀려오는 순간을 기다려 보세요.",
+        "stay": "해변 가까운 동산리 숙소에 묵으면 이른 산책과 일몰 뒤 귀가 동선을 짧게 잡을 수 있습니다."
+      },
+      "zh": {
+        "name": "东山海水浴场",
+        "intro": "在北盆里与东山浦之间的海滩看竹岛，也能看冲浪者追浪。",
+        "hours": "海滩全年开放，海水浴场在 7–8 月运营。下水时间请查看现场公告。",
+        "fee": "冲浪课、装备租赁和露营等项目的费用请在使用前查询。",
+        "advice": "只想散步，就从主入口附近看海。带了冲浪装备，先查清楚可以下水的区段。",
+        "features": "沙滩视野开阔，沿岸可望见竹岛。夏季可利用现场洗手间、淋浴间和取水设施。",
+        "about": "这处海水浴场位于北盆里海滩和东山浦海滩之间，迎浪的地形吸引冲浪者，也接待夏季戏水游客。",
+        "transport": "从休休庵向北开往东山里，导航输入东山大路 84-54 号。韩国观光公社资料标出主入口为无台阶通道。",
+        "route": [
+          "从东山大路的主入口入场。",
+          "沿沙滩边缘走，找一个能望见竹岛的角度。",
+          "返回入口，确认淋浴间和洗手间位置，或去东山里休息。"
+        ],
+        "tips": "浪大时初学者应离开水边，并按现场指引决定是否上课或下水。",
+        "photo": "站在干沙区把竹岛放在远景，等浪花推向岸边时按快门。",
+        "stay": "住东山里海边，清晨散步和日落后返回住宿都方便。"
+      },
+      "en": {
+        "name": "Dongsan Beach",
+        "intro": "Watch the waves and look out toward Jukdo from the beach between Bukbun-ri and Dongsanpo.",
+        "hours": "The shore is open year-round. The bathing beach operates in July and August. Check the posted swimming hours.",
+        "fee": "Check fees before booking a lesson, hiring gear or using the camping facilities.",
+        "advice": "For a stroll, start at the main entrance and look out over the water. If you brought a board, locate the designated zone before heading onto the beach.",
+        "features": "The sand opens onto a broad sea view with Jukdo visible along the coast. Toilets, showers and water points serve summer visitors.",
+        "about": "Between Bukbun-ri and Dongsanpo beaches, this stretch draws surfers looking for waves and bathers in summer.",
+        "transport": "Drive north from Hyuhyuam into Dongsan-ri and set your destination to 84-54 Dongsankeun-gil. The Korea Tourism Organization identifies step-free access at the main entrance.",
+        "route": [
+          "Enter at the main access off Dongsankeun-gil.",
+          "Follow the edge of the sand and look for a clear view of Jukdo.",
+          "Return toward the entrance to find the showers and toilets or take a break in Dongsan-ri."
+        ],
+        "tips": "Beginners should step away from the water when the swell is strong. Follow beach instructions before taking a lesson or getting in.",
+        "photo": "Set up on dry sand with Jukdo in the background and wait for the foam to reach the shore.",
+        "stay": "Lodging near the beach in Dongsan-ri keeps early walks and the return after sunset short."
+      },
+      "ja": {
+        "name": "東山海水浴場",
+        "intro": "北盆里と東山浦の間に広がる浜で、竹島や波に乗るサーファーを眺められます。",
+        "hours": "海岸は通年開放です。海水浴場の運営は7〜8月で、遊泳時間は現地で確認してください。",
+        "fee": "レッスン、用具レンタル、キャンプなどは利用前に料金を確認してください。",
+        "advice": "散策なら主入口付近から海を眺め、ボードを持参した場合は入る前に利用区画を確認しましょう。",
+        "features": "砂浜から広く海を見渡せ、海岸線の先に竹島が見えます。夏の利用者向けにトイレ、シャワー、給水設備があります。",
+        "about": "北盆里海岸と東山浦海岸の間にある海水浴場です。波を求めるサーファーや夏の海水浴客が訪れます。",
+        "transport": "休休庵から北の東山里に向かい、トンサンクンキル84-54を入力してください。韓国観光公社によると主入口は段差なく進めます。",
+        "route": [
+          "トンサンクンキル側の主入口を入ります。",
+          "砂浜の縁を歩き、竹島が見える場所を探します。",
+          "入口へ戻ってシャワーとトイレを確認するか、東山里で休憩します。"
+        ],
+        "tips": "波が高い日は初心者は水辺から離れ、レッスンや入水は現地の案内に従って判断してください。",
+        "photo": "乾いた砂の上から竹島を背景に置き、白波が足元に広がる瞬間を狙いましょう。",
+        "stay": "東山里の海岸近くに泊まると、早朝の散歩や日没後の帰りが楽です。"
+      }
+    },
+    "group": 0
+  },
+  {
+    "slug": "gwangjin-beach",
+    "mapQuery": "광진해수욕장 양양 현남면 광진리 78-20",
+    "address": "강원특별자치도 양양군 현남면 광진리 78-20",
+    "source": "https://tour.yangyang.go.kr/pub/yysea?mode=v&seq=149",
+    "photo": "https://tour.yangyang.go.kr/dzSmart/upfiles/2022June/24/1655429652_0cf71500ffd47272edc2ef091c3104b4_thumb.jpg",
+    "phone": "+82-33-670-2518",
+    "operator": {
+      "ko": "양양군 관광과 해수욕장운영팀",
+      "zh": "襄阳郡旅游科海水浴场运营组",
+      "en": "Yangyang County Tourism Division, Beach Operations",
+      "ja": "襄陽郡観光課 海水浴場運営担当"
+    },
+    "operatorSource": "https://www.yangyang.go.kr/gw/portal/yyc_opinfo_guide_reparation",
+    "copy": {
+      "ko": {
+        "name": "광진해변",
+        "intro": "휴휴암 가까이에서 투명한 물과 모래·암초가 만나는 경계를 살펴보기 좋은 작은 해변입니다.",
+        "hours": "해변은 연중 개방합니다. 물놀이는 현장 운영 조건과 입수 안내에 따르세요.",
+        "fee": "해변 입장은 무료입니다.",
+        "advice": "휴휴암 관람 뒤 해변 산책을 곁들이세요. 물에 들어가지 않아도 모래 쪽에서 암초 옆으로 물색이 바뀌는 모습을 볼 수 있습니다.",
+        "features": "고운 모래와 암초가 나란히 드러나며, 잔잔한 날에는 물 아래 지형이 잘 보입니다.",
+        "about": "양양군 관광 안내에 따르면 과거 일반인에게 개방되지 않았던 해안입니다. 오늘은 현남면 해안의 짧은 방문 코스로 휴휴암과 함께 둘러보기 좋습니다.",
+        "transport": "휴휴암에서 광진리 78-20을 향하세요. 양양군은 절에서 도보 약 10분 거리로 안내합니다.",
+        "route": [
+          "광진리 해변 진입로에서 모래사장으로 내려갑니다.",
+          "모래에서 암초와 바다 경계를 살펴봅니다.",
+          "해안 쪽 시야를 다시 훑고 같은 진입로로 되돌아옵니다."
+        ],
+        "tips": "성게가 있는 바위 틈과 물에 젖은 암초에 발을 디디지 말고, 출렁이는 날에는 모래에 머무르세요.",
+        "photo": "모래에서 바위가 끝나는 방향을 비스듬히 잡아 물색 차이와 바위 그림자를 함께 담으세요.",
+        "stay": "휴휴암과 이 해변을 함께 둘러보려면 광진리·인구리 쪽을, 항구 식사까지 계획했다면 남애리 쪽을 살펴보세요."
+      },
+      "zh": {
+        "name": "广津海滩",
+        "intro": "休休庵附近的小海滩，适合观察清透海水和沙地、礁石相接的岸线。",
+        "hours": "海滩全年开放。戏水须遵守现场运营条件和下水指引。",
+        "fee": "海滩免费进入。",
+        "advice": "离开休休庵后顺道来走走。从沙地就能看到礁石一侧的水色变化。",
+        "features": "细沙和礁石并排分布，海面平静时容易看见水下地形。",
+        "about": "据襄阳观光资料，这段海岸曾不向公众开放。如今可把这里与休休庵并入县南面的一段短程游览。",
+        "transport": "从休休庵前往广津里 78-20 号。襄阳郡观光资料估计从寺庵步行约 10 分钟。",
+        "route": [
+          "从广津里的海滩入口下到沙地。",
+          "站在沙地上观察礁石与海水交接的位置。",
+          "回望海岸，再从原入口折返。"
+        ],
+        "tips": "避开有海胆的岩缝和打湿的礁石。浪涌明显时留在沙地。",
+        "photo": "从沙地斜拍礁石延伸的方向，让岩石阴影和深浅水色同时入镜。",
+        "stay": "想连游休休庵和这里，可住广津里或仁邱里；还想在港边吃饭，可看南涯里一带。"
+      },
+      "en": {
+        "name": "Gwangjin Beach",
+        "intro": "Near Hyuhyuam, a small beach with clear water and a visible seam between sand and reef.",
+        "hours": "The shore is open year-round. Water access is subject to local operating conditions and signs.",
+        "fee": "Beach access is free.",
+        "advice": "Add a beach walk after Hyuhyuam. From the sand you can watch the color shift over the reef without entering the water.",
+        "features": "Fine sand meets exposed reef here. On calm days, the shape of the seabed is easy to see.",
+        "about": "Yangyang County notes that this coast was once closed to the public. Today, it makes an easy second stop after Hyuhyuam on the Hyeonnam-myeon coast.",
+        "transport": "From Hyuhyuam, head to 78-20 Gwangjin-ri. The county puts the walk from the hermitage at around 10 minutes.",
+        "route": [
+          "Take the Gwangjin-ri beach access down to the sand.",
+          "Watch where the reef meets the water from the sandy area.",
+          "Look back along the shore before returning by the same entrance."
+        ],
+        "tips": "Avoid wet reef and crevices where sea urchins live. Remain on the sand when the sea is rough.",
+        "photo": "Shoot diagonally toward the tip of the rocks to bring their shadows and the color changes in the water into one frame.",
+        "stay": "Look near Gwangjin-ri or Ingu-ri for a beach-and-temple trip, or in Namae-ri if you plan to eat at the harbor as well."
+      },
+      "ja": {
+        "name": "広津海岸",
+        "intro": "休休庵に近く、澄んだ海と砂地・岩礁が接する場所を観察できる小さな海岸です。",
+        "hours": "海岸は通年開放です。水遊びは現地の運営状況と入水の案内に従ってください。",
+        "fee": "海岸への入場は無料です。",
+        "advice": "休休庵参拝の後に砂浜を散歩しましょう。海に入らなくても、砂の上から岩礁の周りの水色の変化が分かります。",
+        "features": "きめ細かな砂と岩礁が並び、波が穏やかな日には水底の形が見えます。",
+        "about": "襄陽郡の観光案内によると、かつて一般には開かれていなかった海岸です。今は県南面の海岸で休休庵と合わせて短時間で訪ねられます。",
+        "transport": "休休庵から広津里78-20へ。襄陽郡は休休庵から徒歩約10分と案内しています。",
+        "route": [
+          "広津里の入口から砂浜へ下ります。",
+          "砂の上から岩礁と海水の境目を観察します。",
+          "海岸を見渡して同じ入口から戻ります。"
+        ],
+        "tips": "ウニのいる岩の隙間や濡れた岩礁を踏まないようにし、海が荒れている日は砂浜にとどまってください。",
+        "photo": "砂浜から岩礁の先を斜めに撮り、岩の影と海の色の違いを同じ画面に入れましょう。",
+        "stay": "休休庵と海岸を巡るなら広津里や仁邱里、港で食事もするなら南涯里の宿が便利です。"
+      }
+    },
+    "group": 0
+  },
+  {
+    "slug": "gaetmaeul-beach",
+    "mapQuery": "갯마을해변 양양 현남면 남애리 600-14",
+    "address": "강원특별자치도 양양군 현남면 남애리 600-14",
+    "source": "https://tour.yangyang.go.kr/pub/yysea?mode=v&seq=150",
+    "photo": "https://tour.yangyang.go.kr/dzSmart/upfiles/Tours/2022June/24/1655429764_8927336f3305c6dc308315648b54e88e_thumb.jpg",
+    "phone": "+82-33-670-2518",
+    "operator": {
+      "ko": "양양군 관광과 해수욕장운영팀",
+      "zh": "襄阳郡旅游科海水浴场运营组",
+      "en": "Yangyang County Tourism Division, Beach Operations",
+      "ja": "襄陽郡観光課 海水浴場運営担当"
+    },
+    "operatorSource": "https://www.yangyang.go.kr/gw/portal/yyc_opinfo_guide_reparation",
+    "copy": {
+      "ko": {
+        "name": "갯마을해변",
+        "intro": "남애리의 소박한 해변에서 바다를 보고, 소나무 사이 정자에서 잠깐 쉬어 가세요.",
+        "hours": "해변은 연중 개방합니다. 수영 가능 여부는 당일 현장 안내를 확인하세요.",
+        "fee": "해변 입장은 무료입니다.",
+        "advice": "여유 있게 바다를 보는 일정에 어울립니다. 입구에서 모래와 그늘의 위치를 먼저 확인하고 해변을 한 바퀴 둘러보세요.",
+        "features": "큰 해수욕장과 다른 아담한 모래사장이 펼쳐집니다. 해변 뒤편 소나무와 정자에서는 바다를 잠시 앉아 바라볼 수 있습니다.",
+        "about": "현남면 남애리에 속하는 별도의 해수욕장입니다. 양양군 관광 안내는 해안에 사는 물고기와 조개를 이곳에서 관찰할 요소로 소개합니다.",
+        "transport": "휴휴암에서 남쪽으로 갯마을해변을 찾고, 주소는 남애리 600-14를 사용하세요. 남애3리해수욕장과는 별도의 진입 지점입니다.",
+        "route": [
+          "남애리의 갯마을해변 입구로 들어갑니다.",
+          "모래 가장자리를 따라 걸으며 정자와 솔숲 방향을 눈에 익힙니다.",
+          "그늘에서 쉬었다가 입구로 돌아옵니다."
+        ],
+        "tips": "바위와 물가를 가까이 볼 때는 생물을 채취하지 말고, 파도가 강해지면 모래사장 안쪽으로 물러서세요.",
+        "photo": "정자 쪽에서 소나무를 화면 가장자리에 두고 바다와 빈 모래사장을 넓게 찍으세요.",
+        "stay": "조용한 산책을 우선한다면 남애리에 묵고, 식사 동선이 중요하면 남애항으로 걸어가거나 이동하기 편한 위치를 살펴보세요."
+      },
+      "zh": {
+        "name": "渔村海滩",
+        "intro": "在南涯里的小海滩上看海，再到松树间的凉亭歇一会儿。",
+        "hours": "海滩全年开放。当天能否游泳请看现场公告。",
+        "fee": "海滩免费进入。",
+        "advice": "这里适合留出时间慢慢看海。先确认入口、沙地和树荫的位置，再沿沙滩走一圈。",
+        "features": "小巧的沙滩和大型海水浴场风貌有别。沙后有松树和凉亭，可以坐下看一会儿海。",
+        "about": "这是县南面南涯里单独设立的海水浴场。襄阳观光资料将岸边鱼类和贝类列为这里的观察对象。",
+        "transport": "从休休庵向南前往渔村海滩，使用地址南涯里 600-14 号。这里和南涯 3 里海水浴场各有自己的入口。",
+        "route": [
+          "从南涯里的渔村海滩入口进去。",
+          "沿沙地边缘走，辨认凉亭和松林的方向。",
+          "在树荫下休息，再返回入口。"
+        ],
+        "tips": "靠近礁石和水边观察时，请让生物留在原处。浪变大时退往干沙区。",
+        "photo": "从凉亭一侧取景，把松树放画面一角，用广角纳入海水和沙滩。",
+        "stay": "喜欢安静散步可住南涯里；以用餐为主则可选便于步行或乘车去南涯港的位置。"
+      },
+      "en": {
+        "name": "Gaetmaeul Beach",
+        "intro": "Spend time on a modest beach in Namae-ri and sit by the shore beneath the pines.",
+        "hours": "The shore is open year-round. Check posted notices before swimming.",
+        "fee": "Beach access is free.",
+        "advice": "Give yourself time to sit and see the water. Locate the shade and sand when you arrive, then take a loop around the shore.",
+        "features": "The small beach has a different scale from Yangyang's major bathing beaches. Pines and a pavilion behind the sand offer a place to sit facing the water.",
+        "about": "This is a distinct bathing beach in Namae-ri, Hyeonnam-myeon. Yangyang County highlights the fish and shellfish along the coast as a point of interest.",
+        "transport": "Head south from Hyuhyuam and set your destination to Gaetmaeul Beach at 600-14 Namae-ri. The entrance is separate from Namae 3-ri Beach.",
+        "route": [
+          "Enter from the Gaetmaeul Beach access in Namae-ri.",
+          "Follow the edge of the sand and locate the pavilion and pine grove.",
+          "Pause in the shade and return to the entrance."
+        ],
+        "tips": "Observe wildlife in place when visiting rocks or the water's edge. Move back onto dry sand if the waves pick up.",
+        "photo": "Take a wide frame from the pavilion side, with a pine at the edge of the image and the empty sand and sea beyond.",
+        "stay": "Stay in Namae-ri for quiet morning walks. For dining, consider somewhere with a convenient route to Namaehang Port."
+      },
+      "ja": {
+        "name": "ケンマウル海岸",
+        "intro": "南涯里のこぢんまりとした浜で海を眺め、松の間のあずまやでひと休みできます。",
+        "hours": "海岸は通年開放です。遊泳できるかは当日の掲示を確認してください。",
+        "fee": "海岸への入場は無料です。",
+        "advice": "潮風を感じながらのんびり過ごすのに向いています。入口で砂浜と日陰の位置を確認してから、浜を一周しましょう。",
+        "features": "大きな海水浴場とは違う小規模な砂浜が広がります。背後の松やあずまやから、腰を下ろして海を眺められます。",
+        "about": "県南面南涯里にある独立した海水浴場です。襄陽郡の観光案内は、海辺で見られる魚や貝を見どころに挙げています。",
+        "transport": "休休庵から南へ向かい、南涯里600-14のケンマウル海岸を指定します。南涯3里海水浴場とは入口が異なります。",
+        "route": [
+          "南涯里のケンマウル海岸入口から入ります。",
+          "砂地の縁を歩き、あずまやと松林の方向を確認します。",
+          "日陰で一服して入口へ戻ります。"
+        ],
+        "tips": "岩場や水辺で生き物はそのまま観察し、波が強くなったら乾いた砂地へ下がってください。",
+        "photo": "あずまや側から松を画面の端に配し、砂地と海を広く撮りましょう。",
+        "stay": "静かな散歩なら南涯里、食事を重視するなら南涯港へ歩きやすいか移動しやすい場所に宿を取ると便利です。"
+      }
+    },
+    "group": 0
+  },
+  {
+    "slug": "namae-3ri-beach",
+    "mapQuery": "남애3리해수욕장 양양 안남애길 31",
+    "address": "강원특별자치도 양양군 현남면 안남애길 31",
+    "source": "https://tour.yangyang.go.kr/pub/yyexperience.do?mode=v&seq=143",
+    "photo": "https://tour.yangyang.go.kr/dzSmart/upfiles/Tours/2022June/24/1655428300_84a457d326fa6db010d2c1d4c0607928_thumb.jpg",
+    "phone": "+82-33-670-2518",
+    "operator": {
+      "ko": "양양군 관광과 해수욕장운영팀",
+      "zh": "襄阳郡旅游科海水浴场运营组",
+      "en": "Yangyang County Tourism Division, Beach Operations",
+      "ja": "襄陽郡観光課 海水浴場運営担当"
+    },
+    "operatorSource": "https://www.yangyang.go.kr/gw/portal/yyc_opinfo_guide_reparation",
+    "copy": {
+      "ko": {
+        "name": "남애3리해변",
+        "intro": "남애항 북쪽에서 넓은 모래사장을 걷고 항구 식사를 이어가기 좋은 해변입니다.",
+        "hours": "해변은 연중 개방합니다. 해수욕 구간과 운영 시간은 현장 안내를 따르세요.",
+        "fee": "해변 입장은 무료입니다.",
+        "advice": "가족 산책이라면 모래에서 먼저 시간을 보내고 점심은 항구 쪽에서 잡으세요. 바람이 거세면 물가에서 떨어진 쪽을 걸으세요.",
+        "features": "양양군이 약 1.3km로 소개하는 고운 모래사장입니다. 항구 가까이 있지만 백사장에서는 열린 바다 쪽으로 시야가 넓습니다.",
+        "about": "해변은 남애항의 북쪽에 자리하고 해변도로로 항구와 이어집니다. 해안 산책과 어촌 점심을 별개의 일정으로 조합할 수 있습니다.",
+        "transport": "휴휴암에서 남쪽으로 안남애길 31을 향합니다. 양양군은 해변이 남애항에서 북쪽으로 약 500m 떨어졌다고 안내합니다.",
+        "route": [
+          "안남애길에서 해변에 들어갑니다.",
+          "모래사장을 따라 걸으며 양쪽 끝의 해안선을 비교합니다.",
+          "해변도로로 나오고, 식사를 하려면 남애항 방향으로 이어갑니다."
+        ],
+        "tips": "입수 금지 표시를 지키고 어린이와 동행하세요. 항구까지 걸을 때 차량이 오가는 도로를 살피세요.",
+        "photo": "만의 곡선이 보이는 지점에서 발자국과 물결을 각각 화면 앞과 뒤에 두고 촬영하세요.",
+        "stay": "일찍 모래사장을 걷고 싶다면 안남애길 가까이, 식사와 항구 풍경이 우선이라면 남애항 가까이 묵으세요."
+      },
+      "zh": {
+        "name": "南涯 3 里海滩",
+        "intro": "先在南涯港北边的宽沙滩走一走，再到港口吃饭。",
+        "hours": "海滩全年开放。可游泳区和运营时间以现场公告为准。",
+        "fee": "海滩免费进入。",
+        "advice": "带孩子可先在沙滩停留，再把午饭安排在港边。风大时沿远离水边的一侧走。",
+        "features": "襄阳郡资料记载沙滩长约 1.3 公里，沙质细。虽然离港近，站在沙滩上仍能看到开阔海面。",
+        "about": "海滩位于南涯港北侧，经海滨路与港口相连，可把看海和渔港午饭安排在同一天。",
+        "transport": "从休休庵向南，导航至安南涯路 31 号。襄阳郡将这处沙滩标在南涯港以北约 500 米。",
+        "route": [
+          "从安南涯路一侧进入海滩。",
+          "沿沙滩散步，对比两端的海岸轮廓。",
+          "回到海滨公路，想吃饭可继续往南涯港。"
+        ],
+        "tips": "遵守禁止下水标志，并陪同孩子。沿海滨路前往港区时注意车辆。",
+        "photo": "选能看到海湾弧线的位置，把沙上脚印放近景、海浪放远景。",
+        "stay": "想清晨走沙滩可住安南涯路附近；更看重餐馆和渔港景致则可住南涯港附近。"
+      },
+      "en": {
+        "name": "Namae 3-ri Beach",
+        "intro": "A broad stretch of sand north of Namaehang Port, handy for a walk before a meal at the harbor.",
+        "hours": "The beach is open year-round. Follow posted bathing zones and hours.",
+        "fee": "Beach access is free.",
+        "advice": "Start on the sand for a family walk and save lunch for the port. When the wind is strong, keep your route back from the waterline.",
+        "features": "Yangyang County describes around 1.3 km of fine sand. Although the port is close, the beach looks out over open water.",
+        "about": "The shore lies north of Namaehang Port and connects to it by the coast road. A beach walk and a harbor lunch work as separate stops in the same trip.",
+        "transport": "Head south from Hyuhyuam to 31 Annamae-gil. Yangyang County places the beach about 500 m north of the port.",
+        "route": [
+          "Enter the beach from Annamae-gil.",
+          "Walk along the sand and compare the outline at each end of the beach.",
+          "Return to the coastal road and follow it toward the port for lunch."
+        ],
+        "tips": "Observe no-swimming signs and accompany children. Watch for vehicles if walking on to the port.",
+        "photo": "Find a view that shows the curve of the bay and place footprints in the foreground and the waves beyond.",
+        "stay": "Stay near Annamae-gil for an early beach walk or close to the port if you want restaurants and harbor views."
+      },
+      "ja": {
+        "name": "南涯3里海岸",
+        "intro": "南涯港の北に続く広い砂浜を歩き、そのまま港へ食事に向かえる海岸です。",
+        "hours": "海岸は通年開放です。遊泳区域と運営時間は現地の案内に従ってください。",
+        "fee": "海岸への入場は無料です。",
+        "advice": "家族で行くなら、先に浜で過ごし、昼食は港周辺に。風が強い日は波打ち際から離れて歩きましょう。",
+        "features": "襄陽郡の案内では約1.3kmのきめ細かな砂浜です。港に近くても砂浜からは開けた海を見渡せます。",
+        "about": "南涯港の北にあり、海岸道路で港とつながっています。浜歩きと漁港での昼食を別々の立ち寄り先として組み合わせられます。",
+        "transport": "休休庵から南へ向かい、アンナメキル31を入力します。郡の案内では南涯港の北約500mです。",
+        "route": [
+          "アンナメキル側から砂浜に入ります。",
+          "砂浜を歩き、両端の海岸線の形を見比べます。",
+          "海岸道路へ戻り、食事をするなら南涯港へ向かいます。"
+        ],
+        "tips": "遊泳禁止の表示を守り、子どもに付き添いましょう。海岸道路を港へ歩くときは車に注意してください。",
+        "photo": "湾のカーブが見える場所から、手前に砂の足跡、奥に波を配して撮影しましょう。",
+        "stay": "早朝の浜歩きならアンナメキル周辺、食事と漁港の風景を重視するなら南涯港の近くが便利です。"
+      }
+    },
+    "group": 0
+  },
+  {
+    "slug": "jigyeong-beach",
+    "mapQuery": "지경해수욕장 양양 동해대로 62",
+    "address": "강원특별자치도 양양군 현남면 동해대로 62",
+    "source": "https://tour.yangyang.go.kr/pub/yysea.do?mode=v&seq=122",
+    "photo": "https://tour.yangyang.go.kr/dzSmart/upfiles/Tours/2022June/24/1655427750_123f55d96f57b332590d789945fec147_thumb.jpg",
+    "phone": "+82-33-670-2518",
+    "operator": {
+      "ko": "지경리 마을 (여름 해수욕장 운영)",
+      "zh": "地境里村（运营夏季海水浴场）",
+      "en": "Jigyeong-ri village (seasonal bathing beach operation)",
+      "ja": "地境里の村（夏季海水浴場の運営）"
+    },
+    "operatorSource": "https://tour.yangyang.go.kr/pub/yysea.do?mode=v&seq=122",
+    "copy": {
+      "ko": {
+        "name": "지경해변",
+        "intro": "양양과 강릉의 경계 가까이에서 파도와 소나무 숲을 같이 바라볼 수 있는 해변입니다.",
+        "hours": "해변은 연중 개방합니다. 마을에서 운영하는 간이해수욕장은 여름철에만 개장하므로 입수는 현장 안내를 따르세요.",
+        "fee": "해변 입장은 무료입니다. 캠핑과 방갈로는 이용 조건과 요금을 개별 확인하세요.",
+        "advice": "강릉으로 넘어가는 해안 드라이브 중 산책을 넣기 좋습니다. 여름에 야영하려면 숙영 구역과 운영 일정을 먼저 확인하세요.",
+        "features": "양양의 남쪽 끝에 가까운 모래사장 뒤로 송림이 자리합니다. 해변 관광 안내에는 송림 야영과 방갈로 시설이 소개되어 있습니다.",
+        "about": "지경리는 양양군과 강릉시의 경계에 있습니다. 양양군 안내에 따르면 여름 간이해수욕장의 운영은 지경리 마을이 맡습니다.",
+        "transport": "휴휴암에서 남쪽으로 동해대로 62에 있는 지경해변에 접근합니다. 내비게이션에 주소를 함께 입력해 원포리 등 이웃 해변과 구분하세요.",
+        "route": [
+          "동해대로에서 지경해변 입구로 진입합니다.",
+          "송림 쪽에서 바다 방향으로 걸어 모래사장을 조망합니다.",
+          "마른 모래를 따라 해변을 걸은 뒤, 돌아가는 길 또는 강릉 방향 여정을 이어갑니다."
+        ],
+        "tips": "바람이 강하거나 파도가 큰 날에는 마른 모래에 머무르세요. 야영이나 불 사용은 현장 규정을 따르세요.",
+        "photo": "송림 가장자리에서 가지 사이로 수평선을 넣은 뒤, 해변에서는 포말이 대각선으로 이어지는 모습을 찍어보세요.",
+        "stay": "야영을 계획했다면 지경리의 운영 시설을 확인하세요. 다음 날 강릉을 둘러볼 일정이면 주문진이나 강릉 북부 숙소도 편합니다."
+      },
+      "zh": {
+        "name": "地境海滩",
+        "intro": "靠近襄阳与江陵交界，可以把松林与浪线一起纳入视野。",
+        "hours": "海滩全年开放。村里运营的季节性海水浴场仅在夏季开设，下水请听从现场指引。",
+        "fee": "海滩免费进入。露营与小木屋的开放条件及价格需分开查询。",
+        "advice": "适合安排在开车前往江陵的海岸线上。夏季打算露营，先查清允许扎营的区块和运营日期。",
+        "features": "沙岸靠近襄阳南端，背后长着松林。海滩观光资料也介绍了松林露营及小木屋设施。",
+        "about": "地境里位于襄阳郡和江陵市交界。据襄阳郡旅游资料，村里负责夏季临时海水浴场的运营。",
+        "transport": "从休休庵向南，目的地输入东海大路 62 号地境海滩，以免与原浦里等相邻海滩混淆。",
+        "route": [
+          "从东海大路驶入地境海滩入口。",
+          "从松林一侧朝海走，先把沙岸地形看清。",
+          "沿干沙散步，再折返或继续向江陵。"
+        ],
+        "tips": "大风、大浪时留在干沙区。扎营和用火请遵守现场规定。",
+        "photo": "先从松林边缘借枝条框住海平线，再到沙滩上拍斜向排列的白色浪线。",
+        "stay": "计划露营可查询地境里的营地。第二天要去江陵，住注文津或江陵北部也方便。"
+      },
+      "en": {
+        "name": "Jigyeong Beach",
+        "intro": "A beach near the Yangyang–Gangneung boundary, with surf in front and a pine grove behind the sand.",
+        "hours": "The beach is open year-round. The village swimming beach runs in summer only. Follow local instructions for water access.",
+        "fee": "Beach access is free. Check operating terms and prices separately for camping and bungalows.",
+        "advice": "Break up a coastal drive toward Gangneung with a walk here. Check camping areas and operating dates ahead of a summer stay.",
+        "features": "Pines stand behind the sand near Yangyang's southern end. The tourism listing describes pine-grove camping and bungalow facilities.",
+        "about": "Jigyeong-ri is on the boundary of Yangyang County and Gangneung. The county identifies Jigyeong-ri village as the seasonal bathing beach operator.",
+        "transport": "Drive south from Hyuhyuam to Jigyeong Beach at 62 Donghae-daero. Include the address to distinguish it from nearby shores such as Wonpo-ri.",
+        "route": [
+          "Turn off Donghae-daero at the Jigyeong Beach entrance.",
+          "Walk toward the sea from the pines and take in the shape of the shore.",
+          "Continue along dry sand and then return or head on toward Gangneung."
+        ],
+        "tips": "Stay on dry sand in strong wind or heavy surf. Follow the site's camping and fire rules.",
+        "photo": "Frame the horizon through branches at the edge of the grove, then step onto the beach for a diagonal line of foam.",
+        "stay": "Check Jigyeong-ri's site for camping plans. Jumunjin or northern Gangneung can work well if you're exploring Gangneung the following day."
+      },
+      "ja": {
+        "name": "地境海岸",
+        "intro": "襄陽と江陵の境近くで、波と砂浜の後ろの松林を一緒に眺められる海岸です。",
+        "hours": "海岸は通年開放です。村が運営する季節海水浴場は夏のみ開設され、入水は現地の案内に従ってください。",
+        "fee": "海岸への入場は無料です。キャンプやバンガローは利用条件と料金を別途確認してください。",
+        "advice": "江陵へ海沿いをドライブするときの散歩に向いています。夏にキャンプをするなら区画と営業日を確認しておきましょう。",
+        "features": "襄陽南端に近い砂浜の背後に松林があります。観光案内には松林でのキャンプやバンガローも紹介されています。",
+        "about": "地境里は襄陽郡と江陵市の境にあります。襄陽郡によると、夏季の簡易海水浴場は地境里の村が運営しています。",
+        "transport": "休休庵から南へ、東海大路62の地境海岸へ。元浦里など近くの海岸と区別できるよう、住所も入力してください。",
+        "route": [
+          "東海大路から地境海岸の入口へ入ります。",
+          "松林側から海へ歩き、砂浜の形を見渡します。",
+          "乾いた砂を歩いて入口へ戻るか、江陵方面へ進みます。"
+        ],
+        "tips": "強風や高波の日は乾いた砂地にとどまってください。キャンプや火気は現地ルールに従いましょう。",
+        "photo": "松林の縁で枝の間に水平線を配して撮影し、浜へ出たら白波を斜めに収めます。",
+        "stay": "キャンプなら地境里の施設を確認。翌日江陵を巡るなら注文津や江陵北部の宿も便利です。"
+      }
+    },
+    "group": 0
+  }
+]

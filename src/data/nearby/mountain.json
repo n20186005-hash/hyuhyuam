@@ -1,0 +1,541 @@
+[
+  {
+    "slug": "osaek-mineral-spring",
+    "mapQuery": "오색약수터 양양군 서면 오색리",
+    "address": "강원특별자치도 양양군 서면 오색리",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=81011",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/92/2938492_image2_1.bmp",
+    "phone": "+82-33-672-2883",
+    "copy": {
+      "ko": {
+        "name": "오색약수터",
+        "intro": "오색리 계곡 바닥의 바위에서 철분을 함유한 탄산수가 솟는 남설악의 약수터입니다.",
+        "hours": "한국관광공사 안내는 24시간 개방이며, 계곡을 살피려면 낮에 방문하세요.",
+        "fee": "약수터 방문을 계획할 때는 주차장별 요금과 현장 이용 안내를 따로 확인하세요.",
+        "advice": "주전골 산행을 하지 않아도 마을과 약수터를 짧게 둘러볼 수 있습니다. 물이 흐르는 모습을 보려면 암반 가까이 내려가기 전 안전한 보행 구간부터 둘러보세요.",
+        "features": "개울가의 세 암반에서 솟는 약수와 주변의 바위 지형이 중심입니다. 해안의 암자에서 보던 파도 대신 좁은 계곡의 물길과 암반을 비교해 보세요.",
+        "about": "오색약수터는 양양읍 서쪽 오색리에 있습니다. 탄산과 철분을 함유한 물, 설악산으로 들어가는 위치와 함께 알려졌습니다.",
+        "transport": "차로는 서면 오색리 약수길 방면으로 접근하고 안내 표지에 따라 주차하세요. 오색약수터를 목적지로 잡으면 대청봉 등산 입구나 오색 온천과 구분할 수 있습니다.",
+        "route": [
+          "오색리 약수길에 도착해 약수터 표지를 찾습니다.",
+          "보행로에서 약수가 솟는 암반과 계곡을 살펴봅니다.",
+          "약수길로 돌아오거나 주전골의 개방 구간으로 이어 걷습니다."
+        ],
+        "tips": "젖은 바위에 올라가지 말고 현장 표시를 따라 이동하세요. 물을 마시려면 당일 음용 안내를 먼저 확인하세요.",
+        "photo": "통행에 방해가 되지 않는 보행로에서 낮은 각도로 개울과 샘 주변 암반을 함께 담아보세요.",
+        "stay": "다음 날 산행이 있으면 오색리에, 해안 방문이 중심이면 양양 시내나 낙산 인근에 숙소를 잡으세요."
+      },
+      "zh": {
+        "name": "五色药水泉",
+        "intro": "南雪岳五色里溪谷的岩床涌出含铁的天然碳酸泉水，村口一站就能看到山里的水路。",
+        "hours": "韩国观光公社列为全天开放，想看清溪谷建议白天到访。",
+        "fee": "请分别查看停车场收费和泉边当天的使用告示。",
+        "advice": "不走铸钱谷长线，也可以短游村落和泉眼。先沿安全步道看水流，再决定是否走近岩床。",
+        "features": "溪边三处岩床涌出泉水，是这一站的看点。把海岸庵寺旁的浪线和这里收窄的水道、岩床对照着看。",
+        "about": "药水泉位于襄阳邑以西的五色里。含铁和碳酸的泉水，以及通往雪岳山的地理位置，让这里成为游客认识五色里的地方。",
+        "transport": "开车向西面五色里药水路行驶，随标志停车。地图选五色药水泉，和大青峰登山口、五色温泉分开。",
+        "route": [
+          "到五色里药水路后找药水泉路牌。",
+          "从步道观察泉眼岩床与溪谷。",
+          "折回药水路，也可以接着走铸钱谷的开放路段。"
+        ],
+        "tips": "沿现场标记走，别踏上湿滑岩面。饮用之前先看当天的水质与饮用告示。",
+        "photo": "在不挡路的步道上降低拍摄角度，把溪水和泉眼周围的岩床一起拍进去。",
+        "stay": "次日爬山可住五色里，重点走海岸则住襄阳市区或洛山附近。"
+      },
+      "en": {
+        "name": "Osaek Mineral Spring",
+        "intro": "Iron-rich, naturally carbonated water rises from the rock bed of a brook in Osaek-ri on Seoraksan’s southern side.",
+        "hours": "The Korea Tourism Organization lists 24-hour access. Visit in daylight to see the brook and the rocks clearly.",
+        "fee": "Check parking charges and notices at the spring separately.",
+        "advice": "You can walk through the village and see the spring without committing to the Jujeongol hike. Start from the safe walkway before deciding whether to go closer to the rock bed.",
+        "features": "The spring emerges from three rocks beside the stream. Compare the narrow channel and exposed bedrock with the surf and rocks beside Hyuhyuam.",
+        "about": "Osaek Mineral Spring lies west of Yangyang-eup. The carbonated, iron-rich water and the village’s position on the way into Seoraksan helped make it a visitor stop.",
+        "transport": "Drive toward Yaksu-gil in Osaek-ri, Seo-myeon, and follow parking signs. Select the mineral spring on your map to distinguish it from the Daecheongbong trailhead and the hot springs.",
+        "route": [
+          "Arrive on Yaksu-gil and look for the mineral-spring signs.",
+          "Look down at the spring rocks and stream from the walkway.",
+          "Return to Yaksu-gil or continue onto the open portion of Jujeongol."
+        ],
+        "tips": "Keep to marked paths and stay off wet rocks. Read the day’s posted drinking-water guidance before trying the spring water.",
+        "photo": "From a spot that leaves the walkway clear, frame the brook and the rock around the spring from a low angle.",
+        "stay": "Stay in Osaek-ri for a hike the next morning, or around central Yangyang or Naksan if you are focusing on the coast."
+      },
+      "ja": {
+        "name": "五色薬水",
+        "intro": "南雪岳の五色里にある沢の岩盤から、鉄分を含む炭酸泉が湧き出します。",
+        "hours": "韓国観光公社の案内では24時間開放です。沢と岩を見やすい日中に訪ねましょう。",
+        "fee": "駐車料金と泉の当日の利用案内は別々に確認してください。",
+        "advice": "鋳銭谷を長く歩かなくても、集落と泉を短時間で見学できます。まず安全な歩道から水の流れを見て、岩盤へ近づくか判断しましょう。",
+        "features": "沢沿いの三つの岩から湧く水が見どころです。休休庵のそばの波打ち際と、この狭い流路や岩盤を見比べてみましょう。",
+        "about": "五色薬水は襄陽邑の西、五色里にあります。鉄分を含む炭酸泉と、雪岳山への道筋にある立地で知られてきました。",
+        "transport": "車は西面五色里の薬水キル方面へ向かい、標識に従って駐車します。地図で五色薬水を選ぶと、大青峰の登山口や五色温泉と区別できます。",
+        "route": [
+          "薬水キルに着いたら五色薬水の標識を探します。",
+          "歩道から湧出口の岩と沢を観察します。",
+          "薬水キルへ戻るか、鋳銭谷の開放区間へ進みます。"
+        ],
+        "tips": "案内に従い、ぬれた岩には上らないでください。飲む前に当日の飲用案内を確認しましょう。",
+        "photo": "通行を妨げない歩道で低い位置から、流れと湧出口の岩を一緒に写しましょう。",
+        "stay": "翌朝の登山なら五色里、海岸巡りが中心なら襄陽中心部や洛山周辺が便利です。"
+      }
+    },
+    "operator": {
+      "ko": "국립공원공단",
+      "zh": "韩国国立公园公团",
+      "en": "Korea National Park Service",
+      "ja": "韓国国立公園公団"
+    },
+    "operatorSource": "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V002",
+    "group": 3
+  },
+  {
+    "slug": "jujeongol-valley",
+    "mapQuery": "오색 주전골 용소폭포 탐방로 양양군 서면 약수길",
+    "address": "강원특별자치도 양양군 서면 약수길",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=97445",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/66/1955866_image2_1.jpg",
+    "phone": "+82-33-672-2883",
+    "copy": {
+      "ko": {
+        "name": "오색 주전골",
+        "intro": "오색약수터에서 용소폭포 쪽으로 계곡을 거슬러 오르며 남설악의 암벽과 단풍을 보는 길입니다.",
+        "hours": "한국관광공사 안내상 입산은 여름철 03:00, 겨울철 04:00부터 일몰까지입니다. 실제 개방 구간은 국립공원 통제 안내를 확인하세요.",
+        "fee": "탐방로 입장은 무료입니다. 차량을 가져오면 이용하는 주차장의 요금을 따로 보세요.",
+        "advice": "오색약수터 방향에서 시작하면 일행의 걸음에 따라 계곡 중간에 돌아오는 코스를 만들기 좋습니다. 단풍철에는 하산 시간을 넉넉히 잡으세요.",
+        "features": "좁아지는 골짜기 사이로 바위와 물길이 이어집니다. 가을에는 바위 벽과 단풍이 겹쳐 보이는 대목을 눈여겨보세요.",
+        "about": "주전골은 국립공원공단이 관리하는 남설악 계곡 탐방 구간입니다. 약수터와 용소폭포를 잇는 접근로가 남설악의 골짜기 지형을 보여 줍니다.",
+        "transport": "오색리 약수길 입구로 접근하세요. 흘림골의 도로변 예약 탐방 입구와 출발점이 다르므로 지도에서 오색 주전골을 선택하세요.",
+        "route": [
+          "약수터 주변에서 탐방 안내판을 읽고 출발합니다.",
+          "계곡을 따라 걸으며 바위 봉우리와 물길을 번갈아 살핍니다.",
+          "용소폭포 방면 개방 안내와 일행의 체력을 보고 반환점을 정합니다."
+        ],
+        "tips": "바위와 계단에 물기가 있거나 눈이 남아 있으면 속도를 줄이세요. 출입 통제선 바깥으로 나가지 마세요.",
+        "photo": "계곡 굽이에서 바위와 단풍을 함께 담으세요. 통행이 잦은 좁은 구간에서는 정차하지 말고 넓은 곳에서 찍으세요.",
+        "stay": "이른 시간에 입산하려면 오색리, 다음 일정이 해안이라면 양양읍 주변이 편합니다."
+      },
+      "zh": {
+        "name": "五色铸钱谷",
+        "intro": "从五色药水泉朝龙沼瀑布沿溪向上，近看南雪岳的岩壁和秋叶。",
+        "hours": "韩国观光公社列出的入山时段为夏季 03:00 起、冬季 04:00 起，直到日落。当天开放范围以国立公园通告为准。",
+        "fee": "步道免费进入，自驾请另查所用停车场收费。",
+        "advice": "从药水泉一侧出发，可以根据同行者脚程在溪谷中途折返。红叶季为下山多留一点时间。",
+        "features": "岩石和水流在逐渐收窄的谷地间交替出现。秋天留意红叶与岩壁重叠的角度。",
+        "about": "铸钱谷是韩国国立公园公团管理的南雪岳溪谷步道。泉眼至龙沼瀑布的通道能看清山体之间的溪谷地形。",
+        "transport": "从五色里药水路入口进入。这里和流林谷的公路边预约登山口是两个出发点，导航请选择五色铸钱谷。",
+        "route": [
+          "在药水泉附近读完步道告示再出发。",
+          "沿溪步行，交替看岩峰与水道。",
+          "根据龙沼瀑布方向开放情况和体力选择折返点。"
+        ],
+        "tips": "湿滑或残雪路段放慢速度，别越过游览管制线。",
+        "photo": "在溪谷转弯处把岩壁和红叶同框。狭窄路段行人多，找宽处再停下拍摄。",
+        "stay": "想早点进山可住五色里，下一站去海岸则住襄阳邑附近。"
+      },
+      "en": {
+        "name": "Osaek Jujeongol Valley",
+        "intro": "Follow the stream uphill from the Osaek Mineral Spring toward Yongsopokpo Falls to see the cliffs and autumn foliage of southern Seoraksan.",
+        "hours": "The Korea Tourism Organization lists entry from 03:00 in summer and 04:00 in winter, until sunset. Check national park notices for open sections on the day.",
+        "fee": "Trail entry is free. Drivers should check charges at the lot they use.",
+        "advice": "Starting at the spring makes it easy to turn back partway along the valley to suit the group’s pace. Leave extra time to descend in foliage season.",
+        "features": "The valley narrows around a mix of stream, rocks and cliff faces. In autumn, look for stretches where the rock walls line up behind the leaves.",
+        "about": "Jujeongol is a southern Seoraksan valley trail managed by the Korea National Park Service. The path between the spring and the waterfall shows the deep channels separating the mountain’s rock faces.",
+        "transport": "Approach from Yaksu-gil in Osaek-ri. Choose Osaek Jujeongol in navigation because the roadside reservation entrance for Heullimgol is a different starting point.",
+        "route": [
+          "Read the trail board near the spring before setting out.",
+          "Walk upstream and alternate views of the rocky peaks and the channel.",
+          "Use the posted access status toward Yongsopokpo and your group’s energy to set a turnaround point."
+        ],
+        "tips": "Slow down on wet or snowy stone and steps. Keep inside route barriers.",
+        "photo": "Photograph the cliffs and foliage together from a bend. Avoid stopping on the narrow sections and wait for a wider spot.",
+        "stay": "Stay in Osaek-ri for an early hike or near Yangyang-eup if your next stop is on the coast."
+      },
+      "ja": {
+        "name": "五色鋳銭谷",
+        "intro": "五色薬水から龍沼瀑布方面へ谷をさかのぼり、南雪岳の岩壁と紅葉を見上げる散策路です。",
+        "hours": "韓国観光公社による入山時間は夏季03:00から、冬季04:00から日没までです。当日の開放区間は国立公園の案内を確認してください。",
+        "fee": "遊歩道は無料です。車の場合は利用する駐車場の料金を別に確認しましょう。",
+        "advice": "薬水側から入れば、同行者のペースに合わせて谷の途中で折り返せます。紅葉期は下りの時間を多めに取りましょう。",
+        "features": "狭まる谷に水の流れと岩壁が続きます。秋には紅葉の後ろに岩壁が重なる場所を探してみましょう。",
+        "about": "鋳銭谷は韓国国立公園公団が管理する南雪岳の谷沿いの散策路です。湧水から瀑布への道では岩の間を通る谷筋を観察できます。",
+        "transport": "五色里の薬水キル側から入ります。道路沿いの予約制のフルリムゴル登山口とは出発点が異なるので、地図では五色鋳銭谷を選びましょう。",
+        "route": [
+          "薬水のそばでコースの案内を読んで出発します。",
+          "川沿いに歩きながら岩峰と流れを交互に眺めます。",
+          "龍沼瀑布方面の開放状況と同行者の体力を見て折り返し地点を決めます。"
+        ],
+        "tips": "岩や階段がぬれていたり雪が残っていたりする場所ではゆっくり歩き、立入規制線の外へ出ないでください。",
+        "photo": "谷の曲がり角から岩壁と紅葉を一緒に。狭い通路では立ち止まらず、広くなってから撮影しましょう。",
+        "stay": "朝早く登るなら五色里、次に海岸へ向かうなら襄陽邑周辺が便利です。"
+      }
+    },
+    "operator": {
+      "ko": "국립공원공단",
+      "zh": "韩国国立公园公团",
+      "en": "Korea National Park Service",
+      "ja": "韓国国立公園公団"
+    },
+    "operatorSource": "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V002",
+    "group": 3
+  },
+  {
+    "slug": "heullimgol-valley",
+    "mapQuery": "설악산 흘림골 탐방지원센터 양양 오색리",
+    "address": "강원특별자치도 양양군 서면 오색리 산1-71",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=188455",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/51/1955851_image2_1.jpg",
+    "phone": "+82-33-801-0900",
+    "copy": {
+      "ko": {
+        "name": "흘림골",
+        "intro": "남설악의 바위봉과 폭포 사이를 올라 용소폭포 삼거리로 이어지는 편도 탐방로입니다.",
+        "hours": "국립공원공단은 10–11월 예약제를 안내합니다. 10월 08:00–15:00, 11월 09:00–14:00이며, 일반 개방 기간에는 다른 입산시간을 적용합니다. 방문일 공지를 확인하세요.",
+        "fee": "탐방로 입장은 무료입니다. 10–11월 예약제 기간에는 온라인에서 입장 시간을 선택하세요.",
+        "advice": "탐방지원센터에서 용소폭포 삼거리까지 편도 약 3.1km, 국립공원공단 안내 약 2시간 30분입니다. 일방통행이므로 오색마을로 돌아오는 교통편을 먼저 정하세요.",
+        "features": "여심폭포와 등선대가 이어지며 높은 곳에서는 바위 능선이 겹쳐 보입니다. 오색약수터에서 출발하는 주전골 산책과 비교해 고도 변화가 큽니다.",
+        "about": "국립공원공단이 예약 방문을 운영하는 설악산 남쪽 계곡입니다. 산비탈의 물길과 솟은 봉우리 때문에 짧은 거리에서도 시야가 빠르게 달라집니다.",
+        "transport": "차는 오색마을 주차장에 두고, 흘림골 탐방지원센터까지 이동 수단을 정하세요. 국도 44호선 도로변에는 주차할 수 없습니다.",
+        "route": [
+          "탐방지원센터에서 당일 입장 안내를 확인합니다.",
+          "표지를 따라 여심폭포와 등선대 방향으로 올라갑니다.",
+          "용소폭포 삼거리까지 일방통행 구간을 걷고, 공원 안내에 따라 나옵니다."
+        ],
+        "tips": "출입이 통제되면 대체 코스로 바꾸고, 국립공원 안내가 허용한 경로만 이용하세요. 젖은 계단에서는 서둘러 내려오지 마세요.",
+        "photo": "등선대의 허용된 전망 구간에서 바위 능선을 가로로 담으세요. 계단에서는 먼저 뒤따르는 사람을 보내 주세요.",
+        "stay": "이른 입산 계획이면 오색리에 묵고, 차량과 식당 선택 폭이 필요하면 양양읍을 거점으로 삼으세요."
+      },
+      "zh": {
+        "name": "流林谷",
+        "intro": "在南雪岳的岩峰与瀑布间上行，沿单向步道走向龙沼瀑布三岔口。",
+        "hours": "韩国国立公园公团列出 10–11 月预约制时段，10 月 08:00–15:00、11 月 09:00–14:00；其他开放月份有不同的进山时段，出行前查看公告。",
+        "fee": "步道免费。10–11 月预约期间请在线选择入场时段。",
+        "advice": "从探访中心到龙沼瀑布三岔口单向约 3.1 公里，公园给出的参考用时为约 2 小时 30 分钟。先安排回五色村的交通。",
+        "features": "步道经过女深瀑布和登仙台，高处能看到层叠的岩脊。和药水泉起步的铸钱谷散步相比，坡度变化更明显。",
+        "about": "流林谷位于雪岳山南侧，韩国国立公园公团负责预约游览。山坡的水路和高耸岩峰让沿途视角变化很快。",
+        "transport": "在五色村停车后，预先安排去流林谷探访支援中心的交通。44 号国道沿线禁止停车。",
+        "route": [
+          "在支援中心确认当天进山信息。",
+          "沿标志朝女深瀑布、登仙台上行。",
+          "按单向步道走到龙沼瀑布三岔口，依公园指引离开。"
+        ],
+        "tips": "闭道时改走其他景点。只走公园允许开放的线路，湿台阶下坡别赶路。",
+        "photo": "在登仙台允许停留的观景处横拍岩脊层次。经过楼梯时，先让后方游客通过。",
+        "stay": "打算早进山可住五色里，想要较多交通和餐饮选择则以襄阳邑为基地。"
+      },
+      "en": {
+        "name": "Heullimgol Valley",
+        "intro": "A one-way trail climbs between the rocky peaks and waterfalls of southern Seoraksan to the Yongsopokpo Falls junction.",
+        "hours": "The Korea National Park Service lists reservations in October and November, with entry 08:00–15:00 in October and 09:00–14:00 in November. Other open months have different entry windows. Check the notice for your date.",
+        "fee": "Trail entry is free. Select an entry slot online during the October–November reservation period.",
+        "advice": "The park lists about 3.1 km and 2 hours 30 minutes one way from the support center to the Yongsopokpo Falls junction. Plan transport back to Osaek village before starting.",
+        "features": "The trail passes Yeosimpokpo Falls and Deungseondae. From higher ground, rocky ridges overlap in the view. Expect more elevation change than on a Jujeongol walk starting at the spring.",
+        "about": "The Korea National Park Service runs reservations for this valley on Seoraksan’s southern side. Watercourses and steep peaks create quickly changing views.",
+        "transport": "Park in Osaek village and arrange transport to Heullimgol Trail Support Center. Parking along National Route 44 is prohibited.",
+        "route": [
+          "Check the day’s entry instructions at the support center.",
+          "Follow signs uphill toward Yeosimpokpo Falls and Deungseondae.",
+          "Follow the one-way trail to the Yongsopokpo Falls junction and exit as directed by park signs."
+        ],
+        "tips": "Switch plans if access is suspended and stay on open trails. Take your time descending wet steps.",
+        "photo": "Frame overlapping ridges from a permitted viewpoint at Deungseondae. Let others pass before stopping near steps.",
+        "stay": "Stay in Osaek-ri for an early start or base yourself in Yangyang-eup for more transport and dining options."
+      },
+      "ja": {
+        "name": "フルリムゴル渓谷",
+        "intro": "南雪岳の岩峰と滝の間を上り、龍沼瀑布の分岐点へ向かう一方通行の登山道です。",
+        "hours": "韓国国立公園公団は10〜11月に予約制を案内しています。10月08:00〜15:00、11月09:00〜14:00で、その他の開放期間は入山時間が異なります。当日の案内を確認しましょう。",
+        "fee": "入場は無料です。10〜11月の予約期間は、オンラインで入山時刻を選択します。",
+        "advice": "探訪支援センターから龍沼瀑布の分岐点まで片道約3.1km、所要約2時間30分と公団は案内しています。一方通行なので、五色村へ戻る手段を先に手配しましょう。",
+        "features": "女深瀑布と登仙台が続き、高い場所では岩の稜線が幾重にも見えます。薬水から入る鋳銭谷の散策より高低差があります。",
+        "about": "雪岳山の南にある渓谷で、韓国国立公園公団が入場予約を運営します。斜面を流れる水とそそり立つ岩峰で、歩くにつれ景色が大きく変わります。",
+        "transport": "車は五色村の駐車場に置き、フルリムゴル探訪支援センターへの移動手段を手配します。国道44号の路上駐車は禁止です。",
+        "route": [
+          "探訪支援センターで当日の入山案内を確認します。",
+          "標識に沿って女深瀑布と登仙台方面へ上ります。",
+          "一方通行の道を龍沼瀑布の分岐点まで進み、公園の案内に従って退出します。"
+        ],
+        "tips": "通行止めなら行き先を変更し、開放中の道だけを歩きます。ぬれた階段を下るときは急がないでください。",
+        "photo": "登仙台の立入可能な展望場所から、重なる岩の稜線を横構図で撮ります。階段付近では後続の人を先に通しましょう。",
+        "stay": "早く入山したいなら五色里、交通や食事の選択肢を増やしたいなら襄陽邑に泊まりましょう。"
+      }
+    },
+    "operator": {
+      "ko": "국립공원공단",
+      "zh": "韩国国立公园公团",
+      "en": "Korea National Park Service",
+      "ja": "韓国国立公園公団"
+    },
+    "operatorSource": "https://res.knps.or.kr/contents/T/serviceGuide.do?parkId=B03&prdDvcd=T&vrteId=TB031XXX03",
+    "group": 3
+  },
+  {
+    "slug": "micheongol-recreational-forest",
+    "mapQuery": "국립 미천골자연휴양림 양양군 서면 미천골길 115",
+    "address": "강원특별자치도 양양군 서면 미천골길 115",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=98508",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/31/3493231_image2_1.jpg",
+    "phone": "+82-33-673-1806",
+    "copy": {
+      "ko": {
+        "name": "국립 미천골자연휴양림",
+        "intro": "구룡령 아래 미천골을 따라 숲길과 물소리, 통일신라 시대 절터를 한 번에 만날 수 있는 휴양림입니다.",
+        "hours": "한국관광공사 안내는 09:00–18:00, 화요일 휴무입니다. 숙박이나 프로그램은 숲나들e에서 별도로 확인하세요.",
+        "fee": "한국관광공사의 개인 입장료 안내는 어른 1,000원, 청소년 600원, 어린이 300원입니다. 숙박과 캠핑은 별도로 예약하세요.",
+        "advice": "짧게는 입구 부근의 선림원지와 계곡을 함께 둘러보고, 시간을 더 쓸 수 있다면 관리소에 열린 숲길 구간을 문의하세요.",
+        "features": "골짜기에는 작은 물줄기와 폭포가 이어지고, 숲에는 자작나무와 단풍나무 등 여러 나무가 자랍니다. 선림원지에서는 삼층석탑을 살펴보세요.",
+        "about": "미천골은 양양과 홍천을 잇는 구룡령 아래 골짜기입니다. 휴양림은 국립자연휴양림관리소가 운영하며, 계곡 입구 쪽에는 통일신라 선종 사찰이 있던 터가 남아 있습니다.",
+        "transport": "양양 서면에서 구룡령로를 따라 미천골길 115로 들어오세요. 국립 미천골자연휴양림을 목적지로 잡고 입구 주차 안내를 따르세요.",
+        "route": [
+          "입구에서 입장과 탐방 구간을 확인합니다.",
+          "선림원지의 삼층석탑과 남은 석조 유물을 둘러봅니다.",
+          "계곡 곁의 열린 숲길을 짧게 걸은 뒤 입구로 돌아옵니다."
+        ],
+        "tips": "긴 임도는 걷는 시간이 더 들므로 일몰과 폐장 시각을 함께 고려하세요. 계곡물 가까이에서는 구역별 출입 표시를 지켜 주세요.",
+        "photo": "물길을 내려다볼 수 있는 보행 구간에서 물과 숲을 한 화면에 담아보세요. 밟기 쉬운 넓은 길에서만 삼각대를 사용하세요.",
+        "stay": "숲에서 자고 싶다면 산림휴양관이나 캠핑장을 미리 찾아보세요. 해안 여행과 묶는다면 양양읍에서도 접근할 수 있습니다."
+      },
+      "zh": {
+        "name": "国立米川谷自然休养林",
+        "intro": "九龙江山口下方，米川谷沿线有林间步道、溪流与统一新罗时期寺址。",
+        "hours": "韩国观光公社列出的时间为 09:00–18:00，周二休息。住宿和活动另查韩国森林休养预约平台。",
+        "fee": "韩国观光公社列出的个人门票为成人 1,000 韩元、青少年 600 韩元、儿童 300 韩元。住宿和营地另订。",
+        "advice": "短游可以把入口附近的禅林院寺址和溪谷排在一起，有更多时间可向管理处询问当天开放的林间路段。",
+        "features": "溪谷内有小水道和瀑布，林中生长着桦树、枫树等树种。在禅林院寺址可细看三层石塔。",
+        "about": "米川谷坐落在连接襄阳与洪川的九龙江山口下方。休养林由国立自然休养林管理所管理，谷口附近留有统一新罗时期禅宗寺院遗址。",
+        "transport": "自襄阳郡西面沿九龙江路驶入米川谷路 115 号，导航请选择国立米川谷自然休养林，按入口标志停车。",
+        "route": [
+          "在入口确认入场事宜和开放路段。",
+          "在禅林院寺址看三层石塔和石质遗物。",
+          "沿开放的溪边林间路短走一段后回入口。"
+        ],
+        "tips": "长林道耗时更多，同时考虑日落和闭园时间。靠近溪水时遵守各段进出标记。",
+        "photo": "从能俯看水流的步道拍下溪水和树林。用三脚架时找宽阔而平整的地方。",
+        "stay": "想在林中留宿可提前看休养林的住宿和营地，想把海岸和林场串在一起也可住襄阳邑。"
+      },
+      "en": {
+        "name": "Micheongol National Recreational Forest",
+        "intro": "Below Guryongnyeong Pass, forest paths, running water and a Unified Silla temple site share the Micheongol valley.",
+        "hours": "The Korea Tourism Organization lists 09:00–18:00 and Tuesday closure. Check Forest Trip separately for stays and programs.",
+        "fee": "The individual entrance fees published by the Korea Tourism Organization are ₩1,000 for adults, ₩600 for teens and ₩300 for children. Book lodging or camping separately.",
+        "advice": "For a short visit, combine Seollimwon Temple Site near the entrance with a walk beside the valley. With more time, ask the office which forest paths are open that day.",
+        "features": "Streams and small waterfalls run through the valley. Birch and maple are among the forest’s trees. Look for the three-story stone pagoda at Seollimwon.",
+        "about": "Micheongol lies below Guryongnyeong Pass between Yangyang and Hongcheon. The National Recreation Forest Management Office operates the forest, and the valley entrance preserves the site of a Unified Silla Seon Buddhist temple.",
+        "transport": "From Seo-myeon, follow Guryongnyeong-ro to 115 Micheongol-gil. Navigate to the national recreational forest and use the signed parking areas at the entrance.",
+        "route": [
+          "Check admission and open routes at the entrance.",
+          "Visit the three-story pagoda and surviving stone features at Seollimwon.",
+          "Walk a short open stretch beside the stream and return to the entrance."
+        ],
+        "tips": "Longer forest roads take more time. Allow for the close of the forest and sunset, and observe local access signs near the water.",
+        "photo": "Use a walkway overlooking the stream to frame water and trees together. Set up a tripod only where the ground is wide and level.",
+        "stay": "For a forest stay, check its lodging or campground in advance. Yangyang-eup works as a base for combining the forest with the coast."
+      },
+      "ja": {
+        "name": "国立ミチョンゴル自然休養林",
+        "intro": "九龍嶺のふもとの渓谷沿いで、森の道、水の流れ、統一新羅時代の寺院跡を巡れます。",
+        "hours": "韓国観光公社の案内では09:00〜18:00で火曜日休業です。宿泊や体験は森林休養予約サイトで別途確認しましょう。",
+        "fee": "韓国観光公社が案内する個人入場料は大人1,000ウォン、青少年600ウォン、子ども300ウォンです。宿泊とキャンプは別途予約します。",
+        "advice": "短い滞在なら入口付近の禅林院跡と渓谷を組み合わせ、時間があれば管理所で当日歩ける森林路を尋ねましょう。",
+        "features": "谷には小さな流れや滝が続き、カバノキやカエデなどが育ちます。禅林院跡では三重石塔を見てみましょう。",
+        "about": "ミチョンゴルは襄陽と洪川を結ぶ九龍嶺のふもとにあります。国立自然休養林管理所が休養林を運営し、谷の入口付近には統一新羅時代の禅宗寺院跡が残ります。",
+        "transport": "西面から九龍嶺路を経てミチョンゴルキル115へ。地図では国立ミチョンゴル自然休養林を選び、入口の駐車案内に従います。",
+        "route": [
+          "入口で入場案内と開放区間を確認します。",
+          "禅林院跡で三重石塔と残る石造遺物を見学します。",
+          "開放中の沢沿いの道を少し歩いて入口へ戻ります。"
+        ],
+        "tips": "長い林道には時間がかかるため日没と閉園時刻を見て行程を決めます。水辺の立入案内を守ってください。",
+        "photo": "水を見下ろせる歩道から沢と木々を一緒に撮りましょう。三脚は広く平らな場所だけで使います。",
+        "stay": "森に泊まるなら宿泊棟やキャンプ場を事前に確認し、海岸と組み合わせるなら襄陽邑を拠点にできます。"
+      }
+    },
+    "operator": {
+      "ko": "산림청 국립자연휴양림관리소",
+      "zh": "韩国山林厅国立自然休养林管理所",
+      "en": "Korea Forest Service National Recreation Forest Management Office",
+      "ja": "韓国山林庁国立自然休養林管理所"
+    },
+    "operatorSource": "https://www.foresttrip.go.kr/pot/rm/ug/selectRsrvtTermsView.do?hmpgId=0112&menuId=004004&ruleId=300",
+    "group": 3
+  },
+  {
+    "slug": "hangyeryeong-pass",
+    "mapQuery": "한계령휴게소 오색령 양양군 서면",
+    "address": "강원특별자치도 양양군 서면 대청봉길 1 일대",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=112010",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/39/2711539_image2_1.jpg",
+    "phone": "+82-33-672-2883",
+    "copy": {
+      "ko": {
+        "name": "오색령·한계령",
+        "intro": "양양과 인제를 잇는 국도 44호선의 해발 1,004m 고개에서 남설악 산줄기를 바라보는 곳입니다.",
+        "hours": "한국관광공사는 고개가 24시간 개방된다고 안내합니다. 기상에 따른 도로 통제와 등산로 통제, 휴게소 영업 시간은 각각 확인하세요.",
+        "fee": "고개에서 풍경을 보는 데 별도 입장권이 필요하지 않습니다. 휴게소 구매 비용은 별도입니다.",
+        "advice": "맑은 날 산줄기를 보고 쉬어 가는 드라이브 코스로 잡으세요. 등산을 시작하지 않아도 허용된 보행 구역에서 조망을 즐길 수 있습니다.",
+        "features": "해발 1,004m 고갯마루에서 양양과 인제 사이의 산등성이를 바라봅니다. 도로가 능선의 낮은 부분을 통과하는 모습을 눈여겨보세요.",
+        "about": "양양에서는 오색령, 인제에서는 한계령으로 부릅니다. 물자를 옮기던 옛 길을 따라 1981년 한계령 도로가 개통했고 지금은 국도 44호선이 지납니다.",
+        "transport": "양양에서 오색리를 거쳐 국도 44호선으로 오릅니다. 정차할 곳을 찾을 때는 한계령휴게소를 지도에서 선택하고 지정된 공간을 이용하세요.",
+        "route": [
+          "국도 44호선에서 고갯마루의 지정 정차 공간으로 들어갑니다.",
+          "허용된 보행 구역에서 산의 겹과 고갯길을 봅니다.",
+          "날씨와 차량 흐름을 확인한 뒤 목적지로 이어 갑니다."
+        ],
+        "tips": "도로 가장자리에 서거나 주행 중 운전자가 촬영하지 마세요. 운무나 눈이 있을 때는 출발 전에 도로 통제 여부를 확인하세요.",
+        "photo": "차도 밖 허용된 자리에서 가까운 능선을 전경으로 하고 멀리 이어지는 산줄기를 한 화면에 담아보세요.",
+        "stay": "고개를 이른 시간에 지나려면 양양 방면의 오색리 또는 다음 목적지 방향의 인제를 거점으로 잡을 수 있습니다."
+      },
+      "zh": {
+        "name": "五色岭·寒溪岭",
+        "intro": "在连接襄阳与麟蹄的 44 号国道上，海拔 1,004 米的山口是看南雪岳山脊的一站。",
+        "hours": "韩国观光公社列为全天开放。请分别核对天气引起的道路封闭、登山道管制和休息站营业时间。",
+        "fee": "在山口看景无需另购门票，休息站消费另计。",
+        "advice": "晴天可把这里排为自驾休息点。无需启程爬山，也可在允许步行的区域看山景。",
+        "features": "从海拔 1,004 米的鞍部眺望襄阳与麟蹄之间的山脊，看看公路如何穿过两侧山体的低处。",
+        "about": "襄阳一侧称五色岭，麟蹄一侧称寒溪岭。旧时有物资在山口两侧转运，寒溪岭公路于 1981 年开通，如今这里是 44 号国道的一段。",
+        "transport": "从襄阳经五色里沿 44 号国道上山，找停车地点请选择寒溪岭休息站，只在指定位置停车。",
+        "route": [
+          "从 44 号国道驶入山口的指定停靠区。",
+          "在允许步行的区域看山脊层次与山口公路。",
+          "看清天气和车流后再继续驾车。"
+        ],
+        "tips": "别站上公路边缘，驾驶时不要拍摄。预报有积雪和云雾时，出发前查道路管制。",
+        "photo": "从车道外允许停留的地方，以近山脊作前景，将远山一并拍进去。",
+        "stay": "想早些经过山口，可住襄阳侧的五色里，也可按后续行程住麟蹄。"
+      },
+      "en": {
+        "name": "Osaengnyeong (Hangyeryeong) Pass",
+        "intro": "National Route 44 crosses this 1,004-meter pass between Yangyang and Inje, with views across southern Seoraksan.",
+        "hours": "The Korea Tourism Organization lists 24-hour access to the pass. Check weather-related road closures, trail restrictions and rest area hours separately.",
+        "fee": "There is no separate ticket to see the pass. Purchases at the rest area are separate.",
+        "advice": "Use the pass as a driving break for views on a clear day. You can see the landscape from a permitted pedestrian area without starting a mountain hike.",
+        "features": "From the 1,004-meter saddle, look across the ridges between Yangyang and Inje. Notice how the road crosses the lower point in the ridgeline.",
+        "about": "Yangyang calls the pass Osaengnyeong, while in Inje it is known as Hangyeryeong. Once a supply route across the mountains, the pass gained a modern road in 1981 and now carries National Route 44.",
+        "transport": "Drive up Route 44 from Yangyang via Osaek-ri. Use Hangyeryeong Rest Area for navigation and park only in designated spaces.",
+        "route": [
+          "Pull into the designated stop from National Route 44.",
+          "View the layered ridges and road from permitted pedestrian areas.",
+          "Check weather and traffic before continuing your drive."
+        ],
+        "tips": "Keep clear of the roadway and let passengers take any photos from a vehicle. Check for road restrictions before setting out in fog or snow.",
+        "photo": "From a permitted place off the road, frame a near ridge in front of the mountains beyond.",
+        "stay": "For an early crossing, choose Osaek-ri on the Yangyang side or base yourself in Inje if your next destination lies that way."
+      },
+      "ja": {
+        "name": "五色嶺・寒渓嶺",
+        "intro": "襄陽と麟蹄を結ぶ国道44号の標高1,004mの峠で、南雪岳の山並みを見渡せます。",
+        "hours": "韓国観光公社は峠を24時間開放と案内しています。天候による道路規制、登山道の閉鎖、休憩所の営業時間は別々に確認しましょう。",
+        "fee": "峠の景色を見るための入場券は不要です。休憩所での買い物は別料金です。",
+        "advice": "晴れた日のドライブ休憩に組み込みましょう。登山を始めなくても、歩行可能な場所から山景を楽しめます。",
+        "features": "標高1,004mの鞍部から襄陽と麟蹄の間の稜線を眺めます。道路が山並みの低いところを抜ける形に注目しましょう。",
+        "about": "襄陽側では五色嶺、麟蹄側では寒渓嶺と呼びます。かつて物資を運んだ峠に1981年に道路が開通し、現在は国道44号が通ります。",
+        "transport": "襄陽から五色里を経由し、国道44号を上ります。地図で寒渓嶺休憩所を選び、指定された場所に駐車します。",
+        "route": [
+          "国道44号から峠の指定停車区画に入ります。",
+          "歩行可能な場所から重なる稜線と峠道を見ます。",
+          "天候と車の流れを確かめてから次の目的地へ進みます。"
+        ],
+        "tips": "車道の端に立たず、運転中は撮影しないでください。霧や雪の予報がある場合は出発前に道路規制を確認しましょう。",
+        "photo": "車道外で立ち止まれる場所に立ち、手前の尾根を入れて奥の山並みを写しましょう。",
+        "stay": "早く峠を越えるなら襄陽側の五色里、先の目的地によっては麟蹄にも泊まれます。"
+      }
+    },
+    "group": 3
+  },
+  {
+    "slug": "jinjeonsa-temple-site",
+    "mapQuery": "양양 진전사지 삼층석탑 강현면 둔전리 100-2",
+    "address": "강원특별자치도 양양군 강현면 둔전리 100-2",
+    "source": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1113201220000&pageNo=1_1_1_1",
+    "photo": "https://www.heritage.go.kr/unisearch/images/national_treasure/thumb/1612129.jpg",
+    "phone": "",
+    "copy": {
+      "ko": {
+        "name": "진전사지 삼층석탑",
+        "intro": "둔전리 옛 절터에 남은 통일신라 삼층석탑과 기단의 조각을 살펴보는 조용한 문화유산 방문입니다.",
+        "hours": "조각을 보기 좋은 낮에 방문하고 현장 출입 안내를 따르세요.",
+        "fee": "국가유산포털의 현장 관리 안내를 따르세요. 전시나 별도 체험을 함께 잡을 때는 해당 시설의 비용을 각각 확인하세요.",
+        "advice": "낙산사의 현역 사찰과 함께 둘러보면 오래된 절터에 남는 것과 지금 사찰에서 볼 수 있는 것을 비교하기 좋습니다. 먼저 탑 전체 비례를 보고 기단의 인물상에 시선을 옮겨 보세요.",
+        "features": "두 층으로 쌓은 기단 위에 세 층의 몸돌과 지붕돌이 놓입니다. 아래쪽의 비천상과 위쪽 기단의 팔부중 조각이 세부 관찰 포인트입니다.",
+        "about": "국가유산청은 통일신라 시대의 삼층석탑을 1966년 국보로 지정했으며, 국가유산포털은 양양군을 관리자로 명시합니다. 탑이 서 있는 자리는 옛 진전사의 터입니다.",
+        "transport": "강현면 둔전리 100-2의 진전사지 삼층석탑을 목적지로 잡으세요. 인근의 승탑과 삼층석탑은 위치가 같지 않으니 지도 이름을 확인합니다.",
+        "route": [
+          "둔전리에서 삼층석탑 표시를 따라 접근합니다.",
+          "탑과 거리를 두고 전체 비례와 지붕돌의 선을 봅니다.",
+          "허용 동선 안에서 기단의 양쪽 조각을 살펴보고 돌아갑니다."
+        ],
+        "tips": "석탑의 돌에 기대거나 경계 안으로 들어가지 마세요. 사진과 관람은 바깥쪽 지정 동선에서 합니다.",
+        "photo": "탑 전체는 한걸음 뒤에서 세로로 담고, 기단의 조각은 허용 범위 안에서 줌을 사용해 가까이 보세요.",
+        "stay": "강현면에서 낙산 일정을 이어가면 낙산 인근 숙소가 편하고, 여러 방향을 오간다면 양양읍을 거점으로 삼으세요."
+      },
+      "zh": {
+        "name": "陈田寺址三层石塔",
+        "intro": "到屯田里古寺址，从塔身比例看到石台基雕刻，近距离认识统一新罗的三层石塔。",
+        "hours": "白天更容易看清雕刻，请遵循现场出入告示。",
+        "fee": "请遵循国家遗产门户及现场管理指引；如同时安排其他展览或活动，分别查看各设施费用。",
+        "advice": "可与仍在使用的洛山寺连游，比较古寺址保存下来的石造遗物与现在的寺院空间。先看塔的整体比例，再观察基座人物像。",
+        "features": "两层基座上叠放三层塔身和石屋檐；下层飞天与上层基座八部众是细看的地方。",
+        "about": "韩国国家遗产厅把统一新罗时代的石塔列为国宝，指定于 1966 年，并在门户中列襄阳郡为管理方。石塔所在位置是原陈田寺址。",
+        "transport": "导航到降岘面屯田里 100-2 的陈田寺址三层石塔。附近另有僧塔，选地图时请核对名称。",
+        "route": [
+          "到屯田里沿三层石塔标志走。",
+          "保持距离观察整体比例和石屋檐线条。",
+          "沿允许步行的路线看台基两侧雕刻后折返。"
+        ],
+        "tips": "不要倚靠石塔或越过围界。观赏和拍摄只在外围允许范围进行。",
+        "photo": "全塔用竖构图并退一步拍，台基雕刻则在允许区域用变焦观察。",
+        "stay": "接着游降岘面洛山可住洛山附近，要兼顾不同方向则以襄阳邑为基地。"
+      },
+      "en": {
+        "name": "Three-story Stone Pagoda at Jinjeonsa Temple Site",
+        "intro": "Visit the former temple precinct in Dunjeon-ri to see a Unified Silla stone pagoda and the figures carved into its base.",
+        "hours": "Go in daylight to see the reliefs clearly and follow the access signs at the site.",
+        "fee": "Follow the Korea Heritage Service and posted visitor guidance. Check fees separately if you are combining this stop with another exhibit or program.",
+        "advice": "Pair the ruins with the active Naksansa Temple to compare the stonework that survives at a former temple with a functioning precinct. Look at the full proportions of the pagoda before examining the figures on its base.",
+        "features": "Three stone stories and roofs stand on a two-tier base. Look at the celestial figures below and the eight guardian figures carved onto the upper base.",
+        "about": "The Korea Heritage Service designated the Unified Silla pagoda a National Treasure in 1966 and lists Yangyang County as its manager. The pagoda stands on the former Jinjeonsa Temple site.",
+        "transport": "Navigate to the three-story pagoda at 100-2 Dunjeon-ri, Ganghyeon-myeon. Verify the map name because the nearby monk’s stupa is at a different spot.",
+        "route": [
+          "Follow signs for the three-story pagoda from Dunjeon-ri.",
+          "Step back to see its proportions and the stone rooflines.",
+          "Walk on the permitted route to see the reliefs from both sides before leaving."
+        ],
+        "tips": "Keep off the stones and outside barriers. View and photograph from the permitted outer route.",
+        "photo": "Use a vertical frame for the whole tower, then zoom in on the base reliefs from a permitted position.",
+        "stay": "Stay around Naksan if continuing through Ganghyeon-myeon, or use Yangyang-eup as a base for travel in several directions."
+      },
+      "ja": {
+        "name": "陳田寺跡三層石塔",
+        "intro": "屯田里の寺院跡で、統一新羅の三層石塔と基壇に彫られた像をじっくり見られます。",
+        "hours": "彫刻が見やすい日中に訪れ、現地の立入案内に従ってください。",
+        "fee": "国家遺産ポータルと現地の利用案内に従います。ほかの展示や体験を組み合わせる場合は、各施設の料金を個別に確認しましょう。",
+        "advice": "現在も使われている洛山寺と一緒に巡ると、旧寺院に残った石造物と現役の境内を見比べられます。先に塔全体を眺めてから基壇の像に目を移しましょう。",
+        "features": "二段の基壇に三層の塔身と屋根石が重なります。下段の飛天像と上段の八部衆の浮彫に注目してください。",
+        "about": "韓国国家遺産庁は統一新羅時代の石塔を1966年に国宝に指定し、遺産ポータルでは襄陽郡を管理者としています。塔は旧陳田寺の跡地に残ります。",
+        "transport": "降峴面屯田里100-2の陳田寺跡三層石塔を目指します。近くの僧塔は別の地点なので、地図の表示名を確認しましょう。",
+        "route": [
+          "屯田里で三層石塔の標識をたどります。",
+          "少し離れて塔の比率と屋根石の輪郭を見ます。",
+          "許可された見学路から基壇の両側の浮彫を見て戻ります。"
+        ],
+        "tips": "石にもたれたり囲いの内側へ入ったりせず、外側の見学可能な場所から見学と撮影をしましょう。",
+        "photo": "塔全体は一歩下がって縦構図にし、基壇の彫刻は許可された場所からズームで観察しましょう。",
+        "stay": "降峴面で洛山へも行くなら洛山周辺、各方面を巡るなら襄陽邑が拠点になります。"
+      }
+    },
+    "operator": {
+      "ko": "양양군",
+      "zh": "襄阳郡",
+      "en": "Yangyang County",
+      "ja": "襄陽郡"
+    },
+    "operatorSource": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1113201220000&pageNo=1_1_1_1",
+    "photoSourceName": {
+      "ko": "국가유산청 국가유산포털",
+      "zh": "韩国国家遗产厅国家遗产门户",
+      "en": "Korea Heritage Service National Heritage Portal",
+      "ja": "韓国国家遺産庁国家遺産ポータル"
+    },
+    "group": 3
+  }
+]

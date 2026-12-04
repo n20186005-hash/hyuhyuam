@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { languagesList } from '../../../i18n/ui';
 import { nearbyLabels, places } from '../../../data/nearby';
+import { nearbyUi } from '../../../data/nearby-ui';
 
 export function getStaticPaths() {
   return languagesList.flatMap((lang) =>
@@ -13,9 +14,17 @@ const { lang, slug } = Astro.params;
 const { place } = Astro.props;
 const labels = nearbyLabels[lang];
 const copy = place.copy[lang];
+const ui = nearbyUi[lang];
+const review = place.review;
+const photoCredit = place.photoSourceName?.[lang] ?? place.photoCredit;
+const reviewCount = review && ui.reviewCount(new Intl.NumberFormat(lang).format(review.count));
+const reviewDate = review && new Intl.DateTimeFormat(lang, {dateStyle: 'medium', timeZone: 'UTC'}).format(new Date(review.date));
+const related = places.filter((other) => other.slug !== slug && (other.group ?? 0) === (place.group ?? 0)).slice(0, 4);
 const path = `nearby/${slug}`;
 const image = { src: `/nearby/${slug}.jpg`, alt: copy.name };
-const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.mapQuery)}`;
+const mapParams = new URLSearchParams({ api: '1', query: place.mapQuery });
+if (place.mapPlaceId) mapParams.set('query_place_id', place.mapPlaceId);
+const map = `https://www.google.com/maps/search/?${mapParams}`;
 const url = new URL(`/${lang}/${path}/`, Astro.site).href;
 const entity = {
   '@context': 'https://schema.org',
@@ -37,24 +46,40 @@ const answers = [copy.hours, copy.fee, copy.transport, copy.photo, copy.stay];
     <h1 class="mt-4 font-display text-3xl font-bold sm:text-5xl">{copy.name}</h1>
     <p class="mt-3 text-lg">{copy.intro}</p>
     <p class="mt-3">{copy.hours}</p>
+    {review?.rating && <p class="mt-2">
+      <a class="underline underline-offset-4" href="#reviews">{review.rating.toFixed(1)}/5 · {reviewCount}</a>
+    </p>}
     <a class="mt-3 inline-block underline underline-offset-4" href={map}>{labels.map}</a>
+    <a class="mt-3 ml-4 inline-block underline underline-offset-4" href="#reviews">{ui.reviews}</a>
     <figure class="mt-6">
       <img class="aspect-[3/2] w-full rounded-xl object-cover" src={image.src} alt={image.alt} fetchpriority="high" />
-      <figcaption class="mt-2 text-sm"><a class="underline" href={place.source}>{labels.source}</a></figcaption>
+      <figcaption class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+        <a class="underline" href={place.source}>{place.photo ? ui.source : labels.source}</a>
+        {place.photo && <a class="underline" href={place.photo}>{photoCredit ?? ui.photoSource}</a>}
+        {place.accessSource && <a class="underline" href={place.accessSource}>{labels.hours}</a>}
+      </figcaption>
     </figure>
+    <section class="mt-8">
+      <h2 class="font-display text-2xl font-semibold">{labels.about}</h2>
+      <p class="mt-2">{copy.about}</p>
+      {place.operator?.[lang] && <>
+        <h3 class="mt-4 text-lg font-semibold">{ui.operator}</h3>
+        <p class="mt-1">{place.operator[lang]}</p>
+        <a class="mt-1 inline-block text-sm underline" href={place.operatorSource ?? place.source}>{ui.source}</a>
+      </>}
+    </section>
     <section class="mt-8 rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5">
       <h2 class="font-display text-2xl font-semibold">{labels.facts}</h2>
       <dl class="mt-3 grid gap-x-5 gap-y-2 sm:grid-cols-[max-content_1fr]">
         <dt class="font-medium">{labels.map}</dt><dd>{place.address}</dd>
         <dt class="font-medium">{labels.hours}</dt><dd>{copy.hours}</dd>
         <dt class="font-medium">{labels.fee}</dt><dd>{copy.fee}</dd>
-        <dt class="font-medium">{labels.contact}</dt><dd><a class="underline" href={`tel:${place.phone}`}>{place.phone}</a></dd>
+        {place.phone && <><dt class="font-medium">{labels.contact}</dt><dd><a class="underline" href={`tel:${place.phone}`}>{place.phone}</a></dd></>}
       </dl>
     </section>
     {[
       [labels.advice, copy.advice],
       [labels.features, copy.features],
-      [labels.about, copy.about],
       [labels.transport, copy.transport],
     ].map(([heading, body]) => (
       <section class="mt-8">
@@ -87,6 +112,15 @@ const answers = [copy.hours, copy.fee, copy.transport, copy.photo, copy.stay];
         </details>
       ))}
     </section>
+    <section id="reviews" class="mt-8 scroll-mt-24">
+      <h2 class="font-display text-2xl font-semibold">{ui.reviews}</h2>
+      {review && <p class="mt-2">
+        {review.rating && <strong>{review.rating.toFixed(1)}/5 · </strong>}
+        <a class="underline" href={review.sourceUrl}>{review.sourceName} · {reviewCount}</a>
+        {' · '}<time datetime={review.date}>{reviewDate}</time>
+      </p>}
+      <a class="mt-2 inline-block underline underline-offset-4" href={map}>{ui.mapReviews}</a>
+    </section>
     <section class="mt-8">
       <h2 class="font-display text-2xl font-semibold">{labels.map}</h2>
       <a class="mt-2 inline-block underline underline-offset-4" href={map}>{place.address}</a>
@@ -94,7 +128,7 @@ const answers = [copy.hours, copy.fee, copy.transport, copy.photo, copy.stay];
     <nav class="mt-10 border-t border-[var(--border-color)] pt-5" aria-label={labels.title}>
       <h2 class="font-display text-2xl font-semibold"><a class="underline" href={`/${lang}/nearby/`}>{labels.title}</a></h2>
       <ul class="mt-3 space-y-2">
-        {places.filter((other) => other.slug !== slug).map((other) => (
+        {related.map((other) => (
           <li><a class="underline" href={`/${lang}/nearby/${other.slug}/`}>{other.copy[lang].name}</a></li>
         ))}
       </ul>

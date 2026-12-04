@@ -1,4 +1,10 @@
 import { languagesList } from '../i18n/ui';
+import south from './nearby/south.json';
+import central from './nearby/central.json';
+import north from './nearby/north.json';
+import mountain from './nearby/mountain.json';
+import extra from './nearby/extra.json';
+import jumunjin from './nearby/jumunjin.json';
 
 type Language = typeof languagesList[number];
 type Copy = {
@@ -15,21 +21,48 @@ type Copy = {
   photo: string;
   stay: string;
 };
-type Place = {
+export type Place = {
   slug: string;
+  group?: number;
   mapQuery: string;
+  mapPlaceId?: string;
   address: string;
   source: string;
   phone: string;
+  photo?: string;
+  operator?: Partial<Record<Language, string>>;
+  operatorSource?: string;
+  accessSource?: string;
+  photoCredit?: string;
+  photoSourceName?: Partial<Record<Language, string>>;
+  review?: {
+    rating?: number;
+    count: number;
+    date: string;
+    sourceName: string;
+    sourceUrl: string;
+  };
   copy: Record<Language, Copy>;
 };
 
-export const places: Place[] = [
+const initialPlaces: Place[] = [
   {
     slug: 'ingu-beach',
-    mapQuery: '인구해수욕장 양양 12 인구항길',
+    mapQuery: '인구해변 양양 현남면',
+    mapPlaceId: 'ChIJQXx9RnZW318RvnA7KKW7hHs',
+    review: {
+      rating: 4.0, count: 82, date: '2026-12-04', sourceName: 'Google Maps',
+      sourceUrl: 'https://www.google.com/maps/search/?api=1&query=%EC%9D%B8%EA%B5%AC%ED%95%B4%EB%B3%80&query_place_id=ChIJQXx9RnZW318RvnA7KKW7hHs',
+    },
     address: '강원특별자치도 양양군 현남면 인구항길 12',
     source: 'https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=112680',
+    operatorSource: 'https://gunsoo.yangyang.go.kr/gw/portal/yyc_opinfo_guide_reparation',
+    operator: {
+      ko: '양양군 관광 부서의 해수욕장 운영팀이 인구해수욕장 운영을 담당합니다. 서핑 강습은 각 업체가 운영합니다.',
+      zh: '襄阳郡旅游部门的海水浴场运营组负责浴场运营。冲浪课程由各店自行经营。',
+      en: 'Yangyang County’s tourism department handles bathing beach operations. Surf schools operate their own lessons.',
+      ja: '襄陽郡の観光部門にある海水浴場運営チームが海水浴場を担当します。サーフィン教室は各事業者が運営します。',
+    },
     phone: '+82-33-670-2518',
     copy: {
       ko: {
@@ -85,55 +118,67 @@ export const places: Place[] = [
   {
     slug: 'jukdo-observatory',
     mapQuery: '죽도 전망대 양양 현남면 인구리 1-1',
+    review: {
+      rating: 4.4, count: 41, date: '2026-12-04', sourceName: 'Google Maps',
+      sourceUrl: 'https://www.google.com/maps/place/Jukdo+Observatory/data=!4m4!3m3!1s0x5fdf57bf5edaf273:0x8daa86598d8dafee!16s%2Fg%2F11j09tnmg6',
+    },
     address: '강원특별자치도 양양군 현남면 인구리 1-1',
     source: 'https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=220852',
+    operatorSource: 'https://yangyangcouncil.go.kr/viewer/minutes/6467.do',
+    accessSource: 'https://tour.yangyang.go.kr/pub/yy10view.do?mode=v&seq=167',
+    operator: {
+      ko: '죽도 전망대는 양양군의 현남면 소재지 정비사업으로 조성됐습니다. 방문 문의는 양양군 관광 안내로 연결됩니다.',
+      zh: '竹岛展望台由襄阳郡在县南面整治项目中建设。游客可向襄阳郡旅游部门咨询。',
+      en: 'Yangyang County built the observatory through its Hyeonnam-myeon improvement project. Direct visitor inquiries to the county tourism office.',
+      ja: '竹島展望台は襄陽郡の県南面整備事業で造られました。見学については襄陽郡の観光案内に問い合わせられます。',
+    },
     phone: '+82-33-670-2397',
     copy: {
       ko: {
         name: '죽도정과 죽도 전망대', intro: '인구해수욕장과 죽도해변 사이에서 숲길을 올라 두 해변과 동해를 한눈에 내려다봅니다.',
-        hours: '한국관광공사 안내 기준 연중 24시간 개방합니다.', fee: '입장료는 무료입니다.',
+        hours: '양양군 안내 기준 4월 1일~10월 31일 06:00~20:00, 11월 1일~3월 31일 07:00~18:00에 출입할 수 있습니다.', fee: '입장료는 무료입니다.',
         advice: '해변 산책에 전망대 한 곳을 더하고 싶을 때 들르세요. 첫 방문은 숲길과 갈림길이 잘 보이는 낮이 편합니다.',
         features: '소나무와 대나무 사이에 정자가 있고, 옆 전망대에 오르면 바다와 해안선이 펼쳐집니다.',
-        about: '죽도는 둘레가 약 1km인 작은 섬이었으며 지금은 육지와 이어집니다. 숲길과 해안 산책로가 가까워 짧은 코스로 묶기 좋습니다.',
+        about: '죽도는 둘레가 약 1km인 작은 섬이었으며 지금은 육지와 이어집니다. 숲길과 해안 산책로가 가까워 짧은 코스로 묶기 좋습니다. 1965년에 세운 죽도정의 팔각지붕과 정면 세 칸, 측면 두 칸을 눈여겨보세요.',
         transport: '휴휴암에서 인구리 방면으로 이동한 뒤 지도에서 양양 죽도 전망대를 고르세요. 현장에 주차장과 화장실이 있습니다.',
         route: ['인구리에서 죽도 입구를 찾습니다.', '숲길로 올라 죽도정에서 쉽니다.', '옆 전망대를 돌아보고 해안 산책로로 내려갑니다.'],
-        tips: '비가 온 뒤에는 젖은 계단과 바닥을 조심하세요. 일출을 보러 가면 해가 뜨기 전 숲길에서 손전등을 사용하세요.',
+        tips: '비가 온 뒤에는 젖은 계단과 바닥을 조심하세요. 일출 시간이 입구 개방보다 이르면 개방된 해변에서 먼저 바다를 보세요.',
         photo: '정자 근처에서는 소나무를 앞에 넣고, 전망대에서는 해안선이 길게 이어지도록 넓게 담아보세요.',
         stay: '일출을 볼 계획이라면 인구리 근처 숙소를 고르면 이른 아침 이동이 짧습니다.',
       },
       zh: {
         name: '竹岛亭与竹岛展望台', intro: '在仁邱海水浴场和竹岛海滩之间走进树林，上到高处俯看两侧海滩与东海。',
-        hours: '韩国观光公社列为全年 24 小时开放。', fee: '免费入场。',
+        hours: '襄阳郡公布的出入时间为 4 月 1 日至 10 月 31 日 06:00–20:00，11 月 1 日至次年 3 月 31 日 07:00–18:00。', fee: '免费入场。',
         advice: '想给海滩散步加一处制高点，就来这里。第一次走建议选白天，林间小径和岔路容易辨认。',
         features: '竹岛亭坐落在松林和竹林之间。登上旁边的展望台，可以看见展开的海面和两侧海岸。',
-        about: '竹岛原是一座周长约 1 公里的小岛，如今与陆地相连。林间小径紧邻沿海步道，适合串成一段短线路。',
+        about: '竹岛原是一座周长约 1 公里的小岛，如今与陆地相连。林间小径紧邻沿海步道，适合串成一段短线路。竹岛亭建于 1965 年，可留意八角屋顶，以及正面三开间、侧面两开间的格局。',
         transport: '从休休庵前往仁邱里，导航时选襄阳的竹岛展望台。景点设有停车场和洗手间。',
         route: ['从仁邱里找到竹岛入口。', '沿林间小径上行，在竹岛亭休息。', '到旁边的展望台看海，再下到沿海步道。'],
-        tips: '雨后留意湿滑台阶和地面。若看日出，天亮前在林间路上用手电照明。',
+        tips: '雨后留意湿滑台阶和地面。日出早于山门开放时，先去已开放的海滩看日出。',
         photo: '在亭旁把松树放进前景，到展望台再用广角拍延伸出去的海岸线。',
         stay: '计划看日出可住仁邱里附近，清晨到入口的路程较短。',
       },
       en: {
         name: 'Jukdojeong Pavilion and Jukdo Observatory', intro: 'Climb the wooded headland between Ingu and Jukdo beaches for a view across both shores and the East Sea.',
-        hours: 'The Korea Tourism Organization lists 24-hour access year-round.', fee: 'Admission is free.',
+        hours: 'Yangyang County lists access from 06:00 to 20:00 April 1–October 31 and from 07:00 to 18:00 November 1–March 31.', fee: 'Admission is free.',
         advice: 'Add the observatory when you want a high viewpoint on a beach walk. Daylight makes the forest path and its junctions easier to follow on a first visit.',
         features: 'The pavilion sits among pines and bamboo. The observatory alongside it opens up views over the sea and coastline.',
-        about: 'Jukdo was a small island about 1 km around. Now connected to the mainland, it has a forest path and a coastal walk you can combine in one short outing.',
+        about: 'Jukdo was a small island about 1 km around. Now connected to the mainland, it has a forest path and a coastal walk you can combine in one short outing. The pavilion dates to 1965. Look for its octagonal roof and three front bays, with two bays along each side.',
         transport: 'Travel from Hyuhyuam toward Ingu-ri and select the observatory in Yangyang on your map. Parking and restrooms are available.',
         route: ['Find the Jukdo entrance from Ingu-ri.', 'Climb the forest path and pause at Jukdojeong Pavilion.', 'Take in the observatory view, then descend to the coastal path.'],
-        tips: 'Watch for slick steps and paths after rain. If you come for sunrise, bring a light for the forest path before dawn.',
+        tips: 'Watch for slick steps and paths after rain. If sunrise is before the gate opens, watch it from an open beach first.',
         photo: 'Use a pine branch as foreground near the pavilion and a wide frame for the long sweep of coast from the observatory.',
         stay: 'Stay near Ingu-ri to keep the trip to the trailhead short on a sunrise morning.',
       },
       ja: {
         name: '竹島亭と竹島展望台', intro: '仁邱海水浴場と竹島海岸の間にある林を登り、両側の浜と東海を見渡します。',
-        hours: '韓国観光公社の案内では通年24時間開放です。', fee: '入場無料です。',
+        hours: '襄陽郡の案内では4月1日〜10月31日は06:00〜20:00、11月1日〜3月31日は07:00〜18:00に入れます。', fee: '入場無料です。',
         advice: '海岸散歩に高台を一つ加えたいときに立ち寄りましょう。初めてなら分岐が見やすい日中が歩きやすいです。',
         features: '松と竹の間に竹島亭が建ち、隣の展望台から海と海岸線を見渡せます。',
-        about: '竹島は周囲約1kmの小さな島で、現在は陸続きです。林の道と海沿いの遊歩道を短いコースにまとめられます。',
+        about: '竹島は周囲約1kmの小さな島で、現在は陸続きです。林の道と海沿いの遊歩道を短いコースにまとめられます。1965年に建てられた竹島亭では、八角の屋根と正面三間・側面二間の構成に注目してください。',
         transport: '休休庵から仁邱里へ向かい、地図では襄陽の竹島展望台を選びます。駐車場とトイレがあります。',
         route: ['仁邱里から竹島の入口へ向かいます。', '林の道を登り竹島亭で休憩します。', '隣の展望台から海を眺め、海沿いの遊歩道へ下ります。'],
-        tips: '雨上がりはぬれた階段や路面に注意してください。日の出を見に行く場合は、夜明け前の林の道を照らすライトを持ちましょう。',
+        tips: '雨上がりはぬれた階段や路面に注意してください。日の出が入口の開門より早いときは、先に開放されている砂浜から眺めましょう。',
         photo: '竹島亭の近くでは松を手前に入れ、展望台では長く続く海岸線を広角で撮ってみましょう。',
         stay: '日の出を見るなら仁邱里周辺に泊まると、早朝の入口までの移動が短くなります。',
       },
@@ -141,9 +186,20 @@ export const places: Place[] = [
   },
   {
     slug: 'namae-port',
-    mapQuery: '남애항 양양 매바위길 138',
+    mapQuery: '남애항 양양 현남면',
     address: '강원특별자치도 양양군 현남면 매바위길 138',
     source: 'https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=75134',
+    operatorSource: 'https://tour.yangyang.go.kr/pub/vs_susan.do',
+    operator: {
+      ko: '남애항은 국가어항이며, 양양군청 해양수산과가 항구를 관리합니다.',
+      zh: '南涯港是国家渔港，由襄阳郡海洋水产科管理。',
+      en: 'Namaehang is a national fishing port managed by Yangyang County’s Marine Affairs and Fisheries Division.',
+      ja: '南涯港は国家漁港で、襄陽郡の海洋水産課が管理しています。',
+    },
+    review: {
+      rating: 4.2, count: 87, date: '2026-12-04', sourceName: 'Google Maps',
+      sourceUrl: 'https://www.google.com/maps/search/?api=1&query=%EB%82%A8%EC%95%A0%ED%95%AD%20%EC%96%91%EC%96%91%20%ED%98%84%EB%82%A8%EB%A9%B4',
+    },
     phone: '+82-33-670-2397',
     copy: {
       ko: {
@@ -197,6 +253,8 @@ export const places: Place[] = [
     },
   },
 ];
+
+export const places: Place[] = [...initialPlaces, ...south, ...central, ...north, ...mountain, ...extra, ...jumunjin];
 
 export const nearbyLabels = {
   ko: {

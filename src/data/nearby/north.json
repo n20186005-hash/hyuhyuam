@@ -1,0 +1,528 @@
+[
+  {
+    "slug": "naksansa-temple",
+    "mapQuery": "낙산사 양양 강현면",
+    "address": "강원특별자치도 양양군 강현면 낙산사로 100",
+    "source": "https://www.kh.or.kr/visit/kor/road/2/view.do?key=2408220002",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/50/3331650_image2_1.jpg",
+    "phone": "+82-33-672-2447",
+    "copy": {
+      "en": {
+        "name": "Naksansa Temple",
+        "intro": "A hilltop Buddhist complex overlooking the East Sea, with wooded courtyards, a cliffside pavilion and a 16-metre Guanyin statue.",
+        "hours": "The Korea Heritage Agency lists opening from 06:00 to 17:30, with last entry at 17:00. Follow the current hours posted at the gate.",
+        "fee": "General admission is free. The Korea Tourism Organization lists parking at ₩4,000. Templestay is booked separately through Naksansa.",
+        "advice": "Allow time for slopes and steps between the upper courts and the coastal path. Go early if you want to pause at Uisangdae before the day’s visitors arrive.",
+        "features": "In the Wontongbojeon courtyard, look from the seven-storey stone pagoda to the patterned tile-and-earth wall. The upper statue terrace opens out over the coast.",
+        "about": "Buddhist monk Uisang founded Naksansa in 671 during the Silla period. The present buildings reflect successive restorations, including rebuilding after the 2005 wildfire. The temple administers visits and runs its Templestay program.",
+        "transport": "From Hyuhyuam, drive north to Naksansa-ro in Ganghyeon-myeon and follow signs to temple parking. For a short visit focused on the coast, choose an entrance near Uisangdae.",
+        "route": [
+          "Begin at the gate and climb into the main temple courts.",
+          "Continue uphill to see the seaside Guanyin from the upper terrace.",
+          "Follow the permitted coastal path to Uisangdae, then return to your chosen gate."
+        ],
+        "tips": "This is an active place of worship. Keep voices low near the halls and stay behind barriers along the cliffs.",
+        "photo": "From the public Uisangdae path, use the branches as foreground and keep the pavilion roof in the frame. For stone details, try the softer light in the main courtyard.",
+        "stay": "Stay near Naksan Beach for an early start, or book Templestay through the temple if you want to take part in its program."
+      },
+      "zh": {
+        "name": "洛山寺",
+        "intro": "面向东海的山坡寺院，林间院落、悬崖边的义湘台和高 16 米的观音像各有不同的看点。",
+        "hours": "韩国国家遗产振兴院列出的开放时间为 06:00–17:30，17:00 停止入场。当天时间请看山门公告。",
+        "fee": "普通参观免费。韩国观光公社列出的停车费为 4,000 韩元。寺院体验须另向洛山寺预约。",
+        "advice": "在高处院落和沿海小路之间行走时留出爬坡、走台阶的时间。想在游客较少时看义湘台，可以早点到。",
+        "features": "圆通宝殿前可从七层石塔看向以瓦和土砌成的花纹墙。高处观音像平台则能眺望海岸。",
+        "about": "新罗时期，义湘大师于 671 年创建洛山寺。现存建筑历经多次修复，包括 2005 年山火后的重建。寺院负责参观安排，并运营寺院体验项目。",
+        "transport": "从休休庵驾车北上，前往降岘面洛山寺路，依指示驶入寺院停车场。若主要看海岸，可选靠近义湘台的入口。",
+        "route": [
+          "从山门出发，上行进入主院落。",
+          "继续上坡，在高处平台看海水观音像。",
+          "沿开放的滨海小路走到义湘台，再返回所选入口。"
+        ],
+        "tips": "这里仍是礼佛场所，经过殿堂时放低音量，悬崖沿线请留在护栏内。",
+        "photo": "从义湘台公共步道拍摄，把树枝放在前景并保留亭顶。拍石塔细节可利用主院落较柔和的光线。",
+        "stay": "计划早到，可住洛山海水浴场附近。想参加寺院活动，可通过寺方预约寺院体验。"
+      },
+      "ko": {
+        "name": "낙산사",
+        "intro": "동해가 내려다보이는 언덕 사찰에서 숲속 전각, 벼랑 위 의상대, 높이 16m 해수관음상을 차례로 만납니다.",
+        "hours": "국가유산진흥원 안내는 06:00~17:30, 입장 마감 17:00입니다. 당일 시간은 사찰 출입구 공지를 확인하세요.",
+        "fee": "일반 관람은 무료입니다. 한국관광공사 안내 주차 요금은 4,000원이며 템플스테이는 낙산사에 별도 예약합니다.",
+        "advice": "위쪽 전각과 해안길 사이에는 경사와 계단이 있어 여유 있게 걸으세요. 의상대에서 조용히 머물고 싶다면 이른 시간에 방문하세요.",
+        "features": "원통보전 마당에서 칠층석탑을 살펴보고, 기와와 흙으로 무늬를 낸 담장을 따라 시선을 옮겨보세요. 해수관음상 앞에서는 해안이 넓게 열립니다.",
+        "about": "신라의 승려 의상이 671년에 창건했습니다. 현재 모습에는 여러 차례의 복원과 2005년 산불 이후의 재건이 반영돼 있습니다. 낙산사는 관람과 템플스테이를 운영합니다.",
+        "transport": "휴휴암에서 북쪽 강현면 낙산사로로 이동해 사찰 주차 안내를 따르세요. 해안 구간 위주로 짧게 둘러보려면 의상대 쪽 출입구를 이용하세요.",
+        "route": [
+          "출입구에서 중심 전각이 모인 마당으로 올라갑니다.",
+          "언덕을 더 올라 해수관음상과 동해를 바라봅니다.",
+          "개방된 해안길로 의상대를 본 뒤 들어온 출입구로 돌아갑니다."
+        ],
+        "tips": "법당 근처에서 목소리를 낮추고 벼랑길에서는 난간 안으로 걸으세요. 예불이 이어지는 사찰입니다.",
+        "photo": "의상대 공용 탐방로에서 나뭇가지를 전경에 두고 정자 지붕까지 담아보세요. 석탑 세부는 중심 마당의 부드러운 빛을 이용하세요.",
+        "stay": "일찍 출발하려면 낙산해변 주변에 머무세요. 사찰 프로그램에 참여하려면 낙산사를 통해 템플스테이를 예약하세요."
+      },
+      "ja": {
+        "name": "洛山寺",
+        "intro": "東海を望む丘の仏教寺院。林の中の堂宇、断崖の義湘台、高さ16mの海水観音像を巡ります。",
+        "hours": "韓国国家遺産振興院の案内では06:00〜17:30、入場は17:00までです。当日は山門の掲示に従ってください。",
+        "fee": "一般拝観は無料です。韓国観光公社の駐車案内は4,000ウォンです。テンプルステイは洛山寺で別途予約します。",
+        "advice": "上の境内と海沿いの道の間には坂や階段があります。義湘台で静かに過ごしたいなら早めに訪れましょう。",
+        "features": "円通宝殿の前では七重石塔と、瓦や土で模様をつくった塀を見比べられます。海水観音像の広場からは海岸が広く見渡せます。",
+        "about": "新羅の僧・義湘が671年に創建しました。現在の境内には数度の修復と、2005年の山火事後の再建が反映されています。拝観とテンプルステイは洛山寺が運営します。",
+        "transport": "休休庵から北へ車で進み、降峴面の洛山寺路で駐車場の案内に従います。海沿いを中心に短時間で回るなら義湘台側の入口が便利です。",
+        "route": [
+          "山門から主要な堂宇のある境内へ上がります。",
+          "さらに坂を上り、海水観音像と東海を眺めます。",
+          "通行できる海沿いの道で義湘台まで歩き、入った門へ戻ります。"
+        ],
+        "tips": "祈りの場なので堂宇のそばでは静かに歩き、崖沿いでは柵の内側にとどまってください。",
+        "photo": "義湘台の公開歩道から、枝を前景にしてあずまやの屋根を入れます。石塔の細部は境内の柔らかな光で撮りましょう。",
+        "stay": "早朝の拝観には洛山海水浴場周辺が便利です。寺の行事に参加したい場合は、洛山寺でテンプルステイを予約してください。"
+      }
+    },
+    "group": 2,
+    "operator": {
+      "ko": "낙산사가 사찰 관람과 템플스테이를 운영합니다.",
+      "zh": "洛山寺负责寺院参观和寺院体验项目。",
+      "en": "Naksansa Temple oversees visits to the temple and runs its Templestay program.",
+      "ja": "洛山寺が境内の参拝案内とテンプルステイを運営します。"
+    },
+    "operatorSource": "https://www.naksansa.or.kr/"
+  },
+  {
+    "slug": "naksan-beach",
+    "mapQuery": "낙산해수욕장 양양 해맞이길 59",
+    "address": "강원특별자치도 양양군 해맞이길 59",
+    "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=103274",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/31/2745231_image2_1.jpg",
+    "phone": "+82-33-670-2518",
+    "copy": {
+      "en": {
+        "name": "Naksan Beach",
+        "intro": "A broad stretch of sand framed by pines, with Naksanhang Port at one end and the Namdaecheon river mouth beyond the other.",
+        "hours": "The shore is accessible year-round. The published bathing hours are 09:00–18:00 during the swimming season. Follow beach flags and notices on the day.",
+        "fee": "Beach access and the public parking listed by the tourism guide are free.",
+        "advice": "For sunrise, use the open central beach. For a shorter walk with places to stop, stay near the waterfront cafés at the port end.",
+        "features": "The long sandy frontage alternates between open surf and streets with places to eat and stay. The land rises behind the harbor toward Naksansa while the shore flattens toward the river.",
+        "about": "Naksan has welcomed beach visitors since 1963 and is popular for watching the first sunrise of the year. Yangyang County publishes visitor information and takes beach inquiries.",
+        "transport": "Drive north from Hyuhyuam to Haemaji-gil and use the designated beach parking. Look up Naksan Beach by name so navigation does not send you to the temple gate.",
+        "route": [
+          "Start at the main beachfront and find the line where the pines meet the sand.",
+          "Walk toward Naksanhang Port for a view of the headland beneath Naksansa.",
+          "Turn back along the waterfront and cross to the café side for a break."
+        ],
+        "tips": "Stay clear of the river mouth and port traffic when bathing. Use marked swimming areas when lifeguards are on duty.",
+        "photo": "At the center of the beach, frame low toward the incoming wash at sunrise. Toward the port use a longer lens to bring the hillside into the same frame.",
+        "stay": "Choose the beachfront for sunrise and an evening meal on foot, or base yourself in Yangyang-eup if the market and mountain routes are also on the itinerary."
+      },
+      "zh": {
+        "name": "洛山海水浴场",
+        "intro": "松林衬着开阔沙滩，一端是洛山港，另一端之外是南大川河口。",
+        "hours": "海岸全年可到访。泳季公布的下水时段为 09:00–18:00，请遵循当天的旗帜和公告。",
+        "fee": "海滩免费进入。旅游指南列出的公共停车场也免费。",
+        "advice": "看日出可到开阔的沙滩中段。想少走些路、途中方便休息，可在港口一端的滨海咖啡馆附近活动。",
+        "features": "长长的沙岸一侧是海浪，另一侧是餐馆与住宿所在街道。港后地势向洛山寺升高，往河口则逐渐变平。",
+        "about": "洛山海水浴场从 1963 年开始接待游客，也是迎接新年第一缕日出的热门地点。襄阳郡发布游览信息并接听海水浴场咨询。",
+        "transport": "从休休庵驾车往北到海迎路，停入海滩指定停车场。导航时搜索洛山海水浴场，以免到达寺院山门。",
+        "route": [
+          "从主海滨出发，寻找松林与沙地相接的位置。",
+          "朝洛山港走，望向洛山寺下方的岬角。",
+          "沿滨海路线折返，到咖啡馆一侧休息。"
+        ],
+        "tips": "游泳时避开河口和港区通航水域。救生员值守时，在标示的游泳区下水。",
+        "photo": "日出时从沙滩中段压低机位拍涌来的浪花。靠港处可用长一些的焦段将山坡纳入画面。",
+        "stay": "想步行看日出和吃晚饭，可住海滨。若还安排市场和山区路线，襄阳邑可作为住宿据点。"
+      },
+      "ko": {
+        "name": "낙산해수욕장",
+        "intro": "소나무가 둘러선 넓은 모래사장 한쪽에는 낙산항이, 반대편 너머에는 남대천 하구가 있습니다.",
+        "hours": "해변은 연중 방문할 수 있습니다. 해수욕장 개장 기간의 안내 입수 시간은 09:00~18:00이며 당일 깃발과 공지에 따르세요.",
+        "fee": "해변 이용과 관광 안내에 실린 공영주차장 이용은 무료입니다.",
+        "advice": "일출은 시야가 넓은 모래사장 중앙에서, 쉬어가기 좋은 짧은 산책은 항구 쪽 해안 카페 거리에서 시작하세요.",
+        "features": "긴 백사장을 따라 파도가 들고, 뒤쪽 거리에는 식당과 숙소가 이어집니다. 항구 뒤는 낙산사까지 높아지고 강 하구 쪽 해안은 평평해집니다.",
+        "about": "1963년 문을 연 해변으로 새해 첫 일출을 보러 오는 사람도 많습니다. 양양군이 관광 정보를 제공하고 해수욕장 문의를 받습니다.",
+        "transport": "휴휴암에서 북쪽 해맞이길로 이동해 지정 해변 주차장을 이용하세요. 낙산사 입구로 안내되지 않도록 지도에서 낙산해수욕장을 선택하세요.",
+        "route": [
+          "해변 중앙에서 솔숲과 모래가 만나는 선을 찾습니다.",
+          "낙산항 쪽으로 걸으며 낙산사 아래의 곶을 바라봅니다.",
+          "해안길을 따라 돌아와 카페 거리에서 쉬어갑니다."
+        ],
+        "tips": "물에 들어갈 때 하구와 선박 통행 구간을 피하세요. 안전요원이 근무할 때 지정 수영구역을 이용하세요.",
+        "photo": "일출 무렵 중앙부 모래사장에서 낮은 시선으로 밀려오는 파도를 담으세요. 항구 쪽에서는 망원으로 언덕과 바다를 한 프레임에 넣을 수 있습니다.",
+        "stay": "걸어서 일출과 저녁 식사를 즐기려면 해변가에, 시장과 산간 코스를 함께 보려면 양양읍에 숙소를 잡으세요."
+      },
+      "ja": {
+        "name": "洛山海水浴場",
+        "intro": "松林を背にした広い砂浜。片端に洛山港があり、反対側の先には南大川の河口が広がります。",
+        "hours": "海辺は通年訪問できます。海水浴シーズンの遊泳案内は09:00〜18:00です。当日の旗と掲示に従ってください。",
+        "fee": "砂浜への立ち入りと、観光案内に記載された公共駐車場は無料です。",
+        "advice": "日の出には開けた砂浜中央へ。休憩を挟んで短く歩くなら、港側の海辺のカフェが集まる区間を選びましょう。",
+        "features": "長い砂浜の片側には波が寄せ、背後には飲食店や宿が並ぶ通りがあります。港の後ろは洛山寺まで斜面が続き、河口側は平らになります。",
+        "about": "1963年に開設され、初日の出の名所としても親しまれています。襄陽郡が観光情報を公開し、海水浴場の問い合わせを受け付けています。",
+        "transport": "休休庵から北へ車を走らせ、ヘマジギルの指定駐車場を利用します。寺の山門へ向かわないよう地図で洛山海水浴場を選んでください。",
+        "route": [
+          "浜の中央で松林と砂の境目を探します。",
+          "洛山港側へ進み、洛山寺の下にある岬を眺めます。",
+          "海沿いを戻り、カフェの並ぶ通りで休憩します。"
+        ],
+        "tips": "遊泳は河口や船の航行区間を避けてください。監視員がいる時間帯に指定区域を利用しましょう。",
+        "photo": "日の出には中央の砂浜で目線を下げ、寄せる波を撮ります。港側では望遠で背後の丘も画面に入れられます。",
+        "stay": "日の出と夕食に歩いて出かけるなら海辺、市場と山間部にも行くなら襄陽邑を拠点にすると便利です。"
+      }
+    },
+    "group": 2,
+    "operator": {
+      "ko": "낙산해수욕장의 해수욕장 운영은 양양군 관광 부서가 담당합니다.",
+      "zh": "襄阳郡旅游部门负责洛山海水浴场的浴场运营。",
+      "en": "Yangyang County’s tourism department oversees bathing beach operations at Naksan Beach.",
+      "ja": "襄陽郡の観光部門が洛山海水浴場の運営を担当します。"
+    },
+    "operatorSource": "https://gunsoo.yangyang.go.kr/gw/portal/yyc_opinfo_guide_reparation"
+  },
+  {
+    "slug": "seorak-beach",
+    "mapQuery": "설악해수욕장 양양 용호리",
+    "address": "강원특별자치도 양양군 강현면 용호리 4-5",
+    "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=216378",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/22/2745222_image2_1.jpg",
+    "phone": "+82-33-670-2518",
+    "copy": {
+      "en": {
+        "name": "Seorak Beach",
+        "intro": "A sandy surf beach in Yongho-ri, a short walk from Hujin Harbor and a useful stop between Naksansa and northern Yangyang.",
+        "hours": "Public coastal access is year-round. The tourism listing gives seasonal beach operating hours of 06:00–22:00. Use posted swimming and surf zones.",
+        "fee": "Beach entry is free. Check posted charges before using rented equipment or separately managed facilities.",
+        "advice": "Combine the beach with a walk to Hujin Harbor. If you are coming to surf, read the water from shore and ask a local school which section is operating before you carry your board down.",
+        "features": "White sand and a low shoreline make the waves and surfers easy to watch. Follow the shore toward Hujin to see the change from open beach to sheltered harbor.",
+        "about": "Seorak Beach belongs to the Yongho-ri waterfront in Ganghyeon-myeon. Yangyang County takes beach inquiries, and Hujin Harbor is a distinct working harbor next door.",
+        "transport": "From Hyuhyuam, head north toward Ganghyeon-myeon and aim for Dwinnaru 2-gil in Yongho-ri. The beach has parking and restrooms according to the tourism listing.",
+        "route": [
+          "Begin at the signed beach entrance and pause to watch the surf line.",
+          "Follow the public shore path toward Hujin Harbor.",
+          "Return to the sand and choose a clear point for a view back along the bay."
+        ],
+        "tips": "Yield to people carrying surfboards near the access path and remain away from harbor mouths and rocky margins when waves are breaking there.",
+        "photo": "After the water withdraws, shoot low over the wet sand for reflected sky. Stand on dry ground when watching or photographing surfers.",
+        "stay": "Look near Yongho-ri for a surf-focused stay, or near Naksan for a wider choice of beachfront dining and accommodation."
+      },
+      "zh": {
+        "name": "雪岳海水浴场",
+        "intro": "龙湖里的沙滩冲浪点，步行片刻可到后津港，适合与洛山寺及襄阳北部串游。",
+        "hours": "公共海岸全年可到访。旅游指南列出的泳季浴场运营时段为 06:00–22:00，请依标示使用游泳区和冲浪区。",
+        "fee": "海滩免费进入。使用租赁装备或独立运营的设施前请看现场收费。",
+        "advice": "把看海和步行到后津港排在一起。打算冲浪，可以先在岸边观察浪况，再问当地冲浪学校当天开放的区段。",
+        "features": "浅色沙滩和低缓岸边便于观察海浪与冲浪者。沿岸朝后津走，可看到开敞沙滩如何转入较受遮蔽的港湾。",
+        "about": "雪岳海水浴场位于降岘面龙湖里滨海地带，襄阳郡受理海水浴场咨询。旁边的后津港是独立运作的渔港。",
+        "transport": "从休休庵往北到降岘面，导航至龙湖里后津渡口二街。旅游指南列有停车位和洗手间。",
+        "route": [
+          "从标示的海滩入口进来，停下观察浪线。",
+          "沿公共海滨步道走向后津港。",
+          "返回沙地，选视野开阔处回望海湾。"
+        ],
+        "tips": "入口附近给搬运冲浪板的人让路。港口和岩边起浪时请保持距离。",
+        "photo": "退浪后可在湿沙上找低角度，拍天空倒影。看冲浪或拍照时可以站在干燥地面上。",
+        "stay": "专程冲浪可住龙湖里附近。若想多些滨海餐饮与酒店选择，可在洛山一带住宿。"
+      },
+      "ko": {
+        "name": "설악해수욕장",
+        "intro": "용호리의 서핑 해변으로, 가까운 후진항 산책과 낙산사 방문을 한 코스에 넣기 좋습니다.",
+        "hours": "해안은 연중 방문할 수 있습니다. 관광 안내의 개장 기간 운영 시간은 06:00~22:00이며 수영·서핑 구역 표지에 따르세요.",
+        "fee": "해변 입장은 무료입니다. 장비를 빌리거나 별도 운영 시설을 이용할 때는 현장 요금을 확인하세요.",
+        "advice": "후진항까지 걸어 해변과 어항을 이어 보세요. 서핑을 계획했다면 먼저 육지에서 파도를 살피고 강습 업체에 당일 개방 구간을 문의하세요.",
+        "features": "흰 모래와 낮은 물가 덕분에 파도와 서퍼가 잘 보입니다. 후진항 쪽으로 걸으면 열린 해안이 잔잔한 항구 안쪽으로 바뀌는 모습이 드러납니다.",
+        "about": "강현면 용호리 해안에 자리한 해수욕장입니다. 양양군에서 해수욕장 문의를 받으며, 옆의 후진항은 별도로 운영되는 어항입니다.",
+        "transport": "휴휴암에서 북쪽 강현면으로 이동해 용호리 뒷나루2길을 찾으세요. 관광 안내에 주차장과 화장실이 나옵니다.",
+        "route": [
+          "표지가 있는 해변 입구에서 파도가 부서지는 선을 살펴봅니다.",
+          "공용 해안길을 따라 후진항 방향으로 걷습니다.",
+          "모래사장으로 돌아와 시야가 트인 곳에서 만을 바라봅니다."
+        ],
+        "tips": "입구에서 보드를 든 사람에게 길을 양보하세요. 파도가 치는 날에는 항구 입구와 바위에 가까이 가지 마세요.",
+        "photo": "물이 빠져나간 뒤 젖은 모래를 낮게 잡아 하늘 반영을 담아보세요. 서퍼를 볼 때는 마른 지면에 서세요.",
+        "stay": "서핑이 중심이면 용호리, 바닷가 음식점과 숙소 선택 폭을 넓히려면 낙산 일대가 좋습니다."
+      },
+      "ja": {
+        "name": "雪岳海水浴場",
+        "intro": "龍湖里のサーフビーチ。後津港まで短く歩けるので、洛山寺や襄陽北部と組み合わせやすい一角です。",
+        "hours": "海岸は通年訪問できます。観光案内ではシーズン中の海水浴場の運営時間は06:00〜22:00です。遊泳・サーフィン区域は現地表示に従ってください。",
+        "fee": "砂浜への入場は無料です。用具のレンタルや別運営の施設は掲示料金を確認してください。",
+        "advice": "後津港への散歩を組み合わせましょう。サーフィンをするなら先に岸から波を観察し、スクールに当日の利用エリアを聞いておくと安心です。",
+        "features": "白い砂浜と低い水際から波とサーファーをよく眺められます。後津へ進むと開けた浜から港の内側へ景色が変わります。",
+        "about": "降峴面龍湖里にある海水浴場で、襄陽郡が海水浴場の問い合わせを受け付けています。隣の後津港は別の漁港です。",
+        "transport": "休休庵から北へ進み、降峴面龍湖里のティンナル2ギルを目指します。観光案内には駐車場とトイレが記載されています。",
+        "route": [
+          "看板のある入口から入り、波が崩れる位置を見ます。",
+          "海沿いの公共歩道を後津港方向に歩きます。",
+          "砂浜に戻り、見通しの良い場所から湾を振り返ります。"
+        ],
+        "tips": "入口ではボードを持つ人に道を譲りましょう。波が立つときは港口と岩場に近づかないでください。",
+        "photo": "引き波でぬれた砂を低い位置から狙うと空が映ります。サーファーを見たり撮ったりする際は乾いた地面からにしましょう。",
+        "stay": "サーフィン中心なら龍湖里、海辺の飲食店や宿の選択肢を広げたいなら洛山周辺が便利です。"
+      }
+    },
+    "group": 2,
+    "operator": {
+      "ko": "설악해수욕장의 해수욕장 운영은 양양군 관광 부서가 담당합니다.",
+      "zh": "襄阳郡旅游部门负责雪岳海水浴场的浴场运营。",
+      "en": "Yangyang County’s tourism department oversees bathing beach operations at Seorak Beach.",
+      "ja": "襄陽郡の観光部門が雪岳海水浴場の運営を担当します。"
+    },
+    "operatorSource": "https://gunsoo.yangyang.go.kr/gw/portal/yyc_opinfo_guide_reparation"
+  },
+  {
+    "slug": "jeongam-beach",
+    "mapQuery": "정암해수욕장 양양 강현면 정암리",
+    "address": "강원특별자치도 양양군 강현면 정암리 2-13",
+    "source": "https://tour.yangyang.go.kr/pub/yysea.do?mode=v&seq=125",
+    "photo": "https://tour.yangyang.go.kr/dzSmart/upfiles/Tours/2022June/24/1655427816_e40d65347861c953637d30d0b5d3b53f_thumb.jpg",
+    "phone": "+82-33-670-2518",
+    "copy": {
+      "en": {
+        "name": "Jeongam Beach",
+        "intro": "A sand-and-pebble shore beside a walking path and dedicated cycle track in Jeongam-ri.",
+        "hours": "Coastal access is year-round. The county lists July and August as bathing season. Follow local signs for water access.",
+        "fee": "The county lists free beach entry. Check separate terms if using any camping service.",
+        "advice": "A good stop for a short walk even outside summer. Start on the promenade and then step onto the open sand to hear the pebbles roll in the backwash.",
+        "features": "Fine sand mixes with small rounded stones, and a pine belt stands just behind the shore. From the beach, look toward the headland for Naksansa’s seaside Guanyin statue.",
+        "about": "This beach beside National Route 7 has distinct walking and cycling routes. Yangyang County publishes its access information and takes beach inquiries.",
+        "transport": "Head north from Hyuhyuam on Route 7 and turn toward Jeongam-ri. The main beach entrance is step-free according to the Korea Tourism Organization’s accessibility guide.",
+        "route": [
+          "Join the promenade at the village access.",
+          "Pause on the sand where pebbles show among the waves.",
+          "Return along the pines and continue to the café side for a break."
+        ],
+        "tips": "Keep to the pedestrian side where the walk and cycle track run together. Leave the rounded stones on the beach and give breaking waves room.",
+        "photo": "Aim along the shore toward the temple headland for a layered frame. At the sand edge photograph pebbles and foam from above without standing in the wash.",
+        "stay": "Look near Jeongam-ri if you want to walk out to the coast at dawn. Naksan has a wider selection for beach dining and accommodation."
+      },
+      "zh": {
+        "name": "正岩海水浴场",
+        "intro": "正岩里一段细沙夹着卵石的海岸，旁边有散步道和专用自行车道。",
+        "hours": "海岸全年可到访。襄阳郡列出的泳季为 7、8 月，下水请遵循现场标示。",
+        "fee": "襄阳郡标明免费进入海滩。使用露营服务时按其单独规定办理。",
+        "advice": "即使夏季之外也适合短走。先走海滨步道，再到开阔沙地听退浪拨动卵石的声音。",
+        "features": "细沙之间散布着圆卵石，海滩后方就是松林。从岸边向岬角方向看，还能望见洛山寺的海水观音像。",
+        "about": "海水浴场紧邻 7 号国道，滨海步道和自行车道分设。襄阳郡公布到访信息并受理浴场咨询。",
+        "transport": "从休休庵沿 7 号国道北上，转往正岩里。韩国观光公社的无障碍指南记载，海滩主入口可无台阶到达。",
+        "route": [
+          "由村口接入海滨步道。",
+          "到浪边可见卵石的沙地停一停。",
+          "沿松林折返，到咖啡馆一侧休息。"
+        ],
+        "tips": "步行道与自行车道并行处请走人行一侧。把卵石留在原处，与拍岸的浪保持距离。",
+        "photo": "沿海岸朝寺院所在岬角取景，拍出前后层次。在沙边可从上方拍卵石和浪沫，站在浪打不到的位置。",
+        "stay": "想在清晨步行到海边，可住正岩里。洛山一带的滨海餐饮和住宿选择更多。"
+      },
+      "ko": {
+        "name": "정암해수욕장",
+        "intro": "정암리의 모래와 몽돌이 섞인 해변으로, 바닷가 산책로와 자전거 전용도로가 나란히 이어집니다.",
+        "hours": "해안은 연중 방문할 수 있습니다. 양양군 안내 해수욕장은 7~8월에 개장하며 입수는 현장 표지에 따르세요.",
+        "fee": "양양군 안내에 해변 입장은 무료입니다. 캠핑 서비스를 이용한다면 별도 운영 안내를 확인하세요.",
+        "advice": "여름이 아니어도 짧게 걷기 좋은 곳입니다. 산책로로 시작해 모래 위로 내려가면 파도가 물러날 때 몽돌 구르는 소리가 들립니다.",
+        "features": "잔모래 사이에 둥근 몽돌이 섞여 있고 뒤편에는 솔숲이 이어집니다. 해변에서 곶 쪽을 보면 낙산사의 해수관음상도 보입니다.",
+        "about": "7번 국도 옆의 해수욕장으로 산책로와 자전거 전용도로가 구분됩니다. 양양군이 이용 정보를 제공하고 해수욕장 문의를 받습니다.",
+        "transport": "휴휴암에서 7번 국도를 북쪽으로 따라가 정암리로 들어가세요. 한국관광공사 무장애 관광 안내에는 해변 주출입구에 턱이 없다고 나옵니다.",
+        "route": [
+          "마을 쪽 입구에서 해안 산책로에 들어섭니다.",
+          "파도 사이로 몽돌이 드러나는 모래밭에서 잠시 멈춥니다.",
+          "솔숲을 따라 돌아와 카페가 있는 쪽에서 쉬어갑니다."
+        ],
+        "tips": "산책로와 자전거 길이 나란할 때는 보행 구간을 이용하세요. 몽돌은 그대로 두고 파도가 부서지는 물가에서 물러서세요.",
+        "photo": "해안을 따라 사찰이 있는 곶 쪽을 향하면 원근감이 살아납니다. 물이 닿지 않는 자리에서 몽돌과 거품을 위에서 찍어보세요.",
+        "stay": "새벽에 걸어서 해변에 가려면 정암리 주변, 해안 식당과 숙소 선택을 넓히려면 낙산 일대를 살펴보세요."
+      },
+      "ja": {
+        "name": "正岩海水浴場",
+        "intro": "正岩里の砂と丸い小石が混じる浜。海沿いには遊歩道と自転車専用道が続きます。",
+        "hours": "海岸は通年訪問できます。郡の案内では海水浴場は7・8月に開設します。入水は現地の表示に従ってください。",
+        "fee": "郡の案内では砂浜への入場は無料です。キャンプサービスの利用条件は別途確認してください。",
+        "advice": "夏以外にも短い散歩に向いています。遊歩道から砂浜へ降りると、波が引くときに小石が転がる音を聞けます。",
+        "features": "砂の間に丸い小石が点在し、浜の背後には松林があります。岬のほうを望むと洛山寺の海水観音像も見えます。",
+        "about": "国道7号沿いの海水浴場で、歩道と自転車専用道が分かれています。襄陽郡が利用情報を出し、海水浴場の問い合わせを受け付けています。",
+        "transport": "休休庵から国道7号を北上し、正岩里へ入ります。韓国観光公社のバリアフリー情報では、浜の主入口まで段差がありません。",
+        "route": [
+          "集落側の入口から海沿いの遊歩道に入ります。",
+          "波の合間に小石が見える砂浜で立ち止まります。",
+          "松林に沿って戻り、カフェのある側で休憩します。"
+        ],
+        "tips": "歩道と自転車道が並ぶ区間では歩行側を利用してください。小石は持ち帰らず、波打ち際から距離を取りましょう。",
+        "photo": "寺のある岬へ向けて海岸線を撮ると奥行きが出ます。波が届かない位置から、小石と泡を上から狙ってみましょう。",
+        "stay": "日の出前後に歩いて浜へ出るなら正岩里、海辺の食事や宿の選択肢を広げるなら洛山周辺が便利です。"
+      }
+    },
+    "group": 2,
+    "operator": {
+      "ko": "정암해수욕장의 해수욕장 운영은 양양군 관광 부서가 담당합니다.",
+      "zh": "襄阳郡旅游部门负责正岩海水浴场的浴场运营。",
+      "en": "Yangyang County’s tourism department oversees bathing beach operations at Jeongam Beach.",
+      "ja": "襄陽郡の観光部門が正岩海水浴場の運営を担当します。"
+    },
+    "operatorSource": "https://gunsoo.yangyang.go.kr/gw/portal/yyc_opinfo_guide_reparation"
+  },
+  {
+    "slug": "yangyang-traditional-market",
+    "mapQuery": "양양전통시장 양양읍 남문5길 9",
+    "address": "강원특별자치도 양양군 양양읍 남문5길 9",
+    "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=112544",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/04/4068204_image2_1.jpg",
+    "phone": "+82-33-671-2878",
+    "copy": {
+      "en": {
+        "name": "Yangyang Traditional Market",
+        "intro": "Explore a covered town market and the wider five-day market where coastal and mountain produce meet.",
+        "hours": "Permanent shops set their own hours. The five-day market runs on dates ending in 4 or 9.",
+        "fee": "There is no ticket for browsing the market. Meals and produce are purchased from individual vendors.",
+        "advice": "Visit on a 4 or 9 date to browse both the permanent arcade and additional stalls. For a simple lunch stop, visit the permanent market and leave room for handmade noodles and potato dishes.",
+        "features": "The roofed arcade makes the produce and seafood sections convenient to browse in rain. In autumn, look for seasonal wild mushrooms alongside the usual mountain greens and coastal catch.",
+        "about": "The market grew from trade between the coast and the mountains around Yangyang. Today permanent stores and periodic market stalls operate side by side, and each merchant sets their own schedule.",
+        "transport": "Head north from Hyuhyuam into Yangyang-eup and navigate to Nammun 5-gil. Drivers can search separately for the Yangyang Traditional Market public car park.",
+        "route": [
+          "Enter the covered arcade from Nammun 5-gil and get your bearings before buying.",
+          "On market days, step outside to compare goods at the additional stalls.",
+          "Finish with a meal inside or return along the arcade for produce to take away."
+        ],
+        "tips": "Ask for the selling unit and price before ordering loose produce. On busy market days stand to the side before stopping to browse.",
+        "photo": "At the arcade entrance, frame the curved roof above the rows of stalls. Ask before photographing vendors or shooting close-ups of their displays.",
+        "stay": "A base in Yangyang-eup puts the stalls and local meals within walking range. Stay at Naksan if you would rather combine market lunch with a sunrise stop."
+      },
+      "zh": {
+        "name": "襄阳传统市场",
+        "intro": "走进带顶棚的常设市场，也可赶逢四逢九的集市，看看襄阳海产和山货怎样同场摆卖。",
+        "hours": "常设商铺各自安排营业。五日集在日期尾数为 4 或 9 的日子开市。",
+        "fee": "逛市场无需门票。餐饮和农海产品向各摊商购买。",
+        "advice": "逢四逢九来，可以兼逛常设拱廊和增设摊位。若只想吃顿午饭，平日可在常设市场找手工面条或马铃薯料理。",
+        "features": "带顶棚的拱廊便于在雨天逛海鲜和农产品区。秋天除了常见山菜和海产，还可留意当季野生菌。",
+        "about": "襄阳市场源自周边山区和沿海的物产交易。如今常设商铺与定期摊位并存，各商家自行决定营业时间。",
+        "transport": "从休休庵北上进入襄阳邑，导航至南门 5 街。自驾可另搜襄阳传统市场公共停车场。",
+        "route": [
+          "从南门 5 街进入带顶棚的市场，先看清摊位分布再买。",
+          "赶集日走到室外，比较临时摊位上的货品。",
+          "回常设市场用餐，或沿拱廊买些农产品带走。"
+        ],
+        "tips": "散装商品先问售卖单位和价钱。集日人多，驻足前先站到通道一侧。",
+        "photo": "在拱廊入口把弧形屋顶与两排摊位一起纳入画面。拍摊主或近距离拍摊位前先征得同意。",
+        "stay": "住襄阳邑可步行去市场用餐。想把市场午餐和海滨日出排在同一天，可选择洛山附近。"
+      },
+      "ko": {
+        "name": "양양전통시장",
+        "intro": "상설 아케이드와 4·9일 오일장에서 양양의 바다 먹거리와 산지 농산물을 한자리에서 만나보세요.",
+        "hours": "상설 점포는 가게마다 운영 시간이 다릅니다. 오일장은 날짜 끝자리가 4나 9인 날에 열립니다.",
+        "fee": "시장 구경에는 입장권이 필요 없습니다. 식사와 장보기 비용은 각 점포에 지불합니다.",
+        "advice": "상설시장과 바깥 좌판을 함께 보려면 4·9일장을 맞추세요. 점심만 먹는다면 상설시장에 들러 손으로 만든 면이나 감자 음식을 맛보세요.",
+        "features": "지붕 있는 아케이드에서는 비가 와도 농산물과 해산물 가게를 둘러보기 쉽습니다. 가을이면 산나물과 해산물 사이로 제철 야생버섯을 볼 수 있습니다.",
+        "about": "산지와 해안의 물산 교류에서 발달한 시장입니다. 지금은 상설 점포와 정기 장터가 함께 운영되고 점포별 영업 시간은 상인이 정합니다.",
+        "transport": "휴휴암에서 북쪽 양양읍 남문5길로 들어가세요. 차를 가져간다면 양양전통시장 공영주차장을 따로 검색하세요.",
+        "route": [
+          "남문5길에서 아케이드에 들어서 점포 위치를 먼저 살핍니다.",
+          "장날에는 바깥 좌판의 물건과 값을 비교해봅니다.",
+          "시장 안에서 한 끼를 먹거나 아케이드로 돌아와 가져갈 식재료를 고릅니다."
+        ],
+        "tips": "덜어 파는 물건은 주문 전 단위와 가격을 확인하세요. 사람이 많은 장날에는 통로 한쪽으로 비켜서서 구경하세요.",
+        "photo": "아케이드 입구에서 활 모양 지붕 아래 양쪽 좌판을 담아보세요. 상인이나 진열대를 가까이서 찍을 때는 먼저 묻는 편이 좋습니다.",
+        "stay": "양양읍에 머물면 시장과 식당을 걸어서 이용하기 좋습니다. 바다 일출을 보고 시장에서 점심을 먹으려면 낙산 주변도 좋습니다."
+      },
+      "ja": {
+        "name": "襄陽伝統市場",
+        "intro": "常設アーケードと4・9日の定期市で、襄陽の海産物と山の産物が同じ通りに並びます。",
+        "hours": "常設店の営業時間は店舗ごとに異なります。定期市は日付の末尾が4か9の日です。",
+        "fee": "市場見学に入場券は要りません。食事や買い物は各店で支払います。",
+        "advice": "常設店と露店を一緒に見るなら4・9日へ。昼食だけなら常設市場で手打ちの麺やジャガイモ料理を選んでみましょう。",
+        "features": "屋根付きアーケードでは雨でも農産物と魚介の売り場を見て回れます。秋には山菜や魚介に交じり、旬の天然キノコが並びます。",
+        "about": "山地と海岸の産物を交換する場として発展しました。現在は常設店と定期市があり、各商店が個別に営業します。",
+        "transport": "休休庵から北の襄陽邑へ向かい、南門5ギルを目指します。車なら襄陽伝統市場の公共駐車場を別に検索してください。",
+        "route": [
+          "南門5ギルからアーケードに入り、売り場の配置を確認します。",
+          "定期市の日は外側に出て露店の商品を見比べます。",
+          "市場で食事を取るか、アーケードへ戻って持ち帰る食材を選びます。"
+        ],
+        "tips": "量り売りは注文前に単位と値段を聞きましょう。混み合う日は通路の端に寄って見てください。",
+        "photo": "入口から弧を描く屋根の下に両側の売り場を入れます。店の人や商品を近くで撮る場合は先に声をかけましょう。",
+        "stay": "襄陽邑なら市場と飲食店へ徒歩で行けます。海辺で日の出を見てから市場で昼食を取るなら洛山周辺も便利です。"
+      }
+    },
+    "group": 2
+  },
+  {
+    "slug": "namdaecheon-ecological-trail",
+    "mapQuery": "양양 남대천 생태관찰로 조산리 86-8",
+    "address": "강원특별자치도 양양군 양양읍 조산리 86-8",
+    "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=e92d75cc-bb85-4df8-a200-51215508e1b0",
+    "photo": "https://access.visitkorea.or.kr/bfvk_img/call?cmd=VIEW&id=44f969f7-4104-4c96-afe1-af1158f589e6&v=10225314",
+    "phone": "+82-33-670-2486",
+    "copy": {
+      "en": {
+        "name": "Namdaecheon Ecological Trail",
+        "intro": "Wooden walkways through the reedbeds of Yangyang’s lower Namdaecheon, where the stream approaches the East Sea.",
+        "hours": "The accessible-tourism guide lists the trail as open year-round. Visit in daylight to see the reeds and the river clearly.",
+        "fee": "The visit is a self-guided public boardwalk walk. Parking is listed near the entrance.",
+        "advice": "Choose a short out-and-back walk if time is tight. Several river-facing platforms let you stop without standing in the main walkway.",
+        "features": "The deck threads between broad reedbeds, then widens at side platforms overlooking the water. Naksan Bridge makes an easy landmark for keeping your bearings.",
+        "about": "The trail sits near Naksan Bridge in the lower reaches of Namdaecheon, a river known for salmon returning upstream. The Yangyang County Forestry and Greenery Division handles visitor inquiries.",
+        "transport": "From Hyuhyuam head north toward Yangyang-eup and aim for Josan-ri 86-8 near Naksan Bridge. The listed approach to the entrance has no step and there is visitor parking.",
+        "route": [
+          "Enter at the Josan-ri trail access and walk onto the reed boardwalk.",
+          "Pause at a projecting deck for an unobstructed view of the river.",
+          "Return along the boardwalk, looking back toward the bridge for a different perspective."
+        ],
+        "tips": "Keep dogs and children on the boardwalk. Avoid detours into the reeds and do not descend the banks to look for birds or fish.",
+        "photo": "Frame along the railings to draw the eye through the reeds. From a side platform in late afternoon, turn the camera toward open water for a wider scene.",
+        "stay": "Stay in Yangyang-eup for easy riverside and market stops. Naksan makes a practical base if you also plan a shore walk or a visit to Naksansa."
+      },
+      "zh": {
+        "name": "南大川生态观察步道",
+        "intro": "在襄阳南大川注入东海前的下游地带，沿木栈道走进宽阔芦苇丛。",
+        "hours": "韩国无障碍旅游指南列为全年开放。白天适合看清芦苇与河道。",
+        "fee": "公共栈道可自行步行，入口附近设有停车位。",
+        "advice": "时间有限可走短段原路返回。沿路设有几处面河平台，停下观景时可以不占用主通道。",
+        "features": "木栈道从开阔芦苇丛中穿过，向河一侧伸出数处观景平台。洛山大桥可作为辨认方向的地标。",
+        "about": "步道靠近洛山大桥，坐落在以鲑鱼洄游闻名的南大川下游。襄阳郡厅山林绿地科负责接听游览咨询。",
+        "transport": "从休休庵往北到襄阳邑，导航至洛山大桥附近的造山里 86-8。旅游指南记载入口通道无台阶，并设有游客停车位。",
+        "route": [
+          "从造山里入口走上穿越芦苇丛的木栈道。",
+          "在突出于河岸的观景平台停留，望向水面。",
+          "沿栈道返回，回头看洛山大桥，换个角度观察河岸。"
+        ],
+        "tips": "让儿童和宠物留在木栈道上。观察鸟类或鱼类时，不要绕入芦苇丛或下到河岸。",
+        "photo": "顺着护栏取景，让线条引向芦苇深处。临近傍晚可从侧平台拍向宽阔水面。",
+        "stay": "住襄阳邑方便游览河岸和市场。若还打算逛海边或去洛山寺，洛山也适合作为据点。"
+      },
+      "ko": {
+        "name": "남대천 생태관찰로",
+        "intro": "양양 남대천이 동해로 흘러가는 하류에서 나무 데크를 따라 넓은 갈대밭을 지납니다.",
+        "hours": "열린관광 안내에 연중 상시 개방으로 나옵니다. 갈대와 물길을 또렷하게 보려면 낮에 걸으세요.",
+        "fee": "공개된 데크를 따라 자유롭게 걸을 수 있습니다. 입구 부근에 주차 공간이 안내됩니다.",
+        "advice": "시간이 짧다면 데크 일부만 왕복하세요. 중간중간 강 쪽으로 튀어나온 전망대가 있어 통행을 막지 않고 멈출 수 있습니다.",
+        "features": "갈대밭 사이로 뻗은 데크가 물을 바라보는 옆 전망대에서 넓어집니다. 낙산대교를 기준으로 방향을 잡기 쉽습니다.",
+        "about": "연어가 회귀하는 남대천 하류의 낙산대교 근처에 조성됐습니다. 양양군청 산림녹지과에서 방문 문의를 받습니다.",
+        "transport": "휴휴암에서 북쪽 양양읍, 낙산대교 부근 조산리 86-8을 찾으세요. 열린관광 안내에 입구까지 턱이 없는 접근로와 주차 공간이 나옵니다.",
+        "route": [
+          "조산리 출입구에서 갈대밭 데크에 들어섭니다.",
+          "강 쪽으로 돌출된 전망대에 서서 물길을 바라봅니다.",
+          "데크를 따라 돌아오며 낙산대교 방향으로 다시 전망을 봅니다."
+        ],
+        "tips": "어린이와 반려동물은 데크 위에 있도록 하세요. 새와 물고기를 보러 갈대밭 안이나 강둑 아래로 들어가지 마세요.",
+        "photo": "난간을 따라 카메라를 두면 시선이 갈대밭 깊숙이 이어집니다. 늦은 오후엔 옆 전망대에서 물이 넓게 열린 쪽으로 찍어보세요.",
+        "stay": "강변과 시장을 함께 보려면 양양읍에, 해변 산책이나 낙산사도 들르려면 낙산에 숙소를 잡으세요."
+      },
+      "ja": {
+        "name": "南大川生態観察路",
+        "intro": "襄陽の南大川が東海へ注ぐ手前で、木道をたどって広いヨシ原を歩くコースです。",
+        "hours": "バリアフリー観光案内では通年開放です。ヨシ原と流れが見やすい日中がおすすめです。",
+        "fee": "公共の木道を自由に歩けます。入口近くに駐車場が案内されています。",
+        "advice": "時間が少なければ木道の一部を往復しましょう。川へ張り出す展望デッキが点在し、通路をふさがずに立ち止まれます。",
+        "features": "木道は開けたヨシ原を抜け、水面を望む展望デッキへつながります。洛山大橋を目印にすると方向をつかみやすいです。",
+        "about": "サケが遡上することで知られる南大川の下流、洛山大橋の近くにあります。訪問の問い合わせは襄陽郡庁山林緑地課が受け付けています。",
+        "transport": "休休庵から北の襄陽邑へ向かい、洛山大橋近くの造山里86-8を目指します。観光案内には入口まで段差のない通路と駐車場が記載されています。",
+        "route": [
+          "造山里側の入口からヨシ原の木道に入ります。",
+          "川へ突き出た展望デッキで水面を眺めます。",
+          "木道を戻りながら洛山大橋側を振り返ります。"
+        ],
+        "tips": "子どもやペットを木道から離さず、鳥や魚を見るためにヨシ原や川岸へ下りないでください。",
+        "photo": "手すりを画面の手前から入れるとヨシ原への奥行きが出ます。夕方近くには脇の展望台から広く開けた水面を撮ってみましょう。",
+        "stay": "川辺と市場を一緒に巡るなら襄陽邑、海岸散歩や洛山寺も予定するなら洛山周辺に泊まると便利です。"
+      }
+    },
+    "group": 2
+  }
+]

@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { languagesList } from '../../../i18n/ui';
 import { nearbyLabels, places } from '../../../data/nearby';
+import { nearbyUi } from '../../../data/nearby-ui';
 
 export function getStaticPaths() {
   return languagesList.map((lang) => ({ params: { lang } }));
@@ -9,24 +10,40 @@ export function getStaticPaths() {
 
 const { lang } = Astro.params;
 const labels = nearbyLabels[lang];
+const ui = nearbyUi[lang];
+const groups = ui.groups.map((name, index) => ({
+  name,
+  id: `area-${index + 1}`,
+  places: places.filter((place) => (place.group ?? 0) === index),
+})).filter((group) => group.places.length > 0);
 ---
 
-<BaseLayout title={labels.title} description={labels.intro} path="nearby" pageEntity={null}>
+<BaseLayout title={ui.indexTitle} description={ui.intro} path="nearby" pageEntity={null}>
   <section class="mx-auto max-w-6xl px-4 py-10 sm:py-14">
     <h1 class="font-display text-3xl font-bold sm:text-5xl">{labels.title}</h1>
-    <p class="mt-4 max-w-2xl text-lg">{labels.intro}</p>
-    <ul class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-      {places.map(({ slug, copy }) => (
-        <li class="overflow-hidden rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)]">
-          <a class="block hover:underline" href={`/${lang}/nearby/${slug}/`}>
-            <img class="aspect-[3/2] w-full object-cover" src={`/nearby/${slug}.jpg`} alt="" loading="lazy" />
-            <div class="p-5">
-              <h2 class="font-display text-xl font-semibold">{copy[lang].name}</h2>
-              <p class="mt-2">{copy[lang].intro}</p>
-            </div>
-          </a>
-        </li>
-      ))}
-    </ul>
+    <p class="mt-4 max-w-2xl text-lg">{ui.intro}</p>
+    <nav class="mt-5" aria-label={labels.title}>
+      <ul class="flex flex-wrap gap-x-5 gap-y-2">
+        {groups.map(({ name, id }) => <li><a class="underline underline-offset-4" href={`#${id}`}>{name}</a></li>)}
+      </ul>
+    </nav>
+    {groups.map(({ name, id, places }) => (
+      <section id={id} class="mt-10 scroll-mt-24">
+        <h2 class="font-display text-2xl font-semibold">{name}</h2>
+        <ul class="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {places.map(({ slug, copy }) => (
+            <li class="overflow-hidden rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)]">
+              <a class="block hover:underline" href={`/${lang}/nearby/${slug}/`}>
+                <img class="aspect-[3/2] w-full object-cover" src={`/nearby/${slug}.jpg`} alt="" loading="lazy" />
+                <div class="p-5">
+                  <h3 class="font-display text-xl font-semibold">{copy[lang].name}</h3>
+                  <p class="mt-2">{copy[lang].intro}</p>
+                </div>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
   </section>
 </BaseLayout>

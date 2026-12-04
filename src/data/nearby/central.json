@@ -1,0 +1,548 @@
+[
+  {
+    "slug": "hajodae-scenic-point",
+    "address": "강원특별자치도 양양군 현북면 하광정리",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=44096",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/22/3330622_image2_1.jpg",
+    "phone": "+82-33-670-2397",
+    "copy": {
+      "ko": {
+        "name": "하조대",
+        "intro": "해안 절벽 위 정자에 올라 바위섬과 바다 쪽으로 기울어진 노송을 한눈에 봅니다.",
+        "hours": "경승지는 상시 개방하며, 둘레길은 여름 06:00–20:00, 겨울 07:00–18:00에 운영합니다.",
+        "fee": "경승지 관람과 주차는 무료입니다.",
+        "advice": "모래사장은 하조대해수욕장, 절벽 정자는 하조대로 구분해 찾으세요. 둘레길까지 걸으려면 해가 남은 시간에 오세요.",
+        "features": "정자 쪽에서는 바위 위 노송, 등대 방향에서는 바다로 돌출된 암반과 흰 등대가 눈에 들어옵니다.",
+        "about": "하조대라는 이름은 조선 건국에 참여한 하륜과 조준의 성에서 왔습니다. 지금의 정자는 여러 차례 개축을 거쳐 1998년에 복원한 건물입니다.",
+        "transport": "휴휴암에서 국도 7호선을 따라 북쪽 현북면으로 이동한 뒤 하광정리의 하조대 정자 입구로 접근하세요. 주차 후에는 계단을 걸어 올라갑니다.",
+        "route": [
+          "정자 입구에서 계단을 올라 절벽의 노송을 봅니다.",
+          "갈림길로 되돌아 내려와 데크를 따라 흰 등대 방향으로 걷습니다.",
+          "같은 길로 돌아오거나 개방 시간에 맞춰 둘레길로 이어갑니다."
+        ],
+        "tips": "정자와 등대 사이의 갈림길을 기억하고, 젖은 계단과 데크에서는 발밑을 살피세요. 전망은 난간 안쪽에서 즐깁니다.",
+        "photo": "정자 쪽 난간 안에서 노송과 바위섬을 함께 담습니다. 등대 쪽의 나무 데크에서는 바다보다 낮은 각도로 바위 능선을 강조할 수 있습니다.",
+        "stay": "일출이 목적이면 하광정리 해변 일대에, 다음 날 낙산까지 둘러보려면 양양읍 쪽에 숙소를 잡으세요."
+      },
+      "zh": {
+        "name": "河赵台风景区",
+        "intro": "走上临海悬崖的亭子，把岩礁小岛与向海斜出的老松一起收入视野。",
+        "hours": "风景区全天开放。环线步道夏季 06:00–20:00，冬季 07:00–18:00 开放。",
+        "fee": "风景区参观与停车免费。",
+        "advice": "找沙滩时搜河赵台海水浴场，找悬崖古亭时搜河赵台。要继续走环线步道，预留日落前的时间。",
+        "features": "从亭边看立在岩顶的老松，往灯塔方向看伸向海中的岩脊和白色灯塔。",
+        "about": "河赵台得名于参与朝鲜王朝创建的河崙与赵浚。亭子历经数次重修，现在所见的建筑于 1998 年复建。",
+        "transport": "从休休庵沿 7 号国道北上县北面，前往下光丁里的河赵台亭入口。停车后需沿台阶步行上坡。",
+        "route": [
+          "从入口登台阶到亭边，看崖顶老松。",
+          "沿原路下到岔口，沿木栈道走向白色灯塔。",
+          "走原路返回，或在开放时段内接走环线步道。"
+        ],
+        "tips": "记住亭子与灯塔间的岔路；台阶或栈道潮湿时留意脚下，在护栏内看景。",
+        "photo": "站在亭旁护栏内，把老松和岩礁小岛拍在同一画面。灯塔方向也可从木栈道压低取景，突出岩脊轮廓。",
+        "stay": "为日出而来可住下光丁里海边；翌日还要游览洛山一带，可把住宿安排在襄阳邑。"
+      },
+      "en": {
+        "name": "Hajodae Scenic Point",
+        "intro": "Climb to a cliff-top pavilion for a view of rocky islets and an old pine leaning out toward the East Sea.",
+        "hours": "The scenic area is open around the clock. The perimeter trail opens 06:00–20:00 in summer and 07:00–18:00 in winter.",
+        "fee": "Entry to the scenic area and parking are free.",
+        "advice": "Search for Hajodae Beach when you want the sand, or Hajodae Scenic Point for the clifftop pavilion. Leave daylight for the perimeter trail.",
+        "features": "Look for the old pine standing on bare rock from the pavilion, then follow the lighthouse branch for a view of the white tower and the rock ridges below it.",
+        "about": "Hajodae takes its name from Ha Ryun and Jo Jun, two figures in the founding of Joseon. After several rebuilds, the pavilion seen today was restored in 1998.",
+        "transport": "Head north from Hyuhyuam on National Route 7 into Hyeonbuk-myeon and navigate to the pavilion entrance in Hagwangjeong-ri. Stairs lead uphill beyond the parking area.",
+        "route": [
+          "Take the entrance stairs to the pavilion and find the pine on the cliff.",
+          "Return downhill to the junction and take the boardwalk toward the white lighthouse.",
+          "Retrace your steps, or take the perimeter trail while it is open."
+        ],
+        "tips": "Note the junction between the pavilion and lighthouse. Watch your footing on wet stairs and decking, and take in the view from behind the railing.",
+        "photo": "Frame the pine and rock islets together from behind the pavilion railing. On the lighthouse branch, a lower camera angle from the deck emphasises the rocky ridge.",
+        "stay": "Stay around the Hagwangjeong-ri beach for sunrise. Base yourself in Yangyang-eup if you plan to continue towards Naksan the following day."
+      },
+      "ja": {
+        "name": "河趙台景勝地",
+        "intro": "断崖の上の東屋から、東海に浮かぶ岩礁と海へ枝を伸ばす古松を眺めます。",
+        "hours": "景勝地は終日開放。周回路は夏季06:00～20:00、冬季07:00～18:00です。",
+        "fee": "景勝地への入場と駐車は無料です。",
+        "advice": "砂浜が目的なら河趙台海水浴場、断崖の東屋へは河趙台景勝地を指定します。周回路も歩くなら日没までに余裕をみましょう。",
+        "features": "東屋側では岩に立つ古松、灯台側では沖へ突き出す岩の尾根と白い灯台に注目します。",
+        "about": "河趙台の名は朝鮮王朝の建国に関わった河崙と趙浚に由来します。東屋は改築を重ね、現在の建物は1998年に復元されました。",
+        "transport": "休休庵から国道7号線を北上し、県北面下光丁里の河趙台東屋入口に向かいます。駐車場から先は階段です。",
+        "route": [
+          "入口の階段を上り、東屋から断崖の古松を見ます。",
+          "分岐まで戻り、木道を白い灯台の方へ進みます。",
+          "同じ道を戻るか、開放時間内に周回路へ進みます。"
+        ],
+        "tips": "東屋と灯台へ向かう分岐を覚えておきましょう。濡れた階段や木道では足元に注意し、柵の内側から景色を楽しみます。",
+        "photo": "東屋そばでは柵の内側から古松と岩礁を一枚に。灯台側の木道では、カメラの位置を下げると岩の尾根が引き立ちます。",
+        "stay": "日の出を見たいなら下光丁里の海岸周辺、翌日に洛山まで巡るなら襄陽邑に泊まると動きやすくなります。"
+      }
+    },
+    "mapQuery": "하조대 강원특별자치도 양양군 현북면 하광정리",
+    "operator": {
+      "ko": "양양군",
+      "zh": "襄阳郡",
+      "en": "Yangyang County",
+      "ja": "襄陽郡"
+    },
+    "operatorSource": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?VdkVgwKey=15%2C00680000%2C32&pageNo=1_1_1_0",
+    "photoCredit": "Korea Tourism Organization",
+    "group": 1
+  },
+  {
+    "slug": "hajodae-beach",
+    "address": "강원특별자치도 양양군 현북면 하조대해안길 35",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=111020",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/73/2745273_image2_1.jpg",
+    "phone": "+82-33-672-2346",
+    "copy": {
+      "ko": {
+        "name": "하조대해수욕장",
+        "intro": "광정천과 상운천이 바다로 드는 해안을 따라 긴 모래사장과 방풍림이 이어집니다.",
+        "hours": "해변은 상시 개방하며, 해수욕장은 7~8월 운영합니다. 입수 가능 구역과 시간은 현장 표지판을 확인하세요.",
+        "fee": "해변 입장과 주차는 무료이며, 여름 야영장 이용에는 별도 요금이 있습니다.",
+        "advice": "해안산책과 물놀이를 구분해 계획하세요. 모래사장을 길게 걸으려면 산책부터 하고, 물놀이는 운영 구역에서 하세요.",
+        "features": "약 1.5km 이어지는 모래사장 뒤로 소나무 숲이 펼쳐지고, 먼 쪽 바위 해안에는 하조대 경승지가 보입니다.",
+        "about": "두 하천이 동해와 만나는 모래 해안입니다. 해변 안내에 샤워장, 급수대, 화장실과 여름철 캠핑 공간이 따로 표시돼 있습니다.",
+        "transport": "휴휴암에서 국도 7호선을 북상해 하조대해안길 35로 들어갑니다. 정자를 목적지로 선택하면 별도의 절벽 입구로 가게 됩니다.",
+        "route": [
+          "해안길 입구에서 모래사장과 안전 표지 위치를 확인합니다.",
+          "잔잔한 쪽 모래 위를 걸으며 해안선과 소나무 숲을 번갈아 봅니다.",
+          "출발점으로 돌아와 샤워장 쪽을 지나거나, 별도 일정으로 하조대 정자에 들릅니다."
+        ],
+        "tips": "하천 합류부와 물살이 빠른 구역을 피하고, 물놀이는 구명요원 지시에 따르세요.",
+        "photo": "해안길 접점에서 물가를 비스듬히 바라보면 길게 휘는 모래사장과 먼 바위 해안을 한 장에 담을 수 있습니다.",
+        "stay": "아이와 바다를 여러 번 오가려면 하조대해안길 주변, 양양읍도 함께 둘러보려면 읍내에 숙소를 잡으세요."
+      },
+      "zh": {
+        "name": "河赵台海水浴场",
+        "intro": "沿着广丁川与上云川入海的这段海岸，长长沙滩与松林相伴。",
+        "hours": "沙滩全天可到访，海水浴场在 7–8 月运营。下水范围和时段见现场标示。",
+        "fee": "沙滩进入和停车免费，夏季露营另收费。",
+        "advice": "把散步和下水分开计划。先走一段长滩，再回到开放的游泳区玩水。",
+        "features": "约 1.5 公里长的沙滩后面是松林，远处岩岸则通向河赵台风景区。",
+        "about": "两条溪流在沙岸入东海。浴场入口可查到淋浴、饮水、厕所和夏季露营区的分布。",
+        "transport": "从休休庵沿 7 号国道北上，导航到河赵台海岸路 35 号。搜河赵台古亭会到另一处悬崖入口。",
+        "route": [
+          "从海岸路入口下到沙滩，先看安全标示。",
+          "沿干沙走一段，回头对照海岸线与松林。",
+          "回入口附近的淋浴区，或另排时间去河赵台亭。"
+        ],
+        "tips": "避开溪流汇入处和水流较急的区域，游泳听从救生人员指示。",
+        "photo": "在海岸路入口斜拍海边，既能拍到伸展的沙滩，也能保留远处岩岸。",
+        "stay": "要带孩子多次往返海边，可住河赵台海岸路一带；还想游览襄阳邑，可把住宿放在镇上。"
+      },
+      "en": {
+        "name": "Hajodae Beach",
+        "intro": "Follow a long ribbon of sand and pines where the Gwangjeongcheon and Sanguncheon streams reach the East Sea.",
+        "hours": "The shore is accessible around the clock. The bathing season runs in July and August. Check signs for the designated swimming hours and area.",
+        "fee": "Beach access and parking are free. Summer camping is charged separately.",
+        "advice": "Plan the walk and swim as separate activities. Cover the open shore on foot first, then return to the designated bathing area to get in the water.",
+        "features": "Pines back the roughly 1.5-kilometre beach, and the rocky coastline toward Hajodae Scenic Point shows up in the distance.",
+        "about": "Two streams meet the East Sea along this sandy coast. The beach guide identifies showers, drinking water, toilets and separate summer camping areas.",
+        "transport": "Drive north from Hyuhyuam on Route 7 to 35 Hajodaehaean-gil. The pavilion leads to a separate clifftop entrance.",
+        "route": [
+          "Come down from the coastal road and check the location of the safety signs.",
+          "Walk along the dry sand and turn back to compare the beach line with the pine grove.",
+          "Return past the shower area, or plan a separate stop at the pavilion."
+        ],
+        "tips": "Stay away from stream mouths and fast-moving water. Swim under the direction of the lifeguards.",
+        "photo": "Shoot diagonally along the water from the coastal-road entrance to include the sweeping strand and the distant rocky coastline.",
+        "stay": "Stay around Hajodaehaean-gil for easy beach trips with children, or in Yangyang-eup if you also plan to explore the town."
+      },
+      "ja": {
+        "name": "河趙台海水浴場",
+        "intro": "広丁川と上雲川が東海へ注ぐ海岸に、長い砂浜と松林が続きます。",
+        "hours": "海岸は終日開放。海水浴場の営業は7～8月です。遊泳区画と時間は現地の表示を確認してください。",
+        "fee": "砂浜への入場と駐車は無料。夏のキャンプ場は別料金です。",
+        "advice": "散歩と海水浴は分けて計画しましょう。まず砂浜を歩き、その後、遊泳区画に戻って海に入ります。",
+        "features": "約1.5kmの砂浜の背後に松林が続き、遠くの岩場は河趙台景勝地へつながります。",
+        "about": "二つの川が東海に注ぐ砂浜です。案内図ではシャワー、給水所、トイレ、夏季のキャンプ区画を確認できます。",
+        "transport": "休休庵から国道7号線を北上し、河趙台海岸キル35へ。東屋を検索すると別の断崖側の入口に案内されます。",
+        "route": [
+          "海岸道路から砂浜へ下り、安全表示の場所を確認します。",
+          "乾いた砂の上を歩き、振り返って海岸線と松林を見比べます。",
+          "シャワーのある入口付近に戻るか、別の時間を取って河趙台の東屋へ向かいます。"
+        ],
+        "tips": "河口や流れの速い場所を避け、遊泳時は監視員の指示に従ってください。",
+        "photo": "海岸道路の入口から波打ち際を斜めに撮ると、長い砂浜と遠くの岩場を同じ構図に入れられます。",
+        "stay": "子どもと何度も浜へ行くなら河趙台海岸キル周辺、街も散策するなら襄陽邑の宿が便利です。"
+      }
+    },
+    "mapQuery": "하조대해수욕장 강원특별자치도 양양군 현북면 하조대해안길 35",
+    "operator": {
+      "ko": "양양군",
+      "zh": "襄阳郡",
+      "en": "Yangyang County",
+      "ja": "襄陽郡"
+    },
+    "operatorSource": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=1667575",
+    "photoCredit": "Korea Tourism Organization",
+    "group": 1
+  },
+  {
+    "slug": "osan-ri-prehistory-museum",
+    "address": "강원특별자치도 양양군 손양면 학포길 33",
+    "source": "https://tour.yangyang.go.kr/pub/yycultural.do?mode=v&seq=86&sfld=hit",
+    "photo": "https://tour.yangyang.go.kr/dzSmart/upfiles/Tours/2022June/24/1655424726_bec93a52db61321b69b0715d72fbe516_thumb.jpg",
+    "phone": "+82-33-670-2442",
+    "copy": {
+      "ko": {
+        "name": "오산리선사유적박물관",
+        "intro": "집자리 모형과 토기, 어로 도구를 따라가며 동해안 신석기 시대의 일상을 살펴봅니다.",
+        "hours": "09:00–18:00. 월요일에는 쉬며 월요일이 공휴일이면 그 다음 날 휴관합니다. 명절과 임시 휴관은 박물관 공지를 확인하세요.",
+        "fee": "양양군 관리·운영 조례에 따라 관람은 무료입니다.",
+        "advice": "아이와 함께라면 토기에 새긴 무늬 한 가지와 당시 사람들이 사용한 물건 한 가지를 골라 찾아보세요.",
+        "features": "첫 전시실은 움집과 토기 제작, 사냥과 어로의 모습을 보여줍니다. 두 번째 전시실에서는 양양뿐 아니라 고성·강릉 등 영동 지역의 유물을 비교할 수 있습니다.",
+        "about": "오산리 유적에서 나온 물건을 보존하고 연구하는 군립 박물관입니다. 실내 전시에 이어 실외의 움집 모형과 쌍호 습지를 보면 전시와 현장 지형이 연결됩니다.",
+        "transport": "휴휴암에서 국도 7호선을 따라 북쪽 손양면으로 이동한 뒤 학포길 33으로 진입합니다. 건물 앞 주차장에서 전시관 출입구로 걸어갑니다.",
+        "route": [
+          "제1전시실에서 오산리 생활 모형과 토기를 봅니다.",
+          "제2전시실에서 영동 지역 전시로 이어갑니다.",
+          "날씨가 좋으면 야외 움집 모형과 쌍호 산책 구간으로 나갑니다."
+        ],
+        "tips": "야외 길과 실내 관람 가능 시간이 다를 수 있습니다. 휴관일에는 박물관 대신 인근 해안을 일정에 넣기 좋습니다.",
+        "photo": "건물 앞에서 전시관 외관을 넓게 찍거나, 야외 산책길에서 갈대와 움집 모형을 따로 담아 보세요. 실내는 촬영 안내를 따릅니다.",
+        "stay": "박물관과 수산항을 묶을 때는 손양면, 식사와 교통 편의를 우선하면 양양읍 숙소를 살펴보세요."
+      },
+      "zh": {
+        "name": "鳌山里史前遗址博物馆",
+        "intro": "从半地下房屋模型、陶器和渔具，看东海岸新石器时代的日常生活。",
+        "hours": "09:00–18:00，周一闭馆；逢周一为法定假日则改次日闭馆。节日和临时闭馆以馆方公告为准。",
+        "fee": "根据襄阳郡管理运营条例，参观免费。",
+        "advice": "亲子参观时，可以和孩子各挑一种陶器纹样和一件古人使用的物品，进展厅试着找出它们。",
+        "features": "一展厅展示半地下房屋、制陶、狩猎和渔猎场景。二展厅可以对比来自襄阳、高城和江陵等岭东地区的文物。",
+        "about": "这座郡立博物馆保存和研究鳌山里遗址出土文物。室内看过展览后，再到户外的住屋模型和双湖湿地看看，能把展品与实际地形联系起来。",
+        "transport": "从休休庵沿 7 号国道北上巽阳面，转入鹤浦路 33 号。从馆前停车场步行到展馆入口。",
+        "route": [
+          "先看一展厅的鳌山里生活模型与陶器。",
+          "继续到二展厅看岭东地区展品。",
+          "天气合适时出馆看户外住屋模型并走双湖畔步道。"
+        ],
+        "tips": "户外步道与室内展厅的可到访时段可能不同。遇闭馆日可把时间留给附近海岸。",
+        "photo": "在馆前取宽景拍展馆建筑，或从户外步道分别取景拍芦苇与住屋模型。室内拍摄依展厅规定。",
+        "stay": "打算把博物馆和水山港排在同一天，可看巽阳面的住宿；重视餐饮和交通，可住襄阳邑。"
+      },
+      "en": {
+        "name": "Osan-ri Prehistory Museum",
+        "intro": "See what Neolithic life on the East Sea coast looked like through pit-dwelling models, pottery and fishing tools.",
+        "hours": "09:00–18:00. Closed Mondays, or the following day when Monday is a public holiday. Check the museum notices for festival and temporary closures.",
+        "fee": "Admission is free under the Yangyang County management ordinance.",
+        "advice": "Give children one pottery pattern and one everyday object to look for before you step into the galleries.",
+        "features": "Gallery 1 uses models to show pit dwellings, pottery making, hunting and fishing. Gallery 2 compares objects from Yangyang, Goseong, Gangneung and the wider Yeongdong region.",
+        "about": "This county museum preserves and studies finds from the Osan-ri archaeological site. Pair the indoor displays with a look at the outdoor dwellings and Ssangho Wetland to connect the exhibits with the local terrain.",
+        "transport": "Follow Route 7 north from Hyuhyuam to Sonyang-myeon, then turn in at 33 Hakpo-gil. Walk from the parking area in front of the building to the gallery entrance.",
+        "route": [
+          "Begin with the Osan-ri pottery and life models in Gallery 1.",
+          "Continue to the wider Yeongdong collection in Gallery 2.",
+          "Weather permitting, head outside for the dwelling models and the Ssangho walking area."
+        ],
+        "tips": "Outdoor paths and galleries can have different access times. Keep the nearby coast as a fallback if the museum is closed.",
+        "photo": "Take a wide shot of the building from the forecourt, or frame the reeds and outdoor dwelling models separately from the path. Follow the indoor photography rules.",
+        "stay": "Use Sonyang-myeon as a base for the museum and Susan Harbor, or Yangyang-eup if access to meals and transport matters more."
+      },
+      "ja": {
+        "name": "鰲山里先史遺跡博物館",
+        "intro": "竪穴住居の模型や土器、漁具から、東海沿岸の新石器時代の暮らしを見ていきます。",
+        "hours": "09:00～18:00。月曜休館で、祝日に当たる場合は翌日休館。祝祭日や臨時休館は博物館の告知をご確認ください。",
+        "fee": "襄陽郡の管理・運営条例により観覧無料です。",
+        "advice": "子どもと見学するときは、探したい土器の模様を一つ、昔の道具を一つ決めてから展示室に入ってみましょう。",
+        "features": "第1展示室では竪穴住居、土器づくり、狩猟と漁労を模型で紹介します。第2展示室では襄陽、高城、江陵など嶺東地方の出土品を見比べられます。",
+        "about": "鰲山里遺跡の出土品を保存・研究する郡立博物館です。室内展示の後に屋外の住居模型と双湖の湿地を見ると、展示と地形が結び付きます。",
+        "transport": "休休庵から国道7号線を北上して巽陽面へ向かい、鶴浦キル33へ入ります。建物前の駐車場から展示館入口まで歩きます。",
+        "route": [
+          "第1展示室で鰲山里の土器と生活模型を見ます。",
+          "第2展示室で嶺東地方の出土品を見学します。",
+          "天気が良ければ屋外の住居模型と双湖の散策路へ向かいます。"
+        ],
+        "tips": "屋外の道と展示室では利用できる時間が異なる場合があります。休館の日には近くの海岸を候補にしてください。",
+        "photo": "前庭から建物全体を広く撮るか、屋外の道からヨシと住居模型を個別に狙います。室内では撮影の案内に従いましょう。",
+        "stay": "博物館と水山港を一緒に巡るなら巽陽面、食事や交通を優先するなら襄陽邑に宿を取ると便利です。"
+      }
+    },
+    "mapQuery": "오산리선사유적박물관 강원특별자치도 양양군 손양면 학포길 33",
+    "operator": {
+      "ko": "양양군",
+      "zh": "襄阳郡",
+      "en": "Yangyang County",
+      "ja": "襄陽郡"
+    },
+    "operatorSource": "https://www.law.go.kr/LSW/ordinInfoR.do?mode=0&ordinSeq=1987187",
+    "photoCredit": "Yangyang County",
+    "group": 1
+  },
+  {
+    "slug": "yangyang-dongho-beach",
+    "address": "강원특별자치도 양양군 손양면 동호리 141-26",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=44185",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/05/2711805_image2_1.jpg",
+    "phone": "+82-33-670-2787",
+    "copy": {
+      "ko": {
+        "name": "양양 동호해변",
+        "intro": "손양면의 짧고 고운 모래 해변을 걸은 뒤, 햇빛에 따라 달라지는 동해의 물빛을 감상합니다.",
+        "hours": "해안은 상시 개방합니다. 여름 해수욕 운영은 7~8월 09:00–18:00 기준으로 안내되며 당일 현장 표지에 따릅니다.",
+        "fee": "해변과 주차는 무료입니다. 샤워, 야영과 해변 용품 대여는 별도 요금이 붙습니다.",
+        "advice": "긴 해안 구간을 걷기보다 모래 위에 잠시 머무르고 싶은 날에 좋습니다. 해수욕 소지품을 챙겼다면 개장 구역부터 확인하세요.",
+        "features": "한국관광공사 안내에는 길이 약 500m의 잔모래 해변과 화장실, 샤워 및 야영 시설이 표시돼 있습니다.",
+        "about": "손양면 동호리 해안에 자리합니다. 동호해변이라는 동일 지명이 여러 지역에 있으므로 ‘양양 동호해변’을 지도나 차량 내비게이션에 입력하세요.",
+        "transport": "휴휴암에서 국도 7호선을 북쪽으로 이동한 뒤 손양면 동호리 141-26을 찾으세요. 관광 안내에 주차장이 표시되어 있습니다.",
+        "route": [
+          "마을 쪽 접근로에서 해변의 운영 표지를 확인합니다.",
+          "바닷물에 닿지 않는 모래 쪽으로 걸으며 물색을 비교합니다.",
+          "야영장 쪽을 지나 출발 지점으로 돌아옵니다."
+        ],
+        "tips": "고운 모래와 얕은 구간이 있더라도 파도가 거센 날에는 물가에서 거리를 두세요. 야영 위치는 현장 안내를 따릅니다.",
+        "photo": "해변 가장자리에서 모래와 파도가 만나는 선을 비스듬히 담으면 짧은 해안의 형태가 잘 드러납니다.",
+        "stay": "해변에 일찍 나가기에는 동호리, 조용한 바다와 항구를 번갈아 들르기에는 손양면 일대가 적당합니다."
+      },
+      "zh": {
+        "name": "襄阳东湖海滩",
+        "intro": "在巽阳面的细沙小海滩走走，看看东海的水色怎样随着光线变化。",
+        "hours": "海岸全天可到访。7–8 月海水浴场的常规运营时间为 09:00–18:00，按当日现场标示下水。",
+        "fee": "海滩与停车免费。淋浴、露营和海滩用品租赁另收费。",
+        "advice": "想在沙滩上停留一会儿、少走路时适合来这里。带了游泳用品，先确认当天的开放区域。",
+        "features": "韩国观光公社列出了这段约 500 米的细沙滩，以及厕所、淋浴和露营设施。",
+        "about": "海滩位于巽阳面东湖里。韩国多地有同名海滩，地图和车载导航请搜“襄阳东湖海滩”。",
+        "transport": "从休休庵沿 7 号国道北上，导航到巽阳面东湖里 141-26。旅游资料列有停车场。",
+        "route": [
+          "从村边的入口找海水浴场标示。",
+          "沿干沙步行，在岸上对照不同角度的水色。",
+          "经过露营区一侧折返到入口。"
+        ],
+        "tips": "沙细或局部水浅也不代表浪小。风浪大时远离水边，露营按现场指定位置安排。",
+        "photo": "在沙滩边缘斜着拍沙与浪交界的线，可以看清这一小段海岸的形状。",
+        "stay": "想清早下楼看海，可住东湖里；打算在沙滩和渔港之间游览，可选巽阳面一带。"
+      },
+      "en": {
+        "name": "Yangyang Dongho Beach",
+        "intro": "Take a short walk on fine sand in Sonyang-myeon and watch the East Sea change colour with the light.",
+        "hours": "The shore is accessible around the clock. The advertised bathing season is July–August, 09:00–18:00. Follow the day’s signs before entering the water.",
+        "fee": "Access and parking are free. Showers, camping and beach-equipment rentals cost extra.",
+        "advice": "Choose this beach when you want to spend time on the sand with little walking. If you packed swim gear, locate the designated bathing area first.",
+        "features": "The Korea Tourism Organization lists roughly 500 metres of fine sand here, with toilets, showers and campsite facilities.",
+        "about": "The beach lies at Dongho-ri in Sonyang-myeon. Enter “Yangyang Dongho Beach” in your navigation app, as several Korean destinations share the name Dongho.",
+        "transport": "Follow Route 7 north from Hyuhyuam, then navigate to 141-26 Dongho-ri, Sonyang-myeon. The tourism listing identifies a parking area.",
+        "route": [
+          "Enter from the village side and locate the bathing notices.",
+          "Walk along the dry sand and compare the colour of the water from different angles.",
+          "Return towards the entrance by the campsite side."
+        ],
+        "tips": "Fine sand and occasional shallows give little indication of wave conditions. Stay back from the water on rough days and use only designated camping areas.",
+        "photo": "Angle your camera along the sand-water line from the edge of the beach to show the shape of this short stretch of coast.",
+        "stay": "Stay in Dongho-ri for an early beach walk, or elsewhere in Sonyang-myeon to alternate between beaches and fishing harbours."
+      },
+      "ja": {
+        "name": "襄陽・東湖海岸",
+        "intro": "巽陽面のきめ細かな砂浜を短く歩き、光で変わる東海の色を眺めます。",
+        "hours": "海岸は終日開放。海水浴の案内は7～8月の09:00～18:00で、入水は当日の表示に従います。",
+        "fee": "砂浜への入場と駐車は無料です。シャワー、キャンプ、海水浴用品のレンタルは別料金です。",
+        "advice": "長い散歩よりも砂浜でのんびりしたい日に向きます。水着を持ってきたら遊泳区画を先に確認しましょう。",
+        "features": "韓国観光公社の案内には約500mの細かな砂浜と、トイレ、シャワー、キャンプ設備が掲載されています。",
+        "about": "巽陽面東湖里の海岸です。韓国内には同名の浜があるので、地図やカーナビでは「襄陽・東湖海岸」を指定します。",
+        "transport": "休休庵から国道7号線を北上して巽陽面東湖里141-26へ。観光案内には駐車場が記載されています。",
+        "route": [
+          "集落側の入口から浜に入り、遊泳の案内表示を確認します。",
+          "乾いた砂の上を進み、角度を変えて海の色を見比べます。",
+          "キャンプ区画側を通って入口へ戻ります。"
+        ],
+        "tips": "砂が細かく浅いところでも、波が強い日は水際から離れましょう。キャンプは指定された場所を使ってください。",
+        "photo": "砂浜の端から波打ち際を斜めに撮ると、短い海岸の形がよく分かります。",
+        "stay": "朝の散歩が目的なら東湖里、砂浜と漁港を交互に巡るなら巽陽面一帯の宿を探しましょう。"
+      }
+    },
+    "mapQuery": "양양 동호해변 강원특별자치도 양양군 손양면 동호리 141-26",
+    "operator": {
+      "ko": "양양군",
+      "zh": "襄阳郡",
+      "en": "Yangyang County",
+      "ja": "襄陽郡"
+    },
+    "operatorSource": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=1667575",
+    "photoCredit": "Korea Tourism Organization",
+    "group": 1
+  },
+  {
+    "slug": "gisamun-port",
+    "address": "강원특별자치도 양양군 현북면 기사문길 8",
+    "source": "https://tour.yangyang.go.kr/pub/yysea?mode=v&seq=148&sfld=new",
+    "photo": "https://tour.yangyang.go.kr/dzSmart/upfiles/Tours/2022June/24/1655429548_01e0e7697e430e74f12103edd00448df_thumb.jpg",
+    "phone": "+82-33-670-2411",
+    "copy": {
+      "ko": {
+        "name": "기사문항",
+        "intro": "방파제 안쪽 어선과 배후 마을을 함께 볼 수 있는 현북면의 작은 어항입니다.",
+        "hours": "양양군 관광 안내에 따르면 항구의 공개 구역은 연중 이용할 수 있습니다. 배 체험은 예약 시간에 맞춰 방문하세요.",
+        "fee": "항구 자체는 무료입니다. 낚싯배 같은 체험의 비용은 예약 시 따로 확인하세요.",
+        "advice": "방파제로 바로 들어가기 전에 마을 쪽에서 항구를 한 번 보세요. 어선이 드나드는 길과 마을 골목이 연결되는 모습이 보입니다.",
+        "features": "주요 볼거리는 바위를 쌓은 방파제와 그 안의 정박지입니다. 마을 벽화에는 옛 장터와 3·1 만세운동을 소재로 한 그림이 있습니다.",
+        "about": "양양군은 이곳을 낚싯배와 어촌 체험을 함께 소개하는 항구로 안내합니다. 물놀이가 목적이라면 인근의 기사문해수욕장을 따로 찾아가세요.",
+        "transport": "휴휴암에서 국도 7호선을 따라 북쪽 현북면으로 이동해 기사문길 8로 들어갑니다. 기사문해수욕장을 입력하면 별도 해변 입구에 도착합니다.",
+        "route": [
+          "공개된 항구 안쪽에서 정박한 배를 바라봅니다.",
+          "마을 쪽으로 들어가 벽화 골목에서 옛 장터 그림을 찾아봅니다.",
+          "개방된 구역을 따라 물가로 돌아와 방파제와 입구를 살펴봅니다."
+        ],
+        "tips": "부두의 작업 차량과 어구를 비켜 가고, 너울이 닿는 방파제나 출입 제한 구간에 들어가지 마세요.",
+        "photo": "항구의 마을 쪽 공용 길에서 바위 방파제가 안으로 휘는 구도를 잡아 보세요. 좁은 벽화 골목에서는 통행을 먼저 비켜 줍니다.",
+        "stay": "아침 어항 분위기가 궁금하면 기사문리 인근, 모래 해변 접근성을 우선하면 하조대해안길 쪽 숙소를 살펴보세요."
+      },
+      "zh": {
+        "name": "吉沙文港",
+        "intro": "县北面的一座小渔港，沿岸能看停在防波堤里的渔船，也能走进港后的村落。",
+        "hours": "襄阳郡旅游指南显示，港口公共区域全年开放。参加乘船体验按预约时段到访。",
+        "fee": "港口免费进入。海钓船等体验的价格请在预约时单独确认。",
+        "advice": "走到防波堤前，先从村边看一遍港湾，可以看清渔船进出的水道与村巷如何衔接。",
+        "features": "港口主体由堆石防波堤和内侧泊位构成。村里的壁画有旧集市与三一独立运动题材。",
+        "about": "襄阳郡把这里作为可体验渔村生活和海钓的港口介绍。想下水玩，应另走到附近的吉沙文海水浴场。",
+        "transport": "从休休庵沿 7 号国道北上县北面，进入吉沙文路 8 号。导航选海水浴场会把你带到另一处海滩入口。",
+        "route": [
+          "从内港公共区看泊位和渔船。",
+          "进村找壁画巷里的旧集市场景。",
+          "沿开放的路段回到岸边，观察防波堤与港口入口。"
+        ],
+        "tips": "给作业车辆和渔具留出空间；请绕开有涌浪打到的防波堤和禁止通行的区域。",
+        "photo": "在村边公共路段取景，把向内弯的堆石防波堤放进画面。壁画巷狭窄，先给行人让路。",
+        "stay": "想清早看渔港可住吉沙文里附近；重视沙滩便利，可找河赵台海岸路一带的住宿。"
+      },
+      "en": {
+        "name": "Gisamun Port",
+        "intro": "At this small fishing harbour in Hyeonbuk-myeon, see the boats inside the breakwater and then step into the village behind the quay.",
+        "hours": "Yangyang County lists the public area as open year-round. Arrive at the reserved time for any boat trip.",
+        "fee": "Access to the port is free. Confirm the price of chartered fishing and other activities when you book.",
+        "advice": "Look at the harbour from the village side before heading towards the breakwater. It gives you a sense of how the lanes meet the boat channel.",
+        "features": "The stone breakwater and berths shape the harbour. Paintings in the village lanes depict the old marketplace and the March First Independence Movement.",
+        "about": "Yangyang County presents Gisamun as a port for fishing charters and fishing-village activities. Go separately to nearby Gisamun Beach if you want to bathe.",
+        "transport": "Drive north from Hyuhyuam on Route 7 to Hyeonbuk-myeon and enter at 8 Gisamun-gil. Selecting the beach will send you to a different entrance.",
+        "route": [
+          "Watch the boats from the public side of the inner harbour.",
+          "Turn into the village and look for the market scene in the mural lane.",
+          "Use the open path back to the shore and look over the breakwater and harbour entrance."
+        ],
+        "tips": "Give harbour vehicles and equipment room to work. Keep away from wave-washed breakwaters and restricted service areas.",
+        "photo": "Set up on the public path on the village side for a shot of the breakwater curving inward. Leave room for people to pass in the narrow mural lane.",
+        "stay": "Stay near Gisamun-ri for an early look at the fishing harbour, or around Hajodaehaean-gil if beach access is a priority."
+      },
+      "ja": {
+        "name": "キサムン港",
+        "intro": "防波堤の内側に並ぶ漁船と、岸壁の背後に続く集落を歩ける県北面の小さな漁港です。",
+        "hours": "襄陽郡の観光案内では港の公開区域は通年利用できます。船の体験は予約時刻に合わせて訪ねます。",
+        "fee": "港への入場は無料です。釣り船などの費用は予約時に個別に確認してください。",
+        "advice": "防波堤に向かう前に集落側から港を一度眺めると、漁船の水路と路地がつながる様子が分かります。",
+        "features": "石を積んだ防波堤と内側の係留場所が見どころです。集落の壁画には昔の市場と三・一独立運動が描かれています。",
+        "about": "襄陽郡は釣り船や漁村体験のできる港として紹介しています。海水浴が目的なら近くのキサムン海水浴場へ別に向かいます。",
+        "transport": "休休庵から国道7号線を北上して県北面キサムンキル8へ。海水浴場を指定すると別の入口に案内されます。",
+        "route": [
+          "港内の公開区域から係留中の漁船を眺めます。",
+          "集落の壁画路地へ入り、昔の市場を描いた絵を探します。",
+          "開放されている道で水辺へ戻り、防波堤と港の入口を見ます。"
+        ],
+        "tips": "作業車や漁具から離れ、うねりのかかる防波堤や立入制限区画には入らないでください。",
+        "photo": "集落側の公道から、防波堤が内側に曲がる部分を構図に入れます。狭い壁画の路地では通行人に道を譲りましょう。",
+        "stay": "朝の漁港を楽しむならキサムン里周辺、砂浜への行きやすさを優先するなら河趙台海岸キル沿いの宿を探しましょう。"
+      }
+    },
+    "mapQuery": "기사문항 강원특별자치도 양양군 현북면 기사문길 8",
+    "operator": {
+      "ko": "양양군",
+      "zh": "襄阳郡",
+      "en": "Yangyang County",
+      "ja": "襄陽郡"
+    },
+    "operatorSource": "https://www.yangyang.go.kr/gw/portal/yyc_yyintro_cguide_business?curPage=2&mode=listForm&searchGroup=43510560000",
+    "photoCredit": "Yangyang County",
+    "group": 1
+  },
+  {
+    "slug": "susan-harbor",
+    "address": "강원특별자치도 양양군 손양면 수산1길 26-41",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=215520",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/79/3336979_image2_1.jpg",
+    "phone": "+82-33-670-2411",
+    "copy": {
+      "ko": {
+        "name": "수산항",
+        "intro": "낚싯배와 요트가 함께 정박하는 손양면 항구에서 돛대가 늘어선 풍경을 즐깁니다.",
+        "hours": "항구의 공개 구역은 상시 개방합니다. 요트 체험과 판매 시설은 각 영업 시간에 방문하세요.",
+        "fee": "공개 구역은 자유롭게 둘러볼 수 있습니다. 요트 체험은 상품과 소요 시간에 따라 요금이 달라집니다.",
+        "advice": "요트를 타려면 예약 시 집결 장소를 확인하세요. 배에 오르지 않는 일정이라면 항구 안쪽과 전망 쉼터를 한 코스로 묶습니다.",
+        "features": "어선이 정박하는 항구에 요트 계류 시설과 클럽하우스가 들어서 있습니다. 전망 쉼터에서는 바다로 열린 항구 방향을 볼 수 있습니다.",
+        "about": "수산항은 양양의 주요 어항이자 전국 요트대회를 개최해 온 요트 관광 거점입니다. 활어를 파는 회센터와 계류장 풍경을 한 번에 살펴볼 수 있습니다.",
+        "transport": "휴휴암에서 국도 7호선을 북상해 손양면 수산1길 26-41을 목적지로 설정하세요. 안내된 주차 구역에 주차한 뒤 공개 동선으로 걷습니다.",
+        "route": [
+          "항구 안쪽 공개 구간에서 요트 돛대와 작업 어선을 봅니다.",
+          "표지에 따라 전망 쉼터로 움직여 항구 입구를 바라봅니다.",
+          "회센터 방면으로 걸어 돌아오거나, 예약한 요트 체험 집결지로 갑니다."
+        ],
+        "tips": "작업 중인 부두와 계류용 부잔교는 일반 산책로가 아닙니다. 배를 타는 경우 선사 지시와 구명조끼 착용 안내를 따르세요.",
+        "photo": "공개된 전망 쉼터에서 돛대와 항구 입구가 한 화면에 겹치도록 방향을 잡아 보세요.",
+        "stay": "항구와 오산리 박물관을 같은 날 보려면 손양면을, 낙산 일출과 함께 보려면 낙산 해변 일대를 살펴보세요."
+      },
+      "zh": {
+        "name": "水山港",
+        "intro": "在巽阳面的渔港看成排的帆船桅杆，以及与它们同靠一港的渔船。",
+        "hours": "港口公共区域全天开放。帆船体验及售卖设施按各自运营时间到访。",
+        "fee": "公共区域可自由参观。帆船体验按项目和时长收费。",
+        "advice": "打算出海时，预约就先核对集合地点。留在岸上时，把内港和观景休息区串成一段散步。",
+        "features": "港内兼有渔船泊位、帆船系泊设施和帆船会所。观景休息区能看到面向外海的港口入口。",
+        "about": "水山港是襄阳主要渔港之一，也举办过全国帆船赛事。活鱼销售中心和游艇泊位在同一港区内。",
+        "transport": "从休休庵沿 7 号国道北上，导航到巽阳面水山一路 26-41 号。停在指示的停车区，然后走公共通道。",
+        "route": [
+          "从内港公共区域看帆船桅杆和作业渔船。",
+          "依标识走到观景休息区，望向港口入口。",
+          "从活鱼销售中心一侧折返，或前往预约的帆船集合点。"
+        ],
+        "tips": "作业码头和浮动泊位并非散步道。乘船时听从船员指示，按要求穿救生衣。",
+        "photo": "在公开的观景休息区调整角度，把帆船桅杆和港口入口收入同一画面。",
+        "stay": "要同日参观港口和鳌山里博物馆可住巽阳面；要兼顾洛山日出，可看洛山海滩一带。"
+      },
+      "en": {
+        "name": "Susan Harbor",
+        "intro": "Watch a row of yacht masts along the working fishing harbour in Sonyang-myeon.",
+        "hours": "The public harbour area is open around the clock. Check individual opening times for sailing outings and the sales centre.",
+        "fee": "The public area is free to explore. Yacht tour prices vary by tour and duration.",
+        "advice": "When booking a sailing outing, confirm its meeting point. For a visit on foot, combine the inner harbour and the viewpoint shelter.",
+        "features": "Yacht moorings and a clubhouse sit in the harbour alongside fishing boats. The viewpoint shelter looks towards the entrance to the open sea.",
+        "about": "Susan is one of Yangyang’s main fishing ports and has hosted national yacht competitions. The live-fish sales centre and marina sit within the same harbour.",
+        "transport": "Drive north from Hyuhyuam on Route 7 to 26-41 Susan 1-gil, Sonyang-myeon. Park in a designated space and continue along the public route.",
+        "route": [
+          "Look for yacht masts and working fishing boats from the inner harbour’s public area.",
+          "Follow the signs to the viewpoint shelter and look towards the entrance.",
+          "Loop back via the fish sales centre, or head to your booked yacht tour’s meeting point."
+        ],
+        "tips": "Working quays and floating yacht pontoons are operational areas. If boarding a boat, follow the crew’s instructions and wear the required life jacket.",
+        "photo": "From the public viewpoint shelter, adjust your framing to include the masts and the harbour entrance in one shot.",
+        "stay": "Stay in Sonyang-myeon to see the harbour and Osan-ri museum in one day, or near Naksan Beach if you also want to catch the sunrise there."
+      },
+      "ja": {
+        "name": "水山港",
+        "intro": "漁船とヨットが停泊する巽陽面の港で、マストが並ぶ景色を楽しみます。",
+        "hours": "港の公開区域は終日開放です。ヨット体験や販売施設は各営業時間を確認します。",
+        "fee": "公開区域の散策は無料です。ヨット体験は内容と所要時間によって料金が変わります。",
+        "advice": "乗船するなら予約時に集合場所を確認します。徒歩だけなら港の内側と展望休憩所を続けて巡ります。",
+        "features": "漁船の泊まる港にヨットの係留設備とクラブハウスがあります。展望休憩所からは外海に開く港の入口を見渡せます。",
+        "about": "水山港は襄陽の主要漁港の一つで、全国規模のヨット大会の開催地でもあります。活魚販売センターとヨットの係留設備が同じ港内にあります。",
+        "transport": "休休庵から国道7号線を北上し、巽陽面水山1キル26-41へ。指定の駐車区画に停め、一般に開放されている道を歩きます。",
+        "route": [
+          "港の内側の公開区域からヨットのマストと作業中の漁船を眺めます。",
+          "標識に従って展望休憩所へ向かい、港の入口を見ます。",
+          "活魚販売センター側へ戻るか、予約したヨット体験の集合場所へ進みます。"
+        ],
+        "tips": "作業用の岸壁や浮き桟橋は散策路ではありません。乗船時は係員の指示を聞き、救命胴衣を着用します。",
+        "photo": "公開の展望休憩所から、マストと港の入口を一枚に収められる角度を探してみましょう。",
+        "stay": "水山港と鰲山里の博物館を同じ日に巡るなら巽陽面、洛山で日の出も見るなら洛山海岸周辺が便利です。"
+      }
+    },
+    "mapQuery": "수산항 강원특별자치도 양양군 손양면 수산1길 26-41",
+    "operator": {
+      "ko": "양양군",
+      "zh": "襄阳郡",
+      "en": "Yangyang County",
+      "ja": "襄陽郡"
+    },
+    "operatorSource": "https://www.law.go.kr/법령/어촌ㆍ어항법/제35조",
+    "photoCredit": "Korea Tourism Organization",
+    "group": 1
+  }
+]
