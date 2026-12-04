@@ -1,5 +1,7 @@
 export const nearbyUi = {
   ko: {
+    directions: 'Google 지도에서 길찾기',
+    explore: '둘러보기', type: '장소 유형', duration: '추천 체류 시간', terrain: '바닥과 동선', discovery: '현장에서 볼 것', address: '길찾기 주소', related: '인근 관광지 더 보기',
     indexTitle: '양양 휴휴암 주변 관광지',
     operator: '운영 및 관리', reviews: '방문자 후기', mapReviews: 'Google 지도에서 후기 보기',
     source: '여행 정보 출처', photoSource: '사진 출처', all: '주변 명소 전체 보기',
@@ -8,6 +10,8 @@ export const nearbyUi = {
     reviewCount: (count: string) => `후기 ${count}개`,
   },
   zh: {
+    directions: '在 Google 地图查看路线',
+    explore: '探索景点', type: '景点类型', duration: '建议停留', terrain: '路面与步行条件', discovery: '到现场看什么', address: '韩文导航地址', related: '更多周边专页',
     indexTitle: '襄阳休休庵周边景点',
     operator: '管理与运营', reviews: '游客评价', mapReviews: '在 Google 地图查看游客评价',
     source: '游览资料来源', photoSource: '照片来源', all: '查看全部周边景点',
@@ -16,6 +20,8 @@ export const nearbyUi = {
     reviewCount: (count: string) => `${count} 条评价`,
   },
   en: {
+    directions: 'Get directions on Google Maps',
+    explore: 'Explore the site', type: 'Type of attraction', duration: 'Suggested time', terrain: 'Walking conditions', discovery: 'What to look for', address: 'Local address', related: 'More places nearby',
     indexTitle: 'Places to Visit near Hyuhyuam, Yangyang',
     operator: 'Site management', reviews: 'Visitor reviews', mapReviews: 'Read visitor reviews on Google Maps',
     source: 'Visitor information source', photoSource: 'Photo source', all: 'See all nearby attractions',
@@ -24,6 +30,8 @@ export const nearbyUi = {
     reviewCount: (count: string) => `${count} reviews`,
   },
   ja: {
+    directions: 'Google マップで経路を見る',
+    explore: '見学のポイント', type: 'スポットの種類', duration: '滞在時間の目安', terrain: '足元と動線', discovery: '現地で見たいもの', address: '現地の住所', related: '周辺の観光スポットをもっと見る',
     indexTitle: '襄陽・休休庵の周辺観光スポット',
     operator: '管理・運営', reviews: '訪問者の口コミ', mapReviews: 'Google マップで口コミを見る',
     source: '観光情報の出典', photoSource: '写真の出典', all: '周辺の観光地をすべて見る',

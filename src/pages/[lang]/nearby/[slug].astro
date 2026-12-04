@@ -3,6 +3,15 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { languagesList } from '../../../i18n/ui';
 import { nearbyLabels, places } from '../../../data/nearby';
 import { nearbyUi } from '../../../data/nearby-ui';
+import guideDetails from '../../../data/nearby/details.json';
+
+const guides: Record<string, Record<typeof languagesList[number], {
+  type: string;
+  duration: string;
+  terrain: string;
+  discovery: string;
+  faq: { q: string; a: string }[];
+}>> = guideDetails;
 
 export function getStaticPaths() {
   return languagesList.flatMap((lang) =>
@@ -12,6 +21,7 @@ export function getStaticPaths() {
 
 const { lang, slug } = Astro.params;
 const { place } = Astro.props;
+const detail = guides[slug][lang];
 const labels = nearbyLabels[lang];
 const copy = place.copy[lang];
 const ui = nearbyUi[lang];
@@ -37,7 +47,8 @@ const entity = {
   address: { '@type': 'PostalAddress', streetAddress: place.address, addressCountry: 'KR' },
   hasMap: map,
 };
-const answers = [copy.hours, copy.fee, copy.transport, copy.photo, copy.stay];
+const quickAnswers = [copy.hours, copy.fee, copy.transport, copy.photo, copy.stay];
+const questions = [...detail.faq, ...labels.questions.map((q, index) => ({ q, a: quickAnswers[index] }))];
 ---
 
 <BaseLayout title={`${copy.name} | ${labels.title}`} description={copy.intro} path={path} pageEntity={entity} pageImage={image}>
@@ -49,8 +60,12 @@ const answers = [copy.hours, copy.fee, copy.transport, copy.photo, copy.stay];
     {review?.rating && <p class="mt-2">
       <a class="underline underline-offset-4" href="#reviews">{review.rating.toFixed(1)}/5 · {reviewCount}</a>
     </p>}
-    <a class="mt-3 inline-block underline underline-offset-4" href={map}>{labels.map}</a>
-    <a class="mt-3 ml-4 inline-block underline underline-offset-4" href="#reviews">{ui.reviews}</a>
+    <nav class="mt-3 flex flex-wrap gap-x-5 gap-y-2" aria-label={labels.facts}>
+      <a class="underline underline-offset-4" href={map}>{labels.map}</a>
+      <a class="underline underline-offset-4" href="#visitor-info">{labels.facts}</a>
+      <a class="underline underline-offset-4" href="#reviews">{ui.reviews}</a>
+      <a class="underline underline-offset-4" href="#faq">{labels.faq}</a>
+    </nav>
     <figure class="mt-6">
       <img class="aspect-[3/2] w-full rounded-xl object-cover" src={image.src} alt={image.alt} fetchpriority="high" />
       <figcaption class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
@@ -59,7 +74,14 @@ const answers = [copy.hours, copy.fee, copy.transport, copy.photo, copy.stay];
         {place.accessSource && <a class="underline" href={place.accessSource}>{labels.hours}</a>}
       </figcaption>
     </figure>
-    <section class="mt-8">
+    <section id="explore" class="mt-8 scroll-mt-24">
+      <h2 class="font-display text-2xl font-semibold">{ui.explore}</h2>
+      <h3 class="mt-4 text-lg font-semibold">{labels.advice}</h3>
+      <p class="mt-2">{copy.advice}</p>
+      <h3 class="mt-4 text-lg font-semibold">{labels.features}</h3>
+      <p class="mt-2">{copy.features}</p>
+    </section>
+    <section id="about" class="mt-8 scroll-mt-24">
       <h2 class="font-display text-2xl font-semibold">{labels.about}</h2>
       <p class="mt-2">{copy.about}</p>
       {place.operator?.[lang] && <>
@@ -68,50 +90,45 @@ const answers = [copy.hours, copy.fee, copy.transport, copy.photo, copy.stay];
         <a class="mt-1 inline-block text-sm underline" href={place.operatorSource ?? place.source}>{ui.source}</a>
       </>}
     </section>
-    <section class="mt-8 rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5">
+    <section id="visitor-info" class="mt-8 scroll-mt-24 rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5">
       <h2 class="font-display text-2xl font-semibold">{labels.facts}</h2>
       <dl class="mt-3 grid gap-x-5 gap-y-2 sm:grid-cols-[max-content_1fr]">
-        <dt class="font-medium">{labels.map}</dt><dd>{place.address}</dd>
+        <dt class="font-medium">{ui.type}</dt><dd>{detail.type}</dd>
+        <dt class="font-medium">{ui.address}</dt><dd lang="ko">{place.address}</dd>
+        <dt class="font-medium">{ui.duration}</dt><dd>{detail.duration}</dd>
+        <dt class="font-medium">{ui.terrain}</dt><dd>{detail.terrain}</dd>
         <dt class="font-medium">{labels.hours}</dt><dd>{copy.hours}</dd>
         <dt class="font-medium">{labels.fee}</dt><dd>{copy.fee}</dd>
         {place.phone && <><dt class="font-medium">{labels.contact}</dt><dd><a class="underline" href={`tel:${place.phone}`}>{place.phone}</a></dd></>}
       </dl>
     </section>
     {[
-      [labels.advice, copy.advice],
-      [labels.features, copy.features],
-      [labels.transport, copy.transport],
-    ].map(([heading, body]) => (
-      <section class="mt-8">
+      ['hours', labels.hours, copy.hours],
+      ['fee', labels.fee, copy.fee],
+      ['transport', labels.transport, copy.transport],
+      ['discovery', ui.discovery, detail.discovery],
+    ].map(([id, heading, body]) => (
+      <section id={id} class="mt-8 scroll-mt-24">
         <h2 class="font-display text-2xl font-semibold">{heading}</h2>
         <p class="mt-2">{body}</p>
       </section>
     ))}
-    <section class="mt-8">
+    <section id="route" class="mt-8 scroll-mt-24">
       <h2 class="font-display text-2xl font-semibold">{labels.route}</h2>
       <ol class="mt-2 list-decimal space-y-1 pl-6">
         {copy.route.map((step) => <li>{step}</li>)}
       </ol>
     </section>
     {[
-      [labels.tips, copy.tips],
-      [labels.photo, copy.photo],
-      [labels.stay, copy.stay],
-    ].map(([heading, body]) => (
-      <section class="mt-8">
+      ['tips', labels.tips, copy.tips],
+      ['photo', labels.photo, copy.photo],
+      ['stay', labels.stay, copy.stay],
+    ].map(([id, heading, body]) => (
+      <section id={id} class="mt-8 scroll-mt-24">
         <h2 class="font-display text-2xl font-semibold">{heading}</h2>
         <p class="mt-2">{body}</p>
       </section>
     ))}
-    <section class="mt-8">
-      <h2 class="font-display text-2xl font-semibold">{labels.faq}</h2>
-      {labels.questions.map((question, index) => (
-        <details class="mt-3 rounded-lg border border-[var(--border-color)] p-3">
-          <summary class="cursor-pointer font-medium">{question}</summary>
-          <p class="mt-2">{answers[index]}</p>
-        </details>
-      ))}
-    </section>
     <section id="reviews" class="mt-8 scroll-mt-24">
       <h2 class="font-display text-2xl font-semibold">{ui.reviews}</h2>
       {review && <p class="mt-2">
@@ -121,12 +138,22 @@ const answers = [copy.hours, copy.fee, copy.transport, copy.photo, copy.stay];
       </p>}
       <a class="mt-2 inline-block underline underline-offset-4" href={map}>{ui.mapReviews}</a>
     </section>
-    <section class="mt-8">
+    <section id="directions" class="mt-8 scroll-mt-24">
       <h2 class="font-display text-2xl font-semibold">{labels.map}</h2>
-      <a class="mt-2 inline-block underline underline-offset-4" href={map}>{place.address}</a>
+      <p class="mt-2" lang="ko">{place.address}</p>
+      <a class="mt-2 inline-block underline underline-offset-4" href={map}>{ui.directions}</a>
     </section>
-    <nav class="mt-10 border-t border-[var(--border-color)] pt-5" aria-label={labels.title}>
-      <h2 class="font-display text-2xl font-semibold"><a class="underline" href={`/${lang}/nearby/`}>{labels.title}</a></h2>
+    <section id="faq" class="mt-8 scroll-mt-24">
+      <h2 class="font-display text-2xl font-semibold">{labels.faq}</h2>
+      {questions.map(({ q, a }) => (
+        <details class="mt-3 rounded-lg border border-[var(--border-color)] p-3">
+          <summary class="cursor-pointer font-medium">{q}</summary>
+          <p class="mt-2">{a}</p>
+        </details>
+      ))}
+    </section>
+    <nav class="mt-10 border-t border-[var(--border-color)] pt-5" aria-label={ui.related}>
+      <h2 class="font-display text-2xl font-semibold"><a class="underline" href={`/${lang}/nearby/`}>{ui.related}</a></h2>
       <ul class="mt-3 space-y-2">
         {related.map((other) => (
           <li><a class="underline" href={`/${lang}/nearby/${other.slug}/`}>{other.copy[lang].name}</a></li>

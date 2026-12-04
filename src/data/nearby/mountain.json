@@ -11,7 +11,7 @@
         "name": "오색약수터",
         "intro": "오색리 계곡 바닥의 바위에서 철분을 함유한 탄산수가 솟는 남설악의 약수터입니다.",
         "hours": "한국관광공사 안내는 24시간 개방이며, 계곡을 살피려면 낮에 방문하세요.",
-        "fee": "약수터 방문을 계획할 때는 주차장별 요금과 현장 이용 안내를 따로 확인하세요.",
+        "fee": "입장료는 무료입니다. 약수터 방문을 계획할 때는 주차장별 요금과 현장 이용 안내를 따로 확인하세요.",
         "advice": "주전골 산행을 하지 않아도 마을과 약수터를 짧게 둘러볼 수 있습니다. 물이 흐르는 모습을 보려면 암반 가까이 내려가기 전 안전한 보행 구간부터 둘러보세요.",
         "features": "개울가의 세 암반에서 솟는 약수와 주변의 바위 지형이 중심입니다. 해안의 암자에서 보던 파도 대신 좁은 계곡의 물길과 암반을 비교해 보세요.",
         "about": "오색약수터는 양양읍 서쪽 오색리에 있습니다. 탄산과 철분을 함유한 물, 설악산으로 들어가는 위치와 함께 알려졌습니다.",
@@ -29,7 +29,7 @@
         "name": "五色药水泉",
         "intro": "南雪岳五色里溪谷的岩床涌出含铁的天然碳酸泉水，村口一站就能看到山里的水路。",
         "hours": "韩国观光公社列为全天开放，想看清溪谷建议白天到访。",
-        "fee": "请分别查看停车场收费和泉边当天的使用告示。",
+        "fee": "药水泉免费参观。请分别查看停车场收费和泉边当天的使用告示。",
         "advice": "不走铸钱谷长线，也可以短游村落和泉眼。先沿安全步道看水流，再决定是否走近岩床。",
         "features": "溪边三处岩床涌出泉水，是这一站的看点。把海岸庵寺旁的浪线和这里收窄的水道、岩床对照着看。",
         "about": "药水泉位于襄阳邑以西的五色里。含铁和碳酸的泉水，以及通往雪岳山的地理位置，让这里成为游客认识五色里的地方。",
@@ -47,7 +47,7 @@
         "name": "Osaek Mineral Spring",
         "intro": "Iron-rich, naturally carbonated water rises from the rock bed of a brook in Osaek-ri on Seoraksan’s southern side.",
         "hours": "The Korea Tourism Organization lists 24-hour access. Visit in daylight to see the brook and the rocks clearly.",
-        "fee": "Check parking charges and notices at the spring separately.",
+        "fee": "Admission to the mineral spring is free. Check parking charges and notices at the spring separately.",
         "advice": "You can walk through the village and see the spring without committing to the Jujeongol hike. Start from the safe walkway before deciding whether to go closer to the rock bed.",
         "features": "The spring emerges from three rocks beside the stream. Compare the narrow channel and exposed bedrock with the surf and rocks beside Hyuhyuam.",
         "about": "Osaek Mineral Spring lies west of Yangyang-eup. The carbonated, iron-rich water and the village’s position on the way into Seoraksan helped make it a visitor stop.",
@@ -65,7 +65,7 @@
         "name": "五色薬水",
         "intro": "南雪岳の五色里にある沢の岩盤から、鉄分を含む炭酸泉が湧き出します。",
         "hours": "韓国観光公社の案内では24時間開放です。沢と岩を見やすい日中に訪ねましょう。",
-        "fee": "駐車料金と泉の当日の利用案内は別々に確認してください。",
+        "fee": "鉱泉の見学は無料です。駐車料金と泉の当日の利用案内は別々に確認してください。",
         "advice": "鋳銭谷を長く歩かなくても、集落と泉を短時間で見学できます。まず安全な歩道から水の流れを見て、岩盤へ近づくか判断しましょう。",
         "features": "沢沿いの三つの岩から湧く水が見どころです。休休庵のそばの波打ち際と、この狭い流路や岩盤を見比べてみましょう。",
         "about": "五色薬水は襄陽邑の西、五色里にあります。鉄分を含む炭酸泉と、雪岳山への道筋にある立地で知られてきました。",
@@ -87,7 +87,8 @@
       "ja": "韓国国立公園公団"
     },
     "operatorSource": "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V002",
-    "group": 3
+    "group": 3,
+    "accessSource": "https://tour.yangyang.go.kr/pub/yyforest.do?mode=v&seq=164&sfld=review"
   },
   {
     "slug": "jujeongol-valley",
@@ -448,13 +449,13 @@
     "address": "강원특별자치도 양양군 강현면 둔전리 100-2",
     "source": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1113201220000&pageNo=1_1_1_1",
     "photo": "https://www.heritage.go.kr/unisearch/images/national_treasure/thumb/1612129.jpg",
-    "phone": "",
+    "phone": "+82-33-670-2225",
     "copy": {
       "ko": {
         "name": "진전사지 삼층석탑",
         "intro": "둔전리 옛 절터에 남은 통일신라 삼층석탑과 기단의 조각을 살펴보는 조용한 문화유산 방문입니다.",
-        "hours": "조각을 보기 좋은 낮에 방문하고 현장 출입 안내를 따르세요.",
-        "fee": "국가유산포털의 현장 관리 안내를 따르세요. 전시나 별도 체험을 함께 잡을 때는 해당 시설의 비용을 각각 확인하세요.",
+        "hours": "연중 개방합니다. 조각을 보기 좋은 낮에 방문하고 현장 출입 안내를 따르세요.",
+        "fee": "입장료와 시설 이용료는 무료입니다. 국가유산포털의 현장 관리 안내를 따르세요. 전시나 별도 체험을 함께 잡을 때는 해당 시설의 비용을 각각 확인하세요.",
         "advice": "낙산사의 현역 사찰과 함께 둘러보면 오래된 절터에 남는 것과 지금 사찰에서 볼 수 있는 것을 비교하기 좋습니다. 먼저 탑 전체 비례를 보고 기단의 인물상에 시선을 옮겨 보세요.",
         "features": "두 층으로 쌓은 기단 위에 세 층의 몸돌과 지붕돌이 놓입니다. 아래쪽의 비천상과 위쪽 기단의 팔부중 조각이 세부 관찰 포인트입니다.",
         "about": "국가유산청은 통일신라 시대의 삼층석탑을 1966년 국보로 지정했으며, 국가유산포털은 양양군을 관리자로 명시합니다. 탑이 서 있는 자리는 옛 진전사의 터입니다.",
@@ -471,8 +472,8 @@
       "zh": {
         "name": "陈田寺址三层石塔",
         "intro": "到屯田里古寺址，从塔身比例看到石台基雕刻，近距离认识统一新罗的三层石塔。",
-        "hours": "白天更容易看清雕刻，请遵循现场出入告示。",
-        "fee": "请遵循国家遗产门户及现场管理指引；如同时安排其他展览或活动，分别查看各设施费用。",
+        "hours": "全年开放。白天更容易看清雕刻，请遵循现场出入告示。",
+        "fee": "免费参观，现场无设施使用费。请遵循国家遗产门户及现场管理指引；如同时安排其他展览或活动，分别查看各设施费用。",
         "advice": "可与仍在使用的洛山寺连游，比较古寺址保存下来的石造遗物与现在的寺院空间。先看塔的整体比例，再观察基座人物像。",
         "features": "两层基座上叠放三层塔身和石屋檐；下层飞天与上层基座八部众是细看的地方。",
         "about": "韩国国家遗产厅把统一新罗时代的石塔列为国宝，指定于 1966 年，并在门户中列襄阳郡为管理方。石塔所在位置是原陈田寺址。",
@@ -489,8 +490,8 @@
       "en": {
         "name": "Three-story Stone Pagoda at Jinjeonsa Temple Site",
         "intro": "Visit the former temple precinct in Dunjeon-ri to see a Unified Silla stone pagoda and the figures carved into its base.",
-        "hours": "Go in daylight to see the reliefs clearly and follow the access signs at the site.",
-        "fee": "Follow the Korea Heritage Service and posted visitor guidance. Check fees separately if you are combining this stop with another exhibit or program.",
+        "hours": "Open year-round. Go in daylight to see the reliefs clearly and follow the access signs at the site.",
+        "fee": "Admission is free, with no separate facility fee. Follow the Korea Heritage Service and posted visitor guidance. Check fees separately if you are combining this stop with another exhibit or program.",
         "advice": "Pair the ruins with the active Naksansa Temple to compare the stonework that survives at a former temple with a functioning precinct. Look at the full proportions of the pagoda before examining the figures on its base.",
         "features": "Three stone stories and roofs stand on a two-tier base. Look at the celestial figures below and the eight guardian figures carved onto the upper base.",
         "about": "The Korea Heritage Service designated the Unified Silla pagoda a National Treasure in 1966 and lists Yangyang County as its manager. The pagoda stands on the former Jinjeonsa Temple site.",
@@ -507,8 +508,8 @@
       "ja": {
         "name": "陳田寺跡三層石塔",
         "intro": "屯田里の寺院跡で、統一新羅の三層石塔と基壇に彫られた像をじっくり見られます。",
-        "hours": "彫刻が見やすい日中に訪れ、現地の立入案内に従ってください。",
-        "fee": "国家遺産ポータルと現地の利用案内に従います。ほかの展示や体験を組み合わせる場合は、各施設の料金を個別に確認しましょう。",
+        "hours": "通年開放です。彫刻が見やすい日中に訪れ、現地の立入案内に従ってください。",
+        "fee": "見学は無料で、別途の施設利用料もありません。国家遺産ポータルと現地の利用案内に従います。ほかの展示や体験を組み合わせる場合は、各施設の料金を個別に確認しましょう。",
         "advice": "現在も使われている洛山寺と一緒に巡ると、旧寺院に残った石造物と現役の境内を見比べられます。先に塔全体を眺めてから基壇の像に目を移しましょう。",
         "features": "二段の基壇に三層の塔身と屋根石が重なります。下段の飛天像と上段の八部衆の浮彫に注目してください。",
         "about": "韓国国家遺産庁は統一新羅時代の石塔を1966年に国宝に指定し、遺産ポータルでは襄陽郡を管理者としています。塔は旧陳田寺の跡地に残ります。",
@@ -536,6 +537,7 @@
       "en": "Korea Heritage Service National Heritage Portal",
       "ja": "韓国国家遺産庁国家遺産ポータル"
     },
-    "group": 3
+    "group": 3,
+    "accessSource": "https://tour.yangyang.go.kr/pub/yycultural.do?mode=v&seq=78"
   }
 ]

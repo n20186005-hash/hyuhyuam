@@ -1,0 +1,3432 @@
+{
+  "ingu-beach": {
+    "ko": {
+      "type": "모래 해변·서핑 구역",
+      "duration": "산책 30~50분, 강습 시간 별도",
+      "terrain": "해안도로와 모래사장. 유모차는 도로 쪽에서 이동하기 편합니다.",
+      "discovery": "바다를 보며 왼쪽으로 시선을 돌리면 죽도 숲이 모래사장의 끝을 표시합니다. 해안도로 쪽에서 모래와 서핑 동선을 함께 보면, 물에 들어가지 않고도 해변의 분위기를 즐길 수 있습니다.",
+      "faq": [
+        {
+          "q": "죽도해변과 인구해수욕장은 같은 곳인가요?",
+          "a": "죽도를 기준으로 남쪽이 인구해수욕장이고 북쪽이 죽도해변입니다. 강습 집결지는 예약 메시지의 해변 이름과 주소를 함께 보세요."
+        },
+        {
+          "q": "수영하지 않는 일행과 어디서 만나면 좋나요?",
+          "a": "인구항길 쪽 해변 진입 지점을 약속 장소로 정하세요. 비입수 일행은 모래 위까지 내려가지 않고 해안도로로 돌아갈 수 있습니다."
+        },
+        {
+          "q": "유모차를 가져가도 되나요?",
+          "a": "해안도로에서 바다를 보고, 바퀴가 모래에 빠지는 구간은 피하세요. 모래사장 산책은 교대로 하면 수월합니다."
+        },
+        {
+          "q": "서핑 강습을 예약했다면 뭘 먼저 확인하나요?",
+          "a": "강습 업체별로 집결 지점이 다릅니다. 대여와 탈의 시간을 고려해 수업 직전이 아니라 안내된 집결 시간에 맞춰 도착하세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "沙滩与冲浪区",
+      "duration": "散步 30–50 分钟，课程时间另计",
+      "terrain": "沿海公路接沙滩。推婴儿车时沿公路一侧走更方便。",
+      "discovery": "面朝大海往左看，竹岛的树林正好标出沙滩的尽头。沿公路一侧能同时看到沙地上的活动和冲浪者进出水面的路线，适合想看热闹的同行者。",
+      "faq": [
+        {
+          "q": "竹岛海滩和仁邱海水浴场是同一个地方吗？",
+          "a": "以竹岛为界，南边是仁邱，北边是竹岛海滩。预约冲浪课时，请同时核对确认信息里的海滩名和地址。"
+        },
+        {
+          "q": "不下水的同行者在哪里集合方便？",
+          "a": "把仁邱港路一侧的海滩入口定为集合点。不下海的人可以留在公路一侧，省去走沙地。"
+        },
+        {
+          "q": "带婴儿车怎么走？",
+          "a": "沿海公路看海，绕开车轮容易陷下去的沙地。想走沙滩时，大人可以轮流进去。"
+        },
+        {
+          "q": "订了冲浪课，抵达前先看什么？",
+          "a": "各店集合点不同。预留租装备和换衣服的时间，按商家给的集合时间到场。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Sandy beach and surfing area",
+      "duration": "30–50 minutes for a walk. Allow extra time for lessons.",
+      "terrain": "Coastal road and loose sand. The road side is easier with a stroller.",
+      "discovery": "Facing the sea, look left for the wooded rise of Jukdo at the end of the sand. From the road side you can watch beachgoers and see where surfers carry their boards into the water.",
+      "faq": [
+        {
+          "q": "Are Ingu Beach and Jukdo Beach the same stop?",
+          "a": "Ingu is south of the Jukdo headland and Jukdo Beach is north of it. Match both the beach name and the street address on a surf booking."
+        },
+        {
+          "q": "Where should swimmers meet the rest of the group?",
+          "a": "Pick the beach entrance on Inguhang-gil. Anyone staying dry can reach it from the coast road without crossing the sand."
+        },
+        {
+          "q": "What is the easiest way to visit with a stroller?",
+          "a": "Use the coastal road to see the beach and avoid loose sand. Take turns walking down to the shore if you want to go farther."
+        },
+        {
+          "q": "What should I check before a surf lesson?",
+          "a": "Meet-up spots vary by shop. Allow time for gear and changing, and arrive at the meeting time given by the school."
+        }
+      ]
+    },
+    "ja": {
+      "type": "砂浜・サーフィンエリア",
+      "duration": "散歩は30〜50分。レッスン時間は別途。",
+      "terrain": "海岸道路と砂浜。ベビーカーは道路側が通りやすいです。",
+      "discovery": "海を正面にして左を見ると、浜の端に竹島の林が見えます。道路側から砂浜の様子とサーファーが海へ入る場所を見渡せます。",
+      "faq": [
+        {
+          "q": "竹島海岸と仁邱海水浴場は同じ場所ですか？",
+          "a": "竹島の南が仁邱海水浴場、北が竹島海岸です。レッスンの案内では海岸名と住所を両方確認してください。"
+        },
+        {
+          "q": "泳がない同行者とはどこで集合すると便利ですか？",
+          "a": "仁邱港キル側の砂浜入口を集合場所に。泳がない人は砂浜を横切らずに海岸道路から行けます。"
+        },
+        {
+          "q": "ベビーカーではどこを歩けばいいですか？",
+          "a": "海岸道路から海を眺め、車輪が沈みやすい砂地を避けましょう。砂浜へ下りる際は大人が交代すると楽です。"
+        },
+        {
+          "q": "サーフィンのレッスン前に何を確認しますか？",
+          "a": "集合場所は店舗ごとに異なります。用具の貸し出しや着替えの時間を見込み、案内された集合時刻に着きましょう。"
+        }
+      ]
+    }
+  },
+  "jukdo-observatory": {
+    "ko": {
+      "type": "해안 숲길·정자·전망대",
+      "duration": "오르내리며 40~70분",
+      "terrain": "숲길과 오르막 계단, 해안 금속 보행로가 이어집니다.",
+      "discovery": "정자에 오르면 처마 아래로 소나무와 대나무가 겹쳐 보입니다. 전망대 쪽으로 옮겨 해안의 굽은 선을 내려다보면 두 해변이 죽도를 사이에 두고 갈라지는 모습을 알아보기 쉽습니다.",
+      "faq": [
+        {
+          "q": "죽도정과 전망대를 한 번에 볼 수 있나요?",
+          "a": "같은 죽도 숲길에서 이어집니다. 정자에 먼저 들른 뒤 바로 옆 전망대로 올라가면 두 지점의 시야 차이를 느낄 수 있습니다."
+        },
+        {
+          "q": "정자까지 갔다가 돌아오는 짧은 코스도 있나요?",
+          "a": "입구에서 정자로 올라간 뒤 올라온 숲길을 되짚으세요. 해안 둘레길까지 내려가지 않아도 숲 사이 바다를 볼 수 있습니다."
+        },
+        {
+          "q": "해 뜨기 전에 들어갈 수 있나요?",
+          "a": "입구 개방 전에는 진입하지 마세요. 해가 먼저 뜨는 날은 인구나 죽도 해변에서 일출을 보고 입구가 열린 뒤 들어가세요."
+        },
+        {
+          "q": "비가 와도 둘레길을 이어 걸을까요?",
+          "a": "젖은 계단과 금속 보행로에서는 발밑을 조심하세요. 짧게 보고 돌아가려면 정자 쪽 숲길로 왕복하세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "海岸林径、传统亭与展望台",
+      "duration": "上下山约 40–70 分钟",
+      "terrain": "沿途有林径、上坡台阶与沿海金属步道。",
+      "discovery": "站到竹岛亭屋檐下，能看见近处松枝和竹林交叠。再移到展望台从高处俯看海岸弧线，就能辨认出被竹岛隔开的两片沙滩。",
+      "faq": [
+        {
+          "q": "竹岛亭和展望台能一起看吗？",
+          "a": "两处由同一段竹岛林径串起。先到竹岛亭，再登旁边的展望台，比较两处的视野。"
+        },
+        {
+          "q": "只走到竹岛亭再折返可以吗？",
+          "a": "从入口上到亭子后沿原来的林径下山即可。留在林中也能从树间看海。"
+        },
+        {
+          "q": "日出前可以进竹岛吗？",
+          "a": "入口开放前不要进入。日出早于开放时间时，先在仁邱或竹岛海滩看日出，再等入口开放。"
+        },
+        {
+          "q": "下雨天还要走完整圈吗？",
+          "a": "湿台阶和金属步道要留意脚下。想缩短行程，可以走亭子一侧的林径往返。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Coastal woodland trail, pavilion and lookout",
+      "duration": "40–70 minutes for the walk up and back",
+      "terrain": "Forest paths, uphill steps and metal walkways by the coast.",
+      "discovery": "Under the pavilion eaves, pine branches and bamboo frame the view at eye level. Move to the higher lookout to follow the curve of the shoreline and see how the wooded headland separates the two beaches.",
+      "faq": [
+        {
+          "q": "Can I see the pavilion and observatory on the same walk?",
+          "a": "Yes. Both are on the Jukdo forest trail. Start at the pavilion and then climb to the adjacent observatory to compare the views."
+        },
+        {
+          "q": "Can I turn back after reaching the pavilion?",
+          "a": "Take the same forest path back to the entrance. You can see the sea through the trees without taking the lower coastal loop."
+        },
+        {
+          "q": "Can I enter before sunrise?",
+          "a": "Wait for the gate to open. If sunrise comes earlier, watch it from Ingu Beach or Jukdo Beach first, then head up when the entrance opens."
+        },
+        {
+          "q": "Should I do the full loop in wet weather?",
+          "a": "Watch your footing on wet steps and metal walkways. For a shorter outing, return by the forest path from the pavilion."
+        }
+      ]
+    },
+    "ja": {
+      "type": "海岸の林道・東屋・展望台",
+      "duration": "上り下りを含めて40〜70分",
+      "terrain": "林の小道、上り階段、海沿いの金属製歩道があります。",
+      "discovery": "東屋の軒下では、近くの松の枝と竹林が重なって見えます。さらに高い展望台へ移ると、竹島を挟んで二つの砂浜が分かれる海岸線を見渡せます。",
+      "faq": [
+        {
+          "q": "竹島亭と展望台は同じ散策で回れますか？",
+          "a": "どちらも竹島の林道でつながっています。竹島亭のあと隣の展望台に上り、眺めの違いを楽しめます。"
+        },
+        {
+          "q": "竹島亭で引き返す短いコースもありますか？",
+          "a": "入口から竹島亭まで上り、同じ林道で戻れます。海沿いの周回路まで下りなくても、木々の間から海が見えます。"
+        },
+        {
+          "q": "日の出前に入れますか？",
+          "a": "開門前は入らず、日の出が早ければ仁邱海水浴場か竹島海岸で見てから向かいましょう。"
+        },
+        {
+          "q": "雨の日も一周したほうがいいですか？",
+          "a": "ぬれた階段や金属製の歩道は足元に注意しましょう。短く回るなら竹島亭側の林道を往復します。"
+        }
+      ]
+    }
+  },
+  "namae-port": {
+    "ko": {
+      "type": "국가어항·항구 산책",
+      "duration": "항구 산책 30~60분, 식사 시간 별도",
+      "terrain": "항구 안쪽 보행 구간을 이용하고 어선 하역 동선을 피하세요.",
+      "discovery": "항구 안쪽에서 바깥쪽을 보면 작은 어선과 등대가 서로 다른 거리에 놓입니다. 방파제는 그 사이를 가르며 정박 수역과 바깥 바다의 차이를 보여줍니다.",
+      "faq": [
+        {
+          "q": "전망대에 오르지 않아도 등대가 보이나요?",
+          "a": "항구 안쪽 공개 보행 구간에서도 정박한 배와 등대가 보입니다. 물가 가장자리나 하역장까지 들어갈 필요는 없습니다."
+        },
+        {
+          "q": "산책을 식사 전에 할까요, 후에 할까요?",
+          "a": "항구 안쪽을 먼저 둘러보고 식당가로 돌아오면 산책과 식사를 한 동선으로 묶을 수 있습니다. 음식점 운영 시간은 방문할 곳의 안내를 보세요."
+        },
+        {
+          "q": "지도에 횟집이 먼저 뜨면 어디를 선택하나요?",
+          "a": "상호명 대신 현남면의 남애항을 선택하세요. 항구와 스카이워크, 개별 식당은 지도에서 서로 다른 지점입니다."
+        },
+        {
+          "q": "바람이 센 날에도 항구를 둘러볼까요?",
+          "a": "방파제와 물가를 피하고 항구 안쪽 보행로에서 짧게 보세요. 통제 표시가 있는 곳은 들어가지 마세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "国家渔港与港湾散步",
+      "duration": "港湾步行 30–60 分钟，用餐另计",
+      "terrain": "走港池内侧的公共人行区域，绕开渔船装卸动线。",
+      "discovery": "从内港往外看，停泊的渔船和远处的灯塔构成前后两层。防波堤横在两者之间，能直观看出泊船水域和港外海面的分界。",
+      "faq": [
+        {
+          "q": "不登展望台也能看到灯塔吗？",
+          "a": "从港池内侧的公共人行区域就能同时看到渔船和灯塔，无须走到水边或装卸区。"
+        },
+        {
+          "q": "港边散步放在饭前还是饭后？",
+          "a": "先沿内港走一圈，再折回餐馆街，可把拍照和用餐串成一条线。营业时间以选定餐馆的公告为准。"
+        },
+        {
+          "q": "地图先显示生鱼片店时该选哪个点？",
+          "a": "请选择县南面的南涯港。渔港本身、天空步道和各家餐馆在地图上有各自的地点。"
+        },
+        {
+          "q": "大风天怎么安排港湾散步？",
+          "a": "避开防波堤和水边，在内港的人行区域短暂停留，有封闭标志的地方不要进入。"
+        }
+      ]
+    },
+    "en": {
+      "type": "National fishing port and harbor walk",
+      "duration": "30–60 minutes on foot. Allow extra time for a meal.",
+      "terrain": "Use the public walking area around the inner harbor and give working boats room to unload.",
+      "discovery": "From the inner harbor, moored boats sit close to the viewer while the lighthouses mark the outer edge. Follow the breakwater with your eye to see where the sheltered water gives way to the open sea.",
+      "faq": [
+        {
+          "q": "Can I see a lighthouse without climbing to the observation deck?",
+          "a": "Yes. You can see the boats and lighthouses from the public path around the inner harbor. There is no need to approach the water’s edge or unloading area."
+        },
+        {
+          "q": "Is the harbor walk better before or after lunch?",
+          "a": "Walk around the inner harbor first, then return to the restaurant strip. Check the hours of the restaurant you choose."
+        },
+        {
+          "q": "Which map result should I pick if it shows restaurants first?",
+          "a": "Choose Namaehang Port in Hyeonnam-myeon. The fishing port, skywalk and individual restaurants have separate listings."
+        },
+        {
+          "q": "Where can I walk on a windy day?",
+          "a": "Keep it short on the public path inside the harbor, away from the breakwaters and the water’s edge. Follow any closures."
+        }
+      ]
+    },
+    "ja": {
+      "type": "国家漁港・港の散策",
+      "duration": "港の散策は30〜60分。食事時間は別途。",
+      "terrain": "港の内側の公共歩道を使い、漁船の荷さばきの動線を避けます。",
+      "discovery": "港の内側から外を見ると、近くの漁船と遠くの灯台が重なります。防波堤を目でたどると、船が泊まる内港と外海の境が見えてきます。",
+      "faq": [
+        {
+          "q": "展望台に上らなくても灯台を見られますか？",
+          "a": "内港の公共歩道から漁船と灯台が見えます。水際や荷さばき場の近くへ行く必要はありません。"
+        },
+        {
+          "q": "港の散策は昼食の前と後のどちらがよいですか？",
+          "a": "先に内港を歩き、最後に飲食店の並ぶ通りに戻ると一続きのコースになります。食事は行き先の店の営業時間を確認してください。"
+        },
+        {
+          "q": "地図で刺身店が先に表示されたらどれを選びますか？",
+          "a": "県南面の南涯港を選びましょう。漁港、スカイウォーク、個別の飲食店は地図上で別々に表示されます。"
+        },
+        {
+          "q": "風が強い日はどこを歩けますか？",
+          "a": "防波堤や水際を避け、内港の公共歩道だけを短く歩きましょう。立入禁止の表示に従ってください。"
+        }
+      ]
+    }
+  },
+  "jukdo-beach": {
+    "ko": {
+      "faq": [
+        {
+          "q": "죽도해변과 인구해변 중 어디로 가야 하나요?",
+          "a": "죽도의 북쪽 모래사장이 죽도해변입니다. 약속 장소나 강습점이 창리길 쪽이라면 죽도해변을 선택하세요."
+        },
+        {
+          "q": "서핑을 배우지 않아도 볼거리가 있나요?",
+          "a": "남쪽 모래사장에서 물에 들어가지 않고 죽도 숲과 파도를 함께 볼 수 있습니다. 파도 관찰 뒤에는 모래사장 뒤쪽 소나무 구간으로 돌아오세요."
+        },
+        {
+          "q": "강습 전에 무엇을 준비해야 하나요?",
+          "a": "예약한 업체에 집결 장소와 장비 대여가 강습료에 포함되는지 물어보세요. 죽도 반대편에 있는 인구해변과 집결점을 혼동하기 쉽습니다."
+        },
+        {
+          "q": "모래사장에 오래 머물지 않는 짧은 코스는요?",
+          "a": "창리길 쪽에서 들어가 죽도가 보이는 남쪽 구간까지만 걸은 뒤 같은 출입구로 돌아오세요. 강한 바람이 불면 소나무 쪽에서 쉬어가면 됩니다."
+        }
+      ],
+      "type": "서핑 해변",
+      "duration": "30~60분",
+      "terrain": "모래사장과 해변 뒤 소나무 구간",
+      "discovery": "양양군 관광 안내는 죽도해변을 약 2km의 백사장으로 소개합니다. 남쪽 끝의 죽도와 모래 뒤의 소나무를 번갈아 바라보고, 같은 곳에 잠시 서서 서퍼들이 어느 파도를 골라 움직이는지 살펴보세요."
+    },
+    "zh": {
+      "faq": [
+        {
+          "q": "竹岛海滩和仁邱海滩该去哪个？",
+          "a": "竹岛北侧的沙滩是竹岛海滩。如果集合点或冲浪店在昌里路一带，目的地应选竹岛海滩。"
+        },
+        {
+          "q": "不学冲浪也值得来吗？",
+          "a": "在南侧沙滩不用下水，就能同时看竹岛的树林和海浪。看完浪可折回沙滩后方的松林一带。"
+        },
+        {
+          "q": "上冲浪课前要确认什么？",
+          "a": "向预约的店家确认集合地点，以及课程费用是否含装备租赁。仁邱海滩在竹岛另一侧，容易走错集合点。"
+        },
+        {
+          "q": "想少走一段沙滩怎么安排？",
+          "a": "从昌里路一侧进入，只走到南边能望见竹岛的一段，再从同一入口返回。风大时可到松林一侧歇脚。"
+        }
+      ],
+      "type": "冲浪海滩",
+      "duration": "30–60 分钟",
+      "terrain": "沙滩，后方有一段松林",
+      "discovery": "襄阳郡的旅游资料将竹岛海滩介绍为约 2 公里长的白沙岸。先对照南端的竹岛与沙滩后方的松林，再在同一个位置多看几道浪，观察冲浪者如何选浪起身。"
+    },
+    "en": {
+      "faq": [
+        {
+          "q": "Which beach should I choose, Jukdo or Ingu?",
+          "a": "Jukdo Beach is the sandy shore on the north side of Jukdo. Choose it if your meeting point or surf shop is near Changni-gil."
+        },
+        {
+          "q": "Is there much to see if I don’t surf?",
+          "a": "From the southern sand, you can see the woods of Jukdo and watch the waves without entering the water. Then turn back toward the pines behind the beach."
+        },
+        {
+          "q": "What should I check before a surf lesson?",
+          "a": "Ask your school exactly where to meet and whether lesson fees include gear. It’s easy to mistake the meeting point for one at Ingu Beach, on the other side of Jukdo."
+        },
+        {
+          "q": "What’s a short route with less walking on sand?",
+          "a": "Enter from Changni-gil, go only as far south as you need for a view of Jukdo, and return by the same access. Take a break by the pines if the wind picks up."
+        }
+      ],
+      "type": "Surf beach",
+      "duration": "30–60 minutes",
+      "terrain": "Sand with a pine-lined stretch behind it",
+      "discovery": "Yangyang County describes Jukdo Beach as about 2 km of white sand. Look from the headland at the southern end to the pines behind the beach, then stay in one spot through a few sets of waves to see how surfers choose when to paddle."
+    },
+    "ja": {
+      "faq": [
+        {
+          "q": "竹島海岸と仁邱海水浴場のどちらへ行けばいいですか？",
+          "a": "竹島の北側に広がる砂浜が竹島海岸です。集合場所やサーフショップがチャンリキル周辺なら、竹島海岸を選びましょう。"
+        },
+        {
+          "q": "サーフィンをしなくても楽しめますか？",
+          "a": "南側の砂浜から、海に入らず竹島の林と波を一緒に眺められます。波を見た後は浜の背後の松林沿いへ戻りましょう。"
+        },
+        {
+          "q": "レッスン前に何を確認すればいいですか？",
+          "a": "予約先に集合場所と、レッスン料に用具レンタルが含まれるかを聞きましょう。竹島の反対側にある仁邱海水浴場と集合場所を間違えないようにします。"
+        },
+        {
+          "q": "砂浜を長く歩かないコースはありますか？",
+          "a": "チャンリキル側から入り、南へ竹島が見える所まで歩いて同じ入口へ戻ります。風が強ければ松林側でひと休みできます。"
+        }
+      ],
+      "type": "サーフィン海岸",
+      "duration": "30〜60分",
+      "terrain": "砂浜とその背後の松林沿い",
+      "discovery": "襄陽郡の観光案内は竹島海岸を約2kmの白砂の浜と紹介しています。南端の竹島と砂浜の背後の松林を見比べ、同じ場所で何本か波を見送ると、サーファーがどの波を選んでこぎ始めるか分かります。"
+    }
+  },
+  "dongsan-beach": {
+    "ko": {
+      "faq": [
+        {
+          "q": "동산해수욕장과 동산포는 같은 입구인가요?",
+          "a": "이 페이지의 목적지는 동산큰길 84-54의 동산해수욕장입니다. 동산포 쪽을 선택하지 말고 주소를 함께 입력하세요."
+        },
+        {
+          "q": "유모차가 있으면 어디로 들어가나요?",
+          "a": "한국관광공사가 안내하는 턱 없는 주 출입로로 들어가세요. 모래는 바퀴가 빠지기 쉬우니 해변 안쪽으로 더 갈지는 입구에서 판단하세요."
+        },
+        {
+          "q": "샤워실은 어디에서 찾나요?",
+          "a": "여름 방문 때 주 출입구로 돌아오는 길에 화장실과 샤워실 안내를 확인하세요. 해수욕장 운영 기간과 입수 시간은 현장 안내를 따르세요."
+        },
+        {
+          "q": "물에 들어가지 않고 죽도를 보려면 어디에 서나요?",
+          "a": "출입로에서 가까운 마른 모래 위에서 해안선을 따라 시선을 돌려 보세요. 물가까지 가지 않아도 죽도가 보이는 각도를 찾을 수 있습니다."
+        }
+      ],
+      "type": "해수욕장과 서핑 해변",
+      "duration": "30~60분",
+      "terrain": "모래사장, 주 출입로는 무단차",
+      "discovery": "멀리 보이는 죽도가 해안의 방향을 잡아 주는 표지처럼 보입니다. 파도의 흰 선과 그 뒤로 열린 바다를 번갈아 보면, 해변 안쪽에서 보는 풍경과 입구 근처에서 보는 풍경의 차이가 잘 드러납니다."
+    },
+    "zh": {
+      "faq": [
+        {
+          "q": "东山海水浴场和东山浦共用一个入口吗？",
+          "a": "本页目的地是东山大路 84-54 号的东山海水浴场。导航时带上门牌，避免选到东山浦一侧。"
+        },
+        {
+          "q": "推婴儿车从哪里进入？",
+          "a": "选择韩国观光公社标注的无台阶主入口。沙地容易陷住车轮，到入口后再决定是否继续往沙滩里走。"
+        },
+        {
+          "q": "在哪里找淋浴间？",
+          "a": "夏季往主入口返回时，留意洗手间和淋浴间的指示。海水浴场运营日期及下水时间请看现场公告。"
+        },
+        {
+          "q": "不下水在哪里能看见竹岛？",
+          "a": "站在入口附近的干沙上，沿海岸线转动视线。无需走到湿沙边，也能找到望见竹岛的角度。"
+        }
+      ],
+      "type": "海水浴场及冲浪海滩",
+      "duration": "30–60 分钟",
+      "terrain": "沙滩，主入口无台阶",
+      "discovery": "远处的竹岛像一座天然路标，辨认海岸方向时可以先认出它。把视线在白色浪线与外海之间来回移动，就能发现沙滩内侧和主入口附近的视野各有不同。"
+    },
+    "en": {
+      "faq": [
+        {
+          "q": "Do Dongsan Beach and Dongsanpo share an entrance?",
+          "a": "This guide leads to Dongsan Beach at 84-54 Dongsankeun-gil. Include the number when navigating so you don’t choose the Dongsanpo side."
+        },
+        {
+          "q": "Where should I enter with a stroller?",
+          "a": "Use the step-free main entrance identified by the Korea Tourism Organization. Decide there how far onto the beach to go, as wheels can sink in the sand."
+        },
+        {
+          "q": "Where should I look for the showers?",
+          "a": "On summer visits, look for toilet and shower signs as you head back toward the main entrance. Follow the posted bathing season and swimming hours."
+        },
+        {
+          "q": "Where can I see Jukdo without getting in the water?",
+          "a": "Stay on dry sand near the access and look along the coastline. You can find a clear angle on Jukdo without going as far as the waterline."
+        }
+      ],
+      "type": "Bathing and surfing beach",
+      "duration": "30–60 minutes",
+      "terrain": "Sand with step-free access at the main entrance",
+      "discovery": "Jukdo in the distance serves as a landmark for reading the direction of the coast. Look from the white lines of surf to the sea beyond and compare the view from farther along the sand with the one from near the entrance."
+    },
+    "ja": {
+      "faq": [
+        {
+          "q": "東山海水浴場と東山浦は同じ入口ですか？",
+          "a": "このページの目的地はトンサンクンキル84-54の東山海水浴場です。東山浦側を選ばないよう、番地まで入力してください。"
+        },
+        {
+          "q": "ベビーカーならどこから入ればいいですか？",
+          "a": "韓国観光公社が案内する段差のない主入口を使いましょう。砂地では車輪が沈みやすいので、浜の奥へ進むかは入口で判断します。"
+        },
+        {
+          "q": "シャワーはどこにありますか？",
+          "a": "夏は主入口へ戻る途中でトイレとシャワーの案内を探しましょう。海水浴場の運営日や遊泳時間は現地の掲示に従ってください。"
+        },
+        {
+          "q": "海に入らず竹島を見るにはどこに立てばいいですか？",
+          "a": "入口近くの乾いた砂の上から海岸線に沿って視線を動かしてみましょう。波打ち際まで行かなくても竹島が見える角度を探せます。"
+        }
+      ],
+      "type": "海水浴・サーフィン海岸",
+      "duration": "30〜60分",
+      "terrain": "砂浜、主入口は段差なし",
+      "discovery": "遠くの竹島が海岸の向きを知る目印になります。白い波の線とその先に開ける海を交互に見ると、浜の奥と入口近くでの眺めの違いが分かります。"
+    }
+  },
+  "gwangjin-beach": {
+    "ko": {
+      "faq": [
+        {
+          "q": "휴휴암에 다녀온 뒤 차를 다시 타야 하나요?",
+          "a": "양양군이 도보 약 10분으로 안내하는 가까운 해변입니다. 광진리 78-20의 출입구를 목적지로 삼아 걸어가세요."
+        },
+        {
+          "q": "수영하지 않고도 볼 만한가요?",
+          "a": "모래 위에서 암초와 물이 만나는 곳을 바라보세요. 파도가 잠시 잦아들면 밝은 모래 쪽과 암초 옆의 물색을 비교하기 쉽습니다."
+        },
+        {
+          "q": "바위에 올라가야 사진이 잘 나오나요?",
+          "a": "모래 위에서 암초가 멀어지는 방향을 잡는 것으로 충분합니다. 젖은 바위나 물이 들고 나는 암초 틈에는 들어가지 마세요."
+        },
+        {
+          "q": "짧게 걷기만 하려면 어디까지 가나요?",
+          "a": "광진리 출입구로 내려가 암초가 보이는 모래 구간에서 멈추고 같은 곳으로 되돌아오세요. 별도로 수영 장비를 준비할 필요가 없습니다."
+        }
+      ],
+      "type": "모래와 암초가 만나는 해변",
+      "duration": "20~40분",
+      "terrain": "모래사장과 노출된 암초",
+      "discovery": "여기서는 바다를 넓게 조망하기보다 암초 옆의 짙은 물과 모래 앞의 옅은 물을 비교하는 재미가 있습니다. 모래 위에서 같은 자리를 몇 분 바라보면 물결에 따라 바닥의 윤곽이 드러났다 사라집니다."
+    },
+    "zh": {
+      "faq": [
+        {
+          "q": "逛完休休庵还要开车过去吗？",
+          "a": "襄阳郡的路线资料标为步行约 10 分钟。可把广津里 78-20 号的海滩入口设为步行目的地。"
+        },
+        {
+          "q": "不游泳也有看点吗？",
+          "a": "站在沙地上看礁石与水面交接处。等一阵浪退去，就容易比较浅沙处与礁石旁的水色。"
+        },
+        {
+          "q": "一定要爬上礁石才能拍好吗？",
+          "a": "站在沙地上沿礁石延伸的方向拍就可以。避开湿滑岩面及海水进出的岩缝。"
+        },
+        {
+          "q": "只想散步，走到哪里合适？",
+          "a": "从广津里入口下到沙滩，在能看见礁石的沙地区段停一停，再沿原路返回。这样的走法无需准备游泳装备。"
+        }
+      ],
+      "type": "沙滩与礁石相接的海岸",
+      "duration": "20–40 分钟",
+      "terrain": "沙地和裸露礁石",
+      "discovery": "这里的看点在近处：对照礁石旁的深色水面与沙滩前的浅色水面。在干沙上站几分钟，能看到海底轮廓随着水波时隐时现。"
+    },
+    "en": {
+      "faq": [
+        {
+          "q": "Do I need to drive here after visiting Hyuhyuam?",
+          "a": "Yangyang County puts the walk at about 10 minutes. Use the beach access at 78-20 Gwangjin-ri as your walking destination."
+        },
+        {
+          "q": "What can I see if I don’t swim?",
+          "a": "Look from the sand at the line where the rocks meet the water. When a wave recedes, the water over the pale sand looks different from the water by the reef."
+        },
+        {
+          "q": "Do I have to climb on the rocks for a good photo?",
+          "a": "You can frame the direction of the reef from the sand. Stay away from wet rock and crevices the water washes through."
+        },
+        {
+          "q": "How far should I go if I only want a short stroll?",
+          "a": "Descend from the Gwangjin-ri access, pause on the sand where you can see the reef, and return by the same route. There’s no need to bring swimming gear for that walk."
+        }
+      ],
+      "type": "Sand-and-reef beach",
+      "duration": "20–40 minutes",
+      "terrain": "Sand with exposed reef",
+      "discovery": "The most interesting view is close at hand: compare the darker water beside the reef with the lighter water over sand. Stay on the dry sand for a few minutes and watch the shape of the bottom appear and disappear with each ripple."
+    },
+    "ja": {
+      "faq": [
+        {
+          "q": "休休庵を見た後は車で移動する必要がありますか？",
+          "a": "襄陽郡は徒歩約10分と案内しています。広津里78-20の海岸入口を徒歩の目的地にしましょう。"
+        },
+        {
+          "q": "泳がなくても見どころはありますか？",
+          "a": "砂浜から岩礁と海水が接するところを見てみましょう。波が引いたときに、砂の上の明るい水色と岩礁のそばの水色を比べられます。"
+        },
+        {
+          "q": "撮影には岩に登った方がいいですか？",
+          "a": "砂浜から岩礁が伸びる方向に構えれば十分です。ぬれた岩や波が出入りする岩の隙間には入らないようにしましょう。"
+        },
+        {
+          "q": "短い散歩ならどこまで歩けばいいですか？",
+          "a": "広津里の入口から下り、岩礁が見える砂浜でひと息ついて同じ道を戻ります。この散歩に水着や遊泳用具は必要ありません。"
+        }
+      ],
+      "type": "砂浜と岩礁の海岸",
+      "duration": "20〜40分",
+      "terrain": "砂浜と露出した岩礁",
+      "discovery": "注目したいのは足元に近い海です。岩礁のそばの濃い水色と手前の砂の上の淡い水色を比べ、波のたびに水底の輪郭が見え隠れする様子を乾いた砂の上から眺めましょう。"
+    }
+  },
+  "gaetmaeul-beach": {
+    "ko": {
+      "faq": [
+        {
+          "q": "남애3리해변과 입구가 다른가요?",
+          "a": "갯마을해변은 남애리 600-14로 안내되는 별도 해변입니다. 같은 남애리의 다른 해변과 구분하려면 한글 이름과 주소를 함께 넣으세요."
+        },
+        {
+          "q": "물에 들어가지 않고 쉬기 좋은 곳이 있나요?",
+          "a": "모래 뒤 소나무 구간과 정자 쪽에서 바다를 봅니다. 어린이와 함께라면 먼저 모래와 그늘을 오가는 동선을 잡아 두세요."
+        },
+        {
+          "q": "해안 생물은 어떻게 관찰하면 좋나요?",
+          "a": "모래 쪽의 마른 자리에서 물이 빠질 때 바위 주변을 눈으로 살펴보세요. 조개나 작은 생물은 집거나 옮기지 않습니다."
+        },
+        {
+          "q": "갯마을해변에서 점심도 해결할 수 있나요?",
+          "a": "이곳은 짧게 바다를 보고 쉬는 곳으로 두고, 식사는 남애항 쪽에 따로 잡으면 동선을 짜기 쉽습니다."
+        }
+      ],
+      "type": "소규모 마을 해변",
+      "duration": "20~45분",
+      "terrain": "모래와 소나무 그늘",
+      "discovery": "정자에서 바다를 바라보면 솔가지 뒤로 해안이 한눈에 들어와 작은 마을 해변의 규모가 잘 느껴집니다. 물가의 움직임을 관찰한 뒤 송림으로 돌아오는 짧은 왕복이 이곳의 풍경을 고루 보여 줍니다."
+    },
+    "zh": {
+      "faq": [
+        {
+          "q": "这里和南涯 3 里海滩的入口一样吗？",
+          "a": "渔村海滩的导航地址是南涯里 600-14 号，两处海滩各有入口。在南涯里找路时把韩文景点名和门牌一起输入。"
+        },
+        {
+          "q": "不下水在哪里休息？",
+          "a": "可在沙滩后方的松林和凉亭一带看海。带孩子时，先找好往返沙滩和树荫的短路线。"
+        },
+        {
+          "q": "怎么观察近岸生物？",
+          "a": "在沙侧干燥的位置，等水退时用眼睛找岩石周围的生物。贝类和小动物就让它们留在原处。"
+        },
+        {
+          "q": "午餐也安排在渔村海滩吗？",
+          "a": "把这里留给短时间看海和休息，再把正餐安排在南涯港一带，行程更好衔接。"
+        }
+      ],
+      "type": "村落小海滩",
+      "duration": "20–45 分钟",
+      "terrain": "沙滩与松林树荫",
+      "discovery": "从凉亭望出去，松枝衬着一眼能看全的短海岸，村落海滩的尺度很直观。看一会儿岸边水波，再折回松林，一段短往返就能体验这里的两种景色。"
+    },
+    "en": {
+      "faq": [
+        {
+          "q": "Is the entrance the same as Namae 3-ri Beach?",
+          "a": "Gaetmaeul Beach has its own access at 600-14 Namae-ri. Enter the Korean name with the address to distinguish it from the other beach in the same village."
+        },
+        {
+          "q": "Where can I rest without going in the water?",
+          "a": "Look out to sea from the pine grove and pavilion area behind the sand. With children, first pick out the short route between the shade and the beach."
+        },
+        {
+          "q": "How should I watch for coastal wildlife?",
+          "a": "Watch around the rocks from a dry spot on the sand as the water retreats. Leave shellfish and small animals in place."
+        },
+        {
+          "q": "Should I plan to have lunch at the beach?",
+          "a": "Use Gaetmaeul for a short stop by the sea and plan your meal separately in the Namaehang Port area."
+        }
+      ],
+      "type": "Small village beach",
+      "duration": "20–45 minutes",
+      "terrain": "Sand and shaded pine grove",
+      "discovery": "The view from the pavilion frames the short coast behind pine branches and gives a sense of the small scale of this village beach. A short out-and-back from the water’s edge to the pines takes in both sides of the scenery."
+    },
+    "ja": {
+      "faq": [
+        {
+          "q": "南涯3里海岸とは入口が違いますか？",
+          "a": "ケンマウル海岸は南涯里600-14にある別の海岸です。同じ南涯里の別の浜と区別するため、韓国語の名称と住所を一緒に入力しましょう。"
+        },
+        {
+          "q": "海に入らず休める場所はありますか？",
+          "a": "浜の背後の松林と東屋の辺りから海を眺められます。子ども連れなら、砂浜と木陰の間の短い動線を先に確認しましょう。"
+        },
+        {
+          "q": "海辺の生き物を見るにはどうすればいいですか？",
+          "a": "砂浜側の乾いた位置から、水が引いたときに岩の周りを目で探します。貝や小動物は手に取らず、そのままにしましょう。"
+        },
+        {
+          "q": "浜で昼食も取る予定にした方がいいですか？",
+          "a": "ここは短く海を眺めて休む場所にして、食事は南涯港周辺に別に組み込むと回りやすくなります。"
+        }
+      ],
+      "type": "集落の小さな海岸",
+      "duration": "20〜45分",
+      "terrain": "砂浜と松林の木陰",
+      "discovery": "東屋からは松の枝越しに短い海岸線を一望でき、集落の浜のこぢんまりした広さがよく分かります。水辺の動きを眺めて松林へ戻る短い往復で、両方の景色を楽しめます。"
+    }
+  },
+  "namae-3ri-beach": {
+    "ko": {
+      "faq": [
+        {
+          "q": "남애항에 가기 전에 해변을 함께 볼 수 있나요?",
+          "a": "해변은 항구 북쪽 약 500m에 있습니다. 금방 돌아갈 수 있도록 해변 출입구를 기억하고, 산책이 끝나면 해안도로로 돌아와 항구 쪽으로 가세요."
+        },
+        {
+          "q": "해변 길이를 모두 걸어야 볼 만한가요?",
+          "a": "해변 가운데에서 양 끝의 윤곽만 번갈아 봐도 만의 형태가 드러납니다. 아이와 함께라면 한쪽으로 짧게 걸었다가 같은 길로 돌아오세요."
+        },
+        {
+          "q": "갯마을해변이 아닌 이곳은 어떻게 찾나요?",
+          "a": "내비게이션에 남애3리해수욕장과 안남애길 31을 함께 입력하세요. 항구에서 북쪽으로 난 해안도로 쪽입니다."
+        },
+        {
+          "q": "물놀이 준비 없이도 사진을 찍을 수 있나요?",
+          "a": "마른 모래에 남은 발자국을 앞쪽에 놓고 그 너머 해안의 곡선을 따라 구도를 잡아 보세요. 파도가 닿는 곳까지 내려갈 필요가 없습니다."
+        }
+      ],
+      "type": "어항 인근의 해수욕장",
+      "duration": "30~60분",
+      "terrain": "폭이 넓은 고운 모래사장",
+      "discovery": "남애항과 가까워도 해변에서는 바깥바다로 시야가 열립니다. 가을에는 바다로 이어지는 물길 주변의 갈대를 보고, 항구로 산책을 이어가며 트인 모래사장과 방파제로 둘러싸인 포구를 비교해 보세요."
+    },
+    "zh": {
+      "faq": [
+        {
+          "q": "去南涯港之前可以先逛沙滩吗？",
+          "a": "沙滩在港口北边约 500 米。记清入口，散步后从原入口回到海滨公路，再往港口走。"
+        },
+        {
+          "q": "需要走完整条沙滩吗？",
+          "a": "在中段轮流看海滩两端，就能看见海湾的大致形状。带孩子时，可沿一个方向走一小段，再顺原路回来。"
+        },
+        {
+          "q": "怎么避免导航到渔村海滩？",
+          "a": "搜索南涯 3 里海水浴场时，带上安南涯路 31 号。入口在南涯港往北的海滨公路一侧。"
+        },
+        {
+          "q": "没准备下水装备也能拍照吗？",
+          "a": "可把干沙区的脚印放在前景，顺着远处海岸弧线取景。无需走到海浪碰到的地方。"
+        }
+      ],
+      "type": "渔港北侧的海水浴场",
+      "duration": "30–60 分钟",
+      "terrain": "开阔的细沙滩",
+      "discovery": "虽然离南涯港很近，走进海滩后，眼前就是开阔的外海。秋天可以沿着通往海面的水道看芦苇，再散步到港口，对照敞开的沙岸和防波堤围住的港池。"
+    },
+    "en": {
+      "faq": [
+        {
+          "q": "Can I see the beach before going to Namaehang Port?",
+          "a": "The beach is about 500 metres north of the port. Remember your beach entrance so you can get back to the coast road from your walk and continue toward the harbour."
+        },
+        {
+          "q": "Do I need to walk the whole beach?",
+          "a": "The shape of the bay is clear if you look each way from the middle. With children, walk a short way in one direction and come back the same way."
+        },
+        {
+          "q": "How do I make sure I haven’t selected Gaetmaeul Beach?",
+          "a": "Search for Namae 3-ri Beach with 31 Annamae-gil. The access is off the coast road going north from the harbour."
+        },
+        {
+          "q": "Can I take photos without bringing swim gear?",
+          "a": "Put footprints on dry sand in the foreground and frame the curve of the coast beyond them. You don’t have to walk down to the point where waves reach the beach."
+        }
+      ],
+      "type": "Bathing beach near a fishing port",
+      "duration": "30–60 minutes",
+      "terrain": "Broad stretch of fine sand",
+      "discovery": "Though Namaehang Port is close, the view from the beach opens toward the sea horizon. In autumn, look for reeds beside the stream running toward the sea, then continue to the port for a contrast between the open sand and the basin sheltered by breakwaters."
+    },
+    "ja": {
+      "faq": [
+        {
+          "q": "南涯港へ行く前に浜を見られますか？",
+          "a": "海岸は港から北へ約500mです。入口を覚えておいて、散歩の後はそこから海岸道路に戻り、港側へ向かいましょう。"
+        },
+        {
+          "q": "浜の端まで全部歩く必要はありますか？",
+          "a": "中央から左右の端を見比べるだけでも湾の形が分かります。子ども連れなら一方向へ少し歩いて同じ道を戻りましょう。"
+        },
+        {
+          "q": "ケンマウル海岸と間違えないためにはどうしたらいいですか？",
+          "a": "南涯3里海水浴場の名前にアンナメキル31を添えて検索してください。南涯港から北に続く海岸道路沿いです。"
+        },
+        {
+          "q": "水遊び用具がなくても写真を撮れますか？",
+          "a": "乾いた砂に残った足跡を手前に、海岸の弧を奥に入れて撮れます。波が届くところまで下りる必要はありません。"
+        }
+      ],
+      "type": "漁港近くの海水浴場",
+      "duration": "30〜60分",
+      "terrain": "幅の広い細かな砂浜",
+      "discovery": "南涯港に近い場所ですが、砂浜に立つと沖へ視界が開けます。秋は海へ続く水路沿いでヨシを眺め、そのまま港へ歩いて、開けた浜と防波堤に囲まれた港を見比べてみましょう。"
+    }
+  },
+  "jigyeong-beach": {
+    "ko": {
+      "faq": [
+        {
+          "q": "양양에서 강릉 가는 길에 잠깐 들르기 좋나요?",
+          "a": "동해대로 62의 지경해변을 중간 목적지로 저장하세요. 송림 쪽에서 해변으로 걸어갔다 돌아오면 강릉으로 가는 도중 짧은 휴식을 넣을 수 있습니다."
+        },
+        {
+          "q": "아무 때나 해수욕을 할 수 있나요?",
+          "a": "해안 산책과 하계 마을 해수욕장 개장은 별개입니다. 물에 들어가는 일정은 여름철 현장 개장 안내에 맞추세요."
+        },
+        {
+          "q": "송림에 가면 바로 캠핑을 할 수 있나요?",
+          "a": "해변 관람과 캠핑 이용은 별개입니다. 숙박이나 야영을 계획했다면 개장 날짜, 이용 구역, 요금과 불 사용 규정을 각각 확인하세요."
+        },
+        {
+          "q": "원포리 쪽 해변과 어떻게 구분하나요?",
+          "a": "검색에 지경해변과 동해대로 62를 함께 넣으세요. 넓은 지역명만 입력하면 이웃 해변으로 안내될 수 있습니다."
+        }
+      ],
+      "type": "송림이 있는 경계 해변",
+      "duration": "25~50분",
+      "terrain": "모래사장과 소나무 숲 가장자리",
+      "discovery": "숲에서 바다 쪽으로 몇 걸음 이동하면 솔가지 사이로 보이던 수평선이 갑자기 넓어집니다. 동해안을 따라 강릉으로 넘어가기 전, 숲 가장자리에서 해변의 전체 폭을 한 번 보고 모래 위에서 파도선을 가까이 비교해 보세요."
+    },
+    "zh": {
+      "faq": [
+        {
+          "q": "从襄阳去江陵途中适合短停吗？",
+          "a": "把东海大路 62 号的地境海滩设为途经点。从松林一侧走到沙边再折返，便可安排一段简短的海边休息。"
+        },
+        {
+          "q": "任何时候都能游泳吗？",
+          "a": "平日到海边散步与村里夏季开放的海水浴场是两回事。安排下水时，请遵循夏季现场开放指引。"
+        },
+        {
+          "q": "到松林就能直接扎营吗？",
+          "a": "参观海滩和使用营地是两回事。想过夜或扎营时，分别查询开放日期、可使用区块、费用和用火规定。"
+        },
+        {
+          "q": "怎么和原浦里一带的海滩区分？",
+          "a": "导航时把地境海滩和东海大路 62 号一起输入。只填宽泛的地区名容易被带到相邻海滩。"
+        }
+      ],
+      "type": "郡市交界的松林海滩",
+      "duration": "25–50 分钟",
+      "terrain": "沙滩与松林边缘",
+      "discovery": "从林子往海边走几步，原本被松枝框住的地平线一下变宽。沿东海岸去江陵前，可在林缘看过沙滩全貌，再到干沙上近看一排排浪线。"
+    },
+    "en": {
+      "faq": [
+        {
+          "q": "Can I stop briefly on the drive from Yangyang to Gangneung?",
+          "a": "Save Jigyeong Beach at 62 Donghae-daero as a waypoint. Walk from the pines toward the beach and back for a short coastal stop on the drive."
+        },
+        {
+          "q": "Can I swim at any time?",
+          "a": "Walking by the shore and using the village’s summer bathing area are different activities. Plan swimming around the posted seasonal opening instructions."
+        },
+        {
+          "q": "Can I pitch a tent as soon as I reach the grove?",
+          "a": "Beach access and camping are separate. For an overnight visit or a tent, check operating dates, permitted areas, fees and fire rules individually."
+        },
+        {
+          "q": "How do I distinguish this from the beaches near Wonpo-ri?",
+          "a": "Enter Jigyeong Beach together with 62 Donghae-daero. Using only the wider area name can send you to a neighbouring beach."
+        }
+      ],
+      "type": "Pine-backed beach near the county boundary",
+      "duration": "25–50 minutes",
+      "terrain": "Sand and pine-grove edge",
+      "discovery": "A few steps toward the sea open up the horizon from a view framed by pine branches. Before heading on toward Gangneung, look across the full beach from the grove’s edge, then compare the individual lines of surf from the dry sand."
+    },
+    "ja": {
+      "faq": [
+        {
+          "q": "襄陽から江陵へ行く途中の短い立ち寄りに向いていますか？",
+          "a": "東海大路62の地境海岸を経由地に入れましょう。松林側から海岸まで歩いて戻れば、移動の途中に短い休憩を組み込めます。"
+        },
+        {
+          "q": "いつでも海に入れますか？",
+          "a": "海辺の散歩と、村が夏に開く海水浴場での遊泳は別です。海に入る予定は、夏季の開場案内に合わせてください。"
+        },
+        {
+          "q": "松林に着いたらすぐテントを張れますか？",
+          "a": "浜の見学とキャンプ利用は別です。宿泊やテント泊を予定するなら、営業日、指定区域、料金と火の使用ルールをそれぞれ確認してください。"
+        },
+        {
+          "q": "元浦里周辺の海岸とはどう区別しますか？",
+          "a": "地境海岸の名前に東海大路62を添えて検索しましょう。広い地名だけを入力すると、隣の海岸へ案内されることがあります。"
+        }
+      ],
+      "type": "郡と市の境に近い松林の海岸",
+      "duration": "25〜50分",
+      "terrain": "砂浜と松林の縁",
+      "discovery": "林から海へ数歩進むと、松の枝に縁取られていた水平線が一気に開けます。江陵へ向かう前に林の縁から浜全体の幅を眺め、乾いた砂の上から打ち寄せる波の列を見比べてみましょう。"
+    }
+  },
+  "hajodae-scenic-point": {
+    "ko": {
+      "type": "해안 명승과 누정",
+      "duration": "약 45~75분",
+      "terrain": "오르막 계단, 난간이 있는 데크",
+      "discovery": "정자에서는 바다 쪽으로 돌출된 바위 봉우리와 그 위의 소나무가 겹쳐 보입니다. 등대 쪽으로 자리를 옮기면 같은 바위 해안을 옆에서 바라보게 되어 절벽의 높이와 굴곡이 더 또렷해집니다.",
+      "faq": [
+        {
+          "q": "정자와 등대 중 어디부터 가면 좋나요?",
+          "a": "첫 방문이라면 정자에서 절벽 소나무를 본 뒤 갈림길로 내려와 등대 쪽으로 걸으세요."
+        },
+        {
+          "q": "해수욕장 주차장과 같은 곳인가요?",
+          "a": "별개입니다. 내비게이션에서 해수욕장 대신 하조대 정자 쪽 입구를 선택하세요."
+        },
+        {
+          "q": "계단이 힘들면 어떻게 일정을 잡나요?",
+          "a": "정자까지는 오르막 계단을 이용합니다. 오르막이 부담되면 모래사장 쪽 해안 산책을 별도 일정으로 잡으세요."
+        },
+        {
+          "q": "해 질 무렵 둘레길까지 걸어도 되나요?",
+          "a": "계절별 출입 종료 시각을 먼저 확인하고, 계단과 데크를 밝을 때 내려올 수 있도록 돌아오는 시간을 잡으세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "滨海名胜与观景亭",
+      "duration": "约 45–75 分钟",
+      "terrain": "上坡台阶、带护栏栈道",
+      "discovery": "站在亭边向海望，突出的礁岩和岩顶的老松在视线中叠合。走到灯塔一侧，同一段岩岸变成侧景，崖壁的高低和起伏更清楚。",
+      "faq": [
+        {
+          "q": "先走观景亭还是灯塔？",
+          "a": "第一次来可先去观景亭看崖上老松，再下到岔口走灯塔支路。"
+        },
+        {
+          "q": "停车场和海水浴场是同一个吗？",
+          "a": "两处入口分开。导航时请选河赵台观景亭方向的入口。"
+        },
+        {
+          "q": "不便爬楼梯怎么安排？",
+          "a": "去观景亭要上台阶。走坡路吃力，可另安排到沙滩一侧散步。"
+        },
+        {
+          "q": "傍晚还能走环道吗？",
+          "a": "先看当季环道的结束时间，预留在天黑前走下台阶和栈道的时间。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Coastal scenic site and pavilion",
+      "duration": "About 45–75 minutes",
+      "terrain": "Uphill stairs and a railed boardwalk",
+      "discovery": "From the pavilion, the projecting rock and the old pine on top line up against the sea. On the lighthouse branch, the same rocky shore comes into profile and the height and shape of the cliffs are easier to see.",
+      "faq": [
+        {
+          "q": "Should I start at the pavilion or the lighthouse?",
+          "a": "On a first visit, go to the pavilion for the cliff-top pine, then descend to the fork and take the lighthouse branch."
+        },
+        {
+          "q": "Do I park at Hajodae Beach?",
+          "a": "The entrances are separate. Set your navigation to the Hajodae pavilion entrance."
+        },
+        {
+          "q": "What if I have difficulty with stairs?",
+          "a": "The pavilion approach climbs stairs. If the climb is difficult, make a separate visit to the sandy beach for your coastal walk."
+        },
+        {
+          "q": "Can I walk the loop near dusk?",
+          "a": "Check the seasonal trail closing time first, then leave enough daylight to descend the stairs and boardwalk."
+        }
+      ]
+    },
+    "ja": {
+      "type": "海岸の名勝と東屋",
+      "duration": "約45〜75分",
+      "terrain": "上り階段、手すり付きの木道",
+      "discovery": "東屋から海を眺めると、張り出した岩とその上の古い松が重なって見えます。灯台側へ移ると同じ岩岸が横から見え、崖の高さと起伏がよく分かります。",
+      "faq": [
+        {
+          "q": "東屋と灯台はどちらを先に見ますか？",
+          "a": "初めてなら東屋で崖上の松を眺め、分岐まで下りて灯台側へ進みましょう。"
+        },
+        {
+          "q": "河趙台海水浴場と駐車場は同じですか？",
+          "a": "入口は別です。ナビでは河趙台の東屋側の入口を選んでください。"
+        },
+        {
+          "q": "階段が苦手ならどう回ればよいですか？",
+          "a": "東屋までは上り階段です。上りが負担なら砂浜側の散歩を別に計画しましょう。"
+        },
+        {
+          "q": "夕暮れでも周回路を歩けますか？",
+          "a": "季節ごとの閉鎖時刻を確認し、明るいうちに階段や木道を下りられるよう折り返してください。"
+        }
+      ]
+    }
+  },
+  "hajodae-beach": {
+    "ko": {
+      "type": "소나무 숲을 낀 모래 해변",
+      "duration": "산책 약 40~70분",
+      "terrain": "마른 모래와 해안도로 입구",
+      "discovery": "물가에서 한 걸음 물러서면 넓은 백사장 뒤로 솔숲이 길게 이어지는 모습이 보입니다. 하천이 바다와 만나는 곳은 거리를 두고 살펴보면 해변이 모래사장과 물길로 나뉘는 경계를 읽을 수 있습니다.",
+      "faq": [
+        {
+          "q": "수영을 하지 않아도 가볼 만한가요?",
+          "a": "해안도로 쪽에서 들어가 마른 모래 위를 왕복해 보세요. 솔숲과 암석 해안의 원경을 함께 보기에 좋습니다."
+        },
+        {
+          "q": "하천 입구를 건너도 되나요?",
+          "a": "하구와 물살이 빠른 곳에서는 멀리 떨어지세요. 하천을 건너는 대신 들어온 쪽으로 돌아가세요."
+        },
+        {
+          "q": "샤워장이나 야영장을 같이 이용할 수 있나요?",
+          "a": "해변 안내에는 샤워장과 여름 야영장이 별도로 나옵니다. 야영은 지정 구역을 이용하고 현장 운영 안내를 확인하세요."
+        },
+        {
+          "q": "정자도 같이 보려면 어떻게 하나요?",
+          "a": "해변 산책을 마친 뒤 하조대 명승의 정자 쪽 입구로 이동하세요. 정자 접근에는 계단이 있습니다."
+        }
+      ]
+    },
+    "zh": {
+      "type": "松林背衬的沙滩",
+      "duration": "散步约 40–70 分钟",
+      "terrain": "干沙与海岸公路入口",
+      "discovery": "从潮线退后几步，可以看清宽阔沙滩背后的松林如何一直延伸。河水入海处适合远观，沙滩与水道的分界在那里尤为清楚。",
+      "faq": [
+        {
+          "q": "只散步，值得来吗？",
+          "a": "从海岸公路进入，在干沙上走一段再折返。松林和远处的岩岸可一起看到。"
+        },
+        {
+          "q": "可以穿过河口吗？",
+          "a": "请远离河口和水流急的区域，沿进来的路返回。"
+        },
+        {
+          "q": "这里能淋浴和露营吗？",
+          "a": "海滩指引分别列有淋浴设施和夏季营地。露营请走指定区，并查看当天的运营公告。"
+        },
+        {
+          "q": "想顺便去观景亭，怎么走？",
+          "a": "走完沙滩后另行前往河赵台名胜区的观景亭入口。上亭需要走台阶。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Sandy beach backed by pines",
+      "duration": "About 40–70 minutes for a walk",
+      "terrain": "Dry sand and a coastal-road entrance",
+      "discovery": "Step back from the tide line to see how the pine grove runs behind the broad strand. From a safe distance, the stream mouths show where the open sand gives way to channels.",
+      "faq": [
+        {
+          "q": "Is it worth coming just for a walk?",
+          "a": "Enter from the coastal road, walk along the dry sand and turn back. You can take in the pines and the rocky coastline in the distance."
+        },
+        {
+          "q": "Can I cross the stream mouth?",
+          "a": "Keep well away from stream mouths and fast water, and return by the way you came in."
+        },
+        {
+          "q": "Are there showers and campsites?",
+          "a": "The beach guide lists showers and separate summer camping areas. Camp in the designated zone and check the signs for daily operation."
+        },
+        {
+          "q": "How can I add the pavilion to this visit?",
+          "a": "Finish the beach walk and make a separate stop at the Hajodae Scenic Point pavilion entrance. The approach to the pavilion has stairs."
+        }
+      ]
+    },
+    "ja": {
+      "type": "松林を背にした砂浜",
+      "duration": "散歩は約40〜70分",
+      "terrain": "乾いた砂浜と海岸道路側の入口",
+      "discovery": "波打ち際から少し離れると、広い砂浜の背後に松林が長く続くのが分かります。川が海に注ぐ場所を離れて眺めると、砂浜と水路の境目がよく見えます。",
+      "faq": [
+        {
+          "q": "散歩だけでも楽しめますか？",
+          "a": "海岸道路側から入り、乾いた砂浜を歩いて折り返します。松林と遠くの岩岸を一緒に眺められます。"
+        },
+        {
+          "q": "河口は渡れますか？",
+          "a": "河口や流れの速い場所には近づかず、入った道を引き返してください。"
+        },
+        {
+          "q": "シャワーとキャンプ場は使えますか？",
+          "a": "海水浴場の案内にはシャワーと夏季キャンプ区画が別々に載っています。キャンプは指定区画で、当日の運営案内を確認してください。"
+        },
+        {
+          "q": "東屋も見たいときはどう回りますか？",
+          "a": "海岸の散歩を終えてから河趙台名勝の東屋側の入口へ移動します。東屋へ上るには階段を使います。"
+        }
+      ]
+    }
+  },
+  "osan-ri-prehistory-museum": {
+    "ko": {
+      "type": "신석기 유적 박물관",
+      "duration": "전시 약 60~90분, 야외 산책은 별도",
+      "terrain": "실내 전시실, 야외 산책로",
+      "discovery": "움집 모형에서 사람이 드나드는 부분과 집 바닥이 지면 아래로 들어간 깊이를 살펴보세요. 낚시 도구를 본 뒤 쌍호 쪽 지형과 비교하면 당시 거주지와 물가의 관계가 쉽게 이해됩니다.",
+      "faq": [
+        {
+          "q": "전시실 한 곳만 볼 시간이면 어디부터 가나요?",
+          "a": "1전시실에서 오산리 출토 토기와 생활 모형을 먼저 보세요. 다른 영동 지역과의 비교는 2전시실에서 이어집니다."
+        },
+        {
+          "q": "어린이와 무엇을 찾아보면 좋나요?",
+          "a": "토기 표면의 무늬와 움집 출입구를 하나씩 찾게 해 보세요. 두 가지를 발견하면 당시 생활 모습을 이야기하기 쉬워집니다."
+        },
+        {
+          "q": "비 오는 날에도 둘러볼 수 있나요?",
+          "a": "두 실내 전시실에 시간을 쓰고, 야외 모형과 쌍호 산책은 날씨가 갠 뒤로 돌리세요."
+        },
+        {
+          "q": "월요일이 공휴일이면 언제 문을 닫나요?",
+          "a": "월요일이 공휴일이면 그다음 날 쉽니다. 임시 휴관은 양양군의 박물관 공지에서 확인하세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "新石器时代遗址博物馆",
+      "duration": "展厅约 60–90 分钟，户外步行另计",
+      "terrain": "室内展厅、户外步道",
+      "discovery": "看半地穴式住居模型时，可留意出入口如何衔接下沉的屋内地面。看完捕鱼工具，再把展品与双湖周边的地形联系起来，能更直观地理解当时居住地与水边的关系。",
+      "faq": [
+        {
+          "q": "只够看一个展厅，先去哪？",
+          "a": "先到一号展厅看鳌山里出土陶器和生活模型。二号展厅适合进一步对比岭东各地出土物。"
+        },
+        {
+          "q": "带孩子看什么最容易懂？",
+          "a": "请孩子分别找一处陶器纹样和一处半地穴房屋的入口。找到这两处，就能从日常物件和住居说起。"
+        },
+        {
+          "q": "下雨也能参观吗？",
+          "a": "可把时间留给两个室内展厅，户外模型和双湖散步安排到天气转好后。"
+        },
+        {
+          "q": "周一遇上节假日，哪天闭馆？",
+          "a": "周一为公休日时次日闭馆。临时闭馆安排可查看襄阳郡的博物馆公告。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Neolithic archaeological museum",
+      "duration": "About 60–90 minutes indoors, plus the outdoor walk",
+      "terrain": "Indoor galleries and outdoor walking paths",
+      "discovery": "Look at where the entrance to the pit dwelling meets its sunken floor. After seeing the fishing tools, compare the exhibits with the surroundings at Ssangho to picture how life in the settlement depended on nearby water.",
+      "faq": [
+        {
+          "q": "What should I see if I have time for just one gallery?",
+          "a": "Start in Gallery 1 for Osan-ri pottery and models of everyday life. Gallery 2 gives you the wider Yeongdong comparison."
+        },
+        {
+          "q": "What can children look for?",
+          "a": "Ask them to find one pottery pattern and the entrance to a pit dwelling. Both make good starting points for talking about daily life."
+        },
+        {
+          "q": "What can I do if it rains?",
+          "a": "Spend your time in the two indoor galleries and save the outdoor models and Ssangho walk for clearer weather."
+        },
+        {
+          "q": "What if Monday is a public holiday?",
+          "a": "The museum closes the following day when Monday is a public holiday. Check the county museum notices for temporary closures."
+        }
+      ]
+    },
+    "ja": {
+      "type": "新石器時代の遺跡博物館",
+      "duration": "展示は約60〜90分、屋外散策は別途",
+      "terrain": "屋内展示室、屋外散策路",
+      "discovery": "竪穴住居の模型では、出入口と地面より低い床がどうつながるか見てみましょう。漁具を見た後で双湖周辺の地形と見比べると、当時の集落と水辺の関係が分かりやすくなります。",
+      "faq": [
+        {
+          "q": "展示室を一つだけ見るならどちらですか？",
+          "a": "第1展示室で鰲山里出土の土器と暮らしの模型を見ましょう。第2展示室では嶺東のほかの地域と比較できます。"
+        },
+        {
+          "q": "子どもと何を探せば楽しめますか？",
+          "a": "土器の文様を一つ、竪穴住居の入口を一つ探してみましょう。見つけたものを手がかりに昔の暮らしを話せます。"
+        },
+        {
+          "q": "雨の日も見学できますか？",
+          "a": "二つの屋内展示室を中心に回り、屋外模型と双湖の散歩は天気のよい日にしましょう。"
+        },
+        {
+          "q": "月曜が祝日ならいつ休館ですか？",
+          "a": "月曜が祝日の場合は翌日が休館です。臨時休館は襄陽郡の博物館のお知らせを確認してください。"
+        }
+      ]
+    }
+  },
+  "yangyang-dongho-beach": {
+    "ko": {
+      "type": "동호리 모래 해변",
+      "duration": "산책 약 25~45분",
+      "terrain": "마른 모래, 마을 쪽 진입로",
+      "discovery": "마을 쪽 입구에서 물가 방향의 모래 띠를 바라본 뒤 몇 걸음 옆으로 옮겨보면 해변의 굽은 선이 살아납니다. 밝은 모래와 물빛의 대비는 해변의 규모를 한눈에 읽게 해 주어 짧게 둘러보기에도 좋습니다.",
+      "faq": [
+        {
+          "q": "어느 동호해변을 선택해야 하나요?",
+          "a": "양양군 손양면 동호리의 동호해변을 선택하세요. 주소는 동호리 141-26입니다."
+        },
+        {
+          "q": "물에 들어갈 수 없으면 무엇을 하나요?",
+          "a": "마른 모래 위에서 입구를 기준으로 짧게 왕복하세요. 물가로 내려가지 않아도 해안 곡선을 볼 수 있습니다."
+        },
+        {
+          "q": "반나절을 잡아야 하나요?",
+          "a": "모래사장 산책만 한다면 25~45분 정도 잡으세요. 물놀이나 야영은 별도 일정입니다."
+        },
+        {
+          "q": "주차가 무료라면 샤워도 무료인가요?",
+          "a": "해변 출입과 주차는 무료이며 샤워, 야영, 장비 대여는 별도 요금입니다."
+        }
+      ]
+    },
+    "zh": {
+      "type": "东湖里沙滩",
+      "duration": "散步约 25–45 分钟",
+      "terrain": "干沙、村侧入口",
+      "discovery": "从村侧入口看向水边，再沿沙地横移几步，岸线的弧度会更明显。浅色沙滩和海水相映，从入口附近就能看清这段海岸的轮廓。",
+      "faq": [
+        {
+          "q": "导航时选哪一个东湖海滩？",
+          "a": "请选择襄阳郡巽阳面东湖里的东湖海滩，地址为东湖里 141-26。"
+        },
+        {
+          "q": "当天不能下水，还能怎么玩？",
+          "a": "以入口为起终点，沿干沙走一小段再折返。留在岸上也能看清海岸的弧线。"
+        },
+        {
+          "q": "需要安排半天吗？",
+          "a": "只走沙滩可安排约 25–45 分钟。游泳和露营另计。"
+        },
+        {
+          "q": "停车免费，淋浴也免费吗？",
+          "a": "入场和停车免费，淋浴、露营和器材租赁另收费。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Sandy village beach at Dongho-ri",
+      "duration": "About 25–45 minutes for a walk",
+      "terrain": "Dry sand and a village-side entrance",
+      "discovery": "Look along the strip of sand from the village-side entrance, then move a few steps sideways to see the curve of the shore. The contrast between pale sand and water makes the outline of this short coast easy to see from near the entrance.",
+      "faq": [
+        {
+          "q": "Which Dongho Beach should I select?",
+          "a": "Choose Dongho Beach in Dongho-ri, Sonyang-myeon, Yangyang County, at 141-26 Dongho-ri."
+        },
+        {
+          "q": "What can I do when the water is closed to swimmers?",
+          "a": "Make a short out-and-back walk on dry sand from the entrance. You can see the curve of the shore without going down to the water."
+        },
+        {
+          "q": "Do I need a full half-day?",
+          "a": "Allow around 25–45 minutes for a beach walk. Set aside separate time to swim or camp."
+        },
+        {
+          "q": "Does free parking include showers?",
+          "a": "Beach access and parking are free. Showers, camping and equipment rentals are charged separately."
+        }
+      ]
+    },
+    "ja": {
+      "type": "東湖里の砂浜",
+      "duration": "散歩は約25〜45分",
+      "terrain": "乾いた砂浜、集落側の入口",
+      "discovery": "集落側の入口から水際へ伸びる砂を眺め、砂浜を数歩横へ移動すると海岸線の弧が見えてきます。淡い砂と海の色の対比で、入口付近からでも短い海岸の輪郭がよく分かります。",
+      "faq": [
+        {
+          "q": "ナビではどの東湖海岸を選べばよいですか？",
+          "a": "襄陽郡巽陽面東湖里にある東湖海岸を選びます。住所は東湖里141-26です。"
+        },
+        {
+          "q": "遊泳できない日には何ができますか？",
+          "a": "入口を起点に乾いた砂浜を少し歩いて折り返しましょう。水際まで下りなくても海岸の弧が見えます。"
+        },
+        {
+          "q": "半日必要ですか？",
+          "a": "砂浜を歩くだけなら約25〜45分が目安です。水遊びとキャンプには別に時間を取りましょう。"
+        },
+        {
+          "q": "駐車場とシャワーは両方無料ですか？",
+          "a": "砂浜への入場と駐車は無料です。シャワー、キャンプ、用具のレンタルは別料金です。"
+        }
+      ]
+    }
+  },
+  "gisamun-port": {
+    "ko": {
+      "type": "어촌 마을이 이어진 어항",
+      "duration": "도보 관람 약 35~60분",
+      "terrain": "공개 선착장 주변 통행로와 좁은 마을 골목",
+      "discovery": "마을 쪽에서 방파제 안쪽과 바깥쪽의 물을 비교하면 어항 입구를 감싸는 구조가 눈에 들어옵니다. 골목 벽화의 장터와 독립운동 장면을 차례로 보며 항구 뒤 마을의 이야기도 함께 읽어보세요.",
+      "faq": [
+        {
+          "q": "어항이 목적이면 내비게이션에 무엇을 입력하나요?",
+          "a": "양양 기사문항 또는 현북면 기사문길 8을 입력하세요. 기사문해변은 입구가 다릅니다."
+        },
+        {
+          "q": "배를 타지 않아도 둘러볼 수 있나요?",
+          "a": "공개 통행로에서 어선을 본 다음 골목 벽화를 살펴보세요. 낚싯배 체험은 따로 예약하는 일정입니다."
+        },
+        {
+          "q": "벽화만 짧게 보려면 무엇부터 찾나요?",
+          "a": "장터를 그린 장면과 3·1운동 장면을 먼저 찾아보세요. 좁은 골목은 통행을 막지 않도록 한쪽에 서서 보세요."
+        },
+        {
+          "q": "바람이 강한 날 방파제까지 가도 되나요?",
+          "a": "파도가 닿는 방파제는 피하세요. 마을 쪽 공개 통행로에서만 항구 입구를 바라보세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "与渔村相连的渔港",
+      "duration": "步行参观约 35–60 分钟",
+      "terrain": "码头公共通道与狭窄村巷",
+      "discovery": "从村侧比较防波堤内外的水面，可以看懂港口入口是怎样被围护的。再顺着村巷看市场和独立运动壁画，港口的作业景象就与背后的村史连了起来。",
+      "faq": [
+        {
+          "q": "去渔港应在导航中输入什么？",
+          "a": "输入襄阳吉沙文港，或县北面吉沙文路 8 号。吉沙文海滩有另一处入口。"
+        },
+        {
+          "q": "不坐船也能参观吗？",
+          "a": "可以从公共通道看渔船，再走进村巷看壁画。海钓船体验要另行预约。"
+        },
+        {
+          "q": "只想短看壁画，先找什么？",
+          "a": "先找描绘旧市场和三一运动的画面。巷道较窄，请靠边停留、给行人留出空间。"
+        },
+        {
+          "q": "风大的日子可以上防波堤吗？",
+          "a": "避开被浪打到的防波堤。在村侧公共通道上就能远看港口入口。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Working fishing port with village lanes",
+      "duration": "About 35–60 minutes on foot",
+      "terrain": "Public paths by the quay and narrow village lanes",
+      "discovery": "Compare the water inside and outside the breakwater from the village side to see how the structure shelters the harbour entrance. Then look for the market and independence-movement murals in the lanes to connect the working port with the village behind it.",
+      "faq": [
+        {
+          "q": "What should I enter in my navigation app for the port?",
+          "a": "Search for Gisamun Port in Yangyang or 8 Gisamun-gil, Hyeonbuk-myeon. The beach has a different entrance."
+        },
+        {
+          "q": "Can I visit without taking a boat?",
+          "a": "Watch the fishing boats from the public path, then see the murals in the village lanes. Book a fishing charter separately if you want one."
+        },
+        {
+          "q": "Which murals should I look for on a short visit?",
+          "a": "Start with the old market and March First Movement scenes. Stand to one side to keep the narrow lanes clear."
+        },
+        {
+          "q": "Can I walk on the breakwater when it is windy?",
+          "a": "Avoid wave-washed breakwaters. Look towards the harbour entrance from the public path on the village side."
+        }
+      ]
+    },
+    "ja": {
+      "type": "漁村の路地が続く漁港",
+      "duration": "徒歩見学は約35〜60分",
+      "terrain": "岸壁そばの一般通路と集落の細い路地",
+      "discovery": "集落側から防波堤の内外の水面を見ると、港口を囲って守る造りが分かります。路地では市場と独立運動の壁画を見て、漁港の作業風景を背後の集落の歴史と結びつけてみましょう。",
+      "faq": [
+        {
+          "q": "漁港へ行くにはナビに何を入力しますか？",
+          "a": "襄陽のキサムン港、または県北面キサムンキル8を入力してください。キサムン海水浴場の入口は別です。"
+        },
+        {
+          "q": "船に乗らなくても見学できますか？",
+          "a": "一般通路から漁船を眺め、集落の路地で壁画を見られます。釣り船は別に予約する体験です。"
+        },
+        {
+          "q": "壁画だけを短時間で見るなら何を探しますか？",
+          "a": "昔の市場と三・一運動の場面を先に探しましょう。狭い路地では通行の邪魔にならないよう、脇に寄って眺めてください。"
+        },
+        {
+          "q": "風が強い日に防波堤へ行けますか？",
+          "a": "波がかかる防波堤を避け、集落側の一般通路から港口を見てください。"
+        }
+      ]
+    }
+  },
+  "susan-harbor": {
+    "ko": {
+      "type": "요트 계류장과 어항",
+      "duration": "도보 관람 약 35~60분, 승선은 별도",
+      "terrain": "항구의 공개 통행로와 전망 쉼터",
+      "discovery": "내항에서 돛대가 줄지어 선 요트 계류장과 어선 접안 구역을 한 시야에 놓고 보면 항구의 두 용도를 읽을 수 있습니다. 전망 쉼터에서는 시선을 방파제 끝으로 옮겨 배가 드나드는 방향과 바깥바다의 경계를 살펴보세요.",
+      "faq": [
+        {
+          "q": "요트를 예약하지 않아도 갈 만한가요?",
+          "a": "공개 통행로에서 내항을 둘러본 뒤 전망 쉼터를 다녀오세요. 승선 일정 없이도 어선과 요트가 보입니다."
+        },
+        {
+          "q": "요트 승선 장소는 어디인가요?",
+          "a": "예약 안내에 적힌 집결지로 가세요. 직원의 안내를 받은 뒤 부잔교로 이동하세요."
+        },
+        {
+          "q": "활어 판매장과 요트는 같은 시간에 운영하나요?",
+          "a": "판매장 영업 시간과 요트 출항 시간은 별도입니다. 둘 다 이용하려면 각각의 운영 시간과 예약 내용을 확인하세요."
+        },
+        {
+          "q": "박물관을 같은 날 넣을 수 있나요?",
+          "a": "같은 손양면에 있는 오산리 선사유적박물관을 묶어보세요. 박물관 개관일을 기준으로 일정을 잡으면 편합니다."
+        }
+      ]
+    },
+    "zh": {
+      "type": "设游艇停泊区的渔港",
+      "duration": "步行参观约 35–60 分钟，乘船另计",
+      "terrain": "港区公共通道与观景休息处",
+      "discovery": "在内港把整排游艇桅杆和渔船靠泊区放到同一视野里，就能看到这座港口的两种用途。走到观景休息处后，把目光移向防波堤尽头，留意船只进出的方向和外海的分界。",
+      "faq": [
+        {
+          "q": "没预订游艇也值得去吗？",
+          "a": "可以沿公共通道先看内港，再去观景休息处。不乘船也能看到渔船和游艇。"
+        },
+        {
+          "q": "参加游艇体验在哪里集合？",
+          "a": "请按所订项目的通知前往集合处。工作人员引导前，请留在岸上。"
+        },
+        {
+          "q": "活鱼销售中心与游艇活动的营业时间相同吗？",
+          "a": "销售中心开门时间与游艇出航时间分开。两项都想参加，就分别查看运营时间和预订详情。"
+        },
+        {
+          "q": "可以把博物馆也安排在同一天吗？",
+          "a": "可搭配同在巽阳面的鳌山里史前遗址博物馆，先按博物馆的开馆日期排日程。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Fishing harbour with a yacht marina",
+      "duration": "About 35–60 minutes on foot, plus any boat trip",
+      "terrain": "Public paths around the harbour and a viewpoint shelter",
+      "discovery": "From the inner harbour, take in the line of yacht masts and the working fishing berths together to see the port’s two roles. At the shelter, look towards the end of the breakwater to trace the route boats take out to sea.",
+      "faq": [
+        {
+          "q": "Is it worth visiting without a yacht booking?",
+          "a": "Follow the public path around the inner harbour and walk to the viewpoint shelter. You can see fishing boats and yachts from land."
+        },
+        {
+          "q": "Where do I meet a yacht tour?",
+          "a": "Follow the meeting point in your booking details. Wait on shore until the crew directs you to the pontoon."
+        },
+        {
+          "q": "Do the fish sales centre and yacht tours keep the same hours?",
+          "a": "The sales centre’s business hours and tour departure times are separate. Check each if you want to do both."
+        },
+        {
+          "q": "Can I visit the museum on the same day?",
+          "a": "Pair it with Osan-ri Prehistory Museum in the same township, Sonyang-myeon. Plan around the days the museum is open."
+        }
+      ]
+    },
+    "ja": {
+      "type": "ヨット係留場のある漁港",
+      "duration": "徒歩見学は約35〜60分、乗船は別途",
+      "terrain": "港の一般通路と展望休憩所",
+      "discovery": "港内からヨットのマスト列と漁船の係留場所を一緒に見ると、港の二つの役割が分かります。展望休憩所では防波堤の先へ視線を移し、船が外海へ出ていく方向をたどってみましょう。",
+      "faq": [
+        {
+          "q": "ヨットを予約していなくても楽しめますか？",
+          "a": "一般通路から港内を眺め、展望休憩所まで歩きましょう。陸上から漁船とヨットを見られます。"
+        },
+        {
+          "q": "ヨット体験の集合場所はどこですか？",
+          "a": "ツアーごとの予約案内に従ってください。指示があるまでは浮き桟橋へ入らないようにしましょう。"
+        },
+        {
+          "q": "活魚販売所とヨット体験は同じ時間ですか？",
+          "a": "販売所の営業時間とヨットの出航時刻は別です。両方利用する場合は、運営時間と予約内容をそれぞれ確認してください。"
+        },
+        {
+          "q": "博物館も同じ日に行けますか？",
+          "a": "同じ巽陽面にある鰲山里先史遺跡博物館と組み合わせて、博物館の開館日に合わせて計画すると便利です。"
+        }
+      ]
+    }
+  },
+  "naksansa-temple": {
+    "ko": {
+      "type": "해안 불교 사찰",
+      "duration": "90분~2시간",
+      "terrain": "경사로와 계단, 절벽 위 보행로",
+      "discovery": "1925년 의상을 기리기 위해 지은 의상대는 1995년 복원된 육각 정자에서 동해를 바라보는 곳입니다. 여기서 해안길을 따라 홍련암으로 걸으면 관음굴에 깃든 창건 설화와 바위 위에 자리 잡은 암자의 관계를 살펴볼 수 있습니다.",
+      "faq": [
+        {
+          "q": "한 시간만 있다면 어디를 먼저 볼까요?",
+          "a": "해안 전망을 보고 싶다면 의상대 쪽 입구에서 정자와 주변 바닷길을 먼저 둘러보세요. 사찰 건축이 목적이라면 원통보전 마당의 석탑과 담장에 시간을 더 쓰세요."
+        },
+        {
+          "q": "의상대와 홍련암은 같은 곳인가요?",
+          "a": "의상대는 절벽 위의 정자이고 홍련암은 해안길을 따라 더 들어가는 암자입니다. 홍련암까지 볼 계획이라면 돌아오는 길까지 일정을 잡으세요."
+        },
+        {
+          "q": "계단이 부담되면 어떻게 둘러볼까요?",
+          "a": "대불과 바닷가를 한 번에 잇기보다 보고 싶은 구역 하나를 고르세요. 입구에서 그 구역의 오르막과 계단 위치를 확인한 뒤 같은 길로 돌아오면 이동을 줄일 수 있습니다."
+        },
+        {
+          "q": "양양종합터미널에서 버스로 어떻게 가나요?",
+          "a": "터미널에서 송암리 정류장까지 걸어가 9번이나 9-1번을 타고 낙산 정류장에서 내리세요. 국가유산진흥원 코스 안내는 정류장에서 사찰까지 도보 약 17분을 잡습니다."
+        }
+      ]
+    },
+    "zh": {
+      "type": "滨海佛教寺院",
+      "duration": "90 分钟至 2 小时",
+      "terrain": "坡道、台阶和崖顶步道",
+      "discovery": "义湘台于 1925 年为纪念义湘大师而建，在 1995 年修复的六角亭可以远望东海。从这里沿海岸小道走向红莲庵，留意庵堂与岩壁的位置，便能把观音窟的建寺传说和眼前地形联系起来。",
+      "faq": [
+        {
+          "q": "只有一个小时，先看哪里？",
+          "a": "想看海就从义湘台一侧入内，先逛亭子和附近的海边步道；想细看寺院建筑，可多留时间给圆通宝殿庭院里的石塔和围墙。"
+        },
+        {
+          "q": "义湘台和红莲庵是同一处吗？",
+          "a": "义湘台是崖上的观景亭，红莲庵还要沿海边小道往前走。打算到红莲庵时，记得把原路返回的时间也算上。"
+        },
+        {
+          "q": "走台阶吃力，怎么安排？",
+          "a": "可从大佛区和海边区里选一个。进门时先看通往该区的坡道和台阶，再按原路返回，能少走一段。"
+        },
+        {
+          "q": "从襄阳综合客运站可以坐公交去吗？",
+          "a": "从客运站步行到松岩里站，乘 9 路或 9-1 路，到洛山站下车。韩国国家遗产振兴院的路线指南把下车后的步行距离估为约 17 分钟。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Coastal Buddhist temple",
+      "duration": "90 minutes to 2 hours",
+      "terrain": "Slopes, steps and cliff-top paths",
+      "discovery": "Uisangdae was built to honor Uisang in 1925; today its hexagonal pavilion, restored in 1995, looks out over the East Sea. Continue to Hongnyeonam along the coastal path to see how the hermitage sits above the rock associated with the founding legend of Gwaneum Cave.",
+      "faq": [
+        {
+          "q": "What should I see first if I have one hour?",
+          "a": "For sea views, use the entrance on the Uisangdae side and start with the pavilion and the adjoining coastal path. For temple architecture, give the pagoda and courtyard wall at Wontongbojeon more of your time."
+        },
+        {
+          "q": "Are Uisangdae and Hongnyeonam the same stop?",
+          "a": "Uisangdae is the cliff-top pavilion; Hongnyeonam is the hermitage farther along the coastal path. Leave time for the return walk if you continue to the hermitage."
+        },
+        {
+          "q": "What if steps are difficult for me?",
+          "a": "Choose one area, either the upper statue or the coast. Check where the slopes and steps are at the entrance and retrace the same route to reduce walking."
+        },
+        {
+          "q": "How do I get there by bus from Yangyang Bus Terminal?",
+          "a": "Walk to Songam-ri bus stop, take bus 9 or 9-1 and get off at Naksan. The Korea Heritage Agency route guide allows about 17 minutes on foot from the stop to the temple."
+        }
+      ]
+    },
+    "ja": {
+      "type": "海辺の仏教寺院",
+      "duration": "90分〜2時間",
+      "terrain": "坂道、階段、断崖上の歩道",
+      "discovery": "義湘をしのんで1925年に建てられた義湘台では、1995年に復元された六角亭から東海を望めます。海沿いの小道を紅蓮庵へたどると、岩の上に建つ庵と、その下の観音窟に伝わる開山伝説のつながりが見えてきます。",
+      "faq": [
+        {
+          "q": "1時間ならどこを先に見るとよいですか？",
+          "a": "海を見たいなら義湘台側の入口から亭と周辺の海沿いの道へ。寺院建築が目当てなら、円通宝殿の中庭の石塔と塀に時間を取りましょう。"
+        },
+        {
+          "q": "義湘台と紅蓮庵は同じ場所ですか？",
+          "a": "義湘台は崖の上の亭で、紅蓮庵は海沿いの小道をさらに進んだ先にあります。紅蓮庵まで行く場合は帰りの時間も見ておきましょう。"
+        },
+        {
+          "q": "階段が苦手な場合はどう回れますか？",
+          "a": "大仏のある高台か海側のどちらか一方に絞りましょう。入口で坂道や階段の位置を確かめ、来た道を戻ると歩く距離を抑えられます。"
+        },
+        {
+          "q": "襄陽総合バスターミナルから路線バスで行けますか？",
+          "a": "ターミナルから松岩里停留所へ歩き、9番または9-1番に乗って洛山停留所で下車します。韓国国家遺産振興院のルート案内では、下車後、寺まで徒歩約17分です。"
+        }
+      ]
+    }
+  },
+  "naksan-beach": {
+    "ko": {
+      "type": "송림을 낀 모래 해변",
+      "duration": "45~75분",
+      "terrain": "모래사장과 포장 해안길",
+      "discovery": "남대천 하구는 설악산에서 내려오는 물길과 동해가 만나는 곳으로, 포구 쪽 언덕과는 다른 낮고 열린 풍경을 보여 줍니다. 짧은 산책에서는 가운데 모래사장에서 양쪽 지형을 비교하고, 식사까지 할 때는 낙산항 쪽으로 발길을 옮겨 보세요.",
+      "faq": [
+        {
+          "q": "낙산사와 해변을 어떻게 묶을까요?",
+          "a": "해 뜨는 바다가 목적이라면 해변을 먼저 보고, 사찰 개방 시간에 맞춰 산문으로 이동하세요. 두 곳의 주차장과 입구는 지도에서 각각 선택하세요."
+        },
+        {
+          "q": "아이와 수영하지 않고도 즐길 수 있나요?",
+          "a": "중앙 모래사장과 포구 쪽 해안길을 번갈아 이용하세요. 중간에 쉬기 좋도록 포구 쪽에서 돌아오는 짧은 동선을 잡으세요."
+        },
+        {
+          "q": "넓은 해변에서 일행을 어디서 만날까요?",
+          "a": "해맞이길 쪽에서 모두가 확인할 수 있는 지정 출입구를 하나 정하세요. 물가나 차량 통행 구간보다 찾기 쉽습니다."
+        },
+        {
+          "q": "모래에 내려가지 않고 바다를 보려면요?",
+          "a": "포구 쪽 포장 해안길을 이용하세요. 모래사장으로 내려가는 구간 대신 해안길에서 수평선과 낙산사 쪽 곶을 함께 바라볼 수 있습니다."
+        }
+      ]
+    },
+    "zh": {
+      "type": "松林边的沙滩",
+      "duration": "45–75 分钟",
+      "terrain": "沙滩与铺装滨海路",
+      "discovery": "南大川从雪岳山方向流来，在海滩南侧汇入东海，河口地势低平开阔，与渔港一侧的山丘形成对照。短游可站在沙滩中央先辨认两端地形，想把午饭也排进来，就沿海边走向洛山港。",
+      "faq": [
+        {
+          "q": "怎么把洛山寺和海滩排在一起？",
+          "a": "想看海上日出就先到海滩，再按寺院开放时间移步山门。请在地图上分别选这两处的停车场和入口。"
+        },
+        {
+          "q": "带孩子不下水也能玩吗？",
+          "a": "可在中央沙滩和港口侧的滨海路之间换着走。把港口侧设为折返点，方便中途休息。"
+        },
+        {
+          "q": "海滩很长，在哪里集合方便？",
+          "a": "从海迎路一侧选一个全员看得见的指定入口。比约在水边或车辆通行处更容易找到彼此。"
+        },
+        {
+          "q": "不走沙滩也能看海吗？",
+          "a": "走港口一侧的铺装滨海路。留在路上便能同时看到海平线和洛山寺方向的岬角。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Sandy beach backed by pines",
+      "duration": "45–75 minutes",
+      "terrain": "Sand and paved waterfront paths",
+      "discovery": "The Namdaecheon flows down from Seoraksan and meets the East Sea along the southern end, where the low, open river mouth contrasts with the hill above the harbor. Compare both ends from the central sand on a short visit, or walk toward Naksanhang Port to include lunch.",
+      "faq": [
+        {
+          "q": "How should I combine the beach with Naksansa Temple?",
+          "a": "Start on the beach for sunrise, then move to the temple gate during opening hours. Choose the parking and entrance for each place separately on the map."
+        },
+        {
+          "q": "Is it worth coming with children if they won't swim?",
+          "a": "Alternate between the central sand and the waterfront path on the harbor side. Use the harbor side as your turnaround so you can stop for a break on the way."
+        },
+        {
+          "q": "Where can a group meet on such a long beach?",
+          "a": "Pick a designated entrance on the Haemaji-gil side that everyone can identify. It is easier to find than a spot at the water's edge or beside traffic."
+        },
+        {
+          "q": "Can I see the sea without walking on the sand?",
+          "a": "Use the paved waterfront path toward the port. From the path you can see both the horizon and the headland toward Naksansa."
+        }
+      ]
+    },
+    "ja": {
+      "type": "松林に沿う砂浜",
+      "duration": "45〜75分",
+      "terrain": "砂浜と舗装された海沿いの道",
+      "discovery": "雪岳山から流れる南大川は海岸の南側で東海に注ぎ、平らで開けた河口の風景が港側の丘と対照をなします。短い散歩なら砂浜の中央から両端の地形を見比べ、昼食も取るなら洛山港の方へ歩きましょう。",
+      "faq": [
+        {
+          "q": "洛山寺と浜はどの順で回るとよいですか？",
+          "a": "海から昇る朝日が目当てなら、先に浜に行き、開門時間に合わせて洛山寺へ。地図ではそれぞれの駐車場と入口を選んでください。"
+        },
+        {
+          "q": "泳がない子ども連れでも楽しめますか？",
+          "a": "中央の砂浜と港側の海沿いの道を交互に歩けます。途中で休めるように、港側を折り返し地点にするとよいでしょう。"
+        },
+        {
+          "q": "広い浜で待ち合わせるならどこですか？",
+          "a": "ヘマジギル側で全員が見つけやすい指定の入口を一つ決めましょう。波打ち際や車が通る場所より見つけやすくなります。"
+        },
+        {
+          "q": "砂浜に下りずに海を見られますか？",
+          "a": "港側の舗装された海沿いの道を使いましょう。道から水平線と洛山寺方面の岬を一緒に眺められます。"
+        }
+      ]
+    }
+  },
+  "seorak-beach": {
+    "ko": {
+      "type": "서핑 해변",
+      "duration": "30~60분",
+      "terrain": "모래사장과 포구 방향 해안길",
+      "discovery": "용호리 해안에서는 넓은 모래 쪽으로 부서지는 파도와 후진항 방파제 안쪽의 잔잔한 수면을 한 산책에서 비교할 수 있습니다. 서핑을 구경할 때는 한 자리에 서서 연달아 들어오는 파도가 어느 지점에서 먼저 무너지는지 살펴보세요.",
+      "faq": [
+        {
+          "q": "설악산 등산로를 찾아가는 곳인가요?",
+          "a": "이곳은 강현면 용호리의 동해안 해변입니다. 지도에는 설악산 대신 설악해수욕장과 뒷나루2길을 입력하세요."
+        },
+        {
+          "q": "서핑을 하지 않아도 볼거리가 있나요?",
+          "a": "마른 모래 위에서 파도가 부서지는 지점과 보드가 출입하는 방향을 구경해 보세요. 이어 후진항 방향으로 걸으면 열린 바다와 항구의 차이가 눈에 들어옵니다."
+        },
+        {
+          "q": "보드를 가져왔다면 어디에서 시작하나요?",
+          "a": "먼저 해변 표지에서 그날 보드를 들고 들어갈 구역을 확인하세요. 강습을 이용한다면 장비를 들고 물가에 가기 전에 강습점에서 만나는 장소를 확인하세요."
+        },
+        {
+          "q": "화장실이나 주차장은 어디부터 찾으면 되나요?",
+          "a": "용호리 뒷나루2길 방면의 해변 안내를 찾으세요. 포구에 먼저 도착했다면 해수욕장 지명을 다시 선택하세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "冲浪海滩",
+      "duration": "30–60 分钟",
+      "terrain": "沙滩与通往渔港方向的滨海路",
+      "discovery": "在龙湖里走一小段，就能对比开阔沙岸上的浪花与后津港防波堤内侧较平静的水面。看冲浪时可在岸上停一会儿，观察一组组浪从哪里先开始翻卷。",
+      "faq": [
+        {
+          "q": "这里是去雪岳山的登山口吗？",
+          "a": "这里是降岘面龙湖里的东海海滩。请在地图上选雪岳海水浴场，往后津渡口二街走。"
+        },
+        {
+          "q": "不冲浪也有看点吗？",
+          "a": "站在干沙上看浪在哪里翻卷、冲浪板从哪个方向进出。然后向后津港走一段，对比开阔水面与港池。"
+        },
+        {
+          "q": "自带冲浪板到哪里下水？",
+          "a": "先读海滩分区牌，确认当天的冲浪入水区。预约了课程的话，先和店家确认集合位置，再带板走向水边。"
+        },
+        {
+          "q": "到哪里找洗手间和停车位？",
+          "a": "先找龙湖里后津渡口二街一侧的海滩入口指示。若地图先带你到了渔港，可重新选雪岳海水浴场。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Surf beach",
+      "duration": "30–60 minutes",
+      "terrain": "Sand and waterfront path toward the harbor",
+      "discovery": "On the Yongho-ri shore a short walk takes you from waves breaking over open sand to the calmer water inside Hujin Harbor's breakwater. If you're watching surfers, stay in one spot for a few sets and see where the waves begin to break.",
+      "faq": [
+        {
+          "q": "Is this a trailhead for Seoraksan?",
+          "a": "This stop is on the East Sea coast in Yongho-ri, Ganghyeon-myeon. Choose Seorak Beach and Dwinnaru 2-gil on your map."
+        },
+        {
+          "q": "What can I see if I'm not surfing?",
+          "a": "Stand on dry sand and watch where the waves break and where boards enter and leave the water. Then walk toward Hujin to compare the open surf with the harbor basin."
+        },
+        {
+          "q": "Where do I start if I bring my own board?",
+          "a": "Read the posted beach zoning first and choose the marked surf access for that day. If you're taking a lesson, ask your school where to meet before carrying the board to the water."
+        },
+        {
+          "q": "Where should I look for toilets and parking?",
+          "a": "Follow the signed beach access from Dwinnaru 2-gil in Yongho-ri. If navigation takes you to the harbor first, select the beach by name again."
+        }
+      ]
+    },
+    "ja": {
+      "type": "サーフスポットの砂浜",
+      "duration": "30〜60分",
+      "terrain": "砂浜と港へ向かう海沿いの道",
+      "discovery": "龍湖里の海辺では、開けた砂浜で崩れる波と後津港の防波堤の内側にある穏やかな水面を、一度の散歩で見比べられます。サーフィンを眺めるなら、同じ場所で何本か波を見送り、どのあたりから先に波が崩れるか見てみましょう。",
+      "faq": [
+        {
+          "q": "雪岳山の登山口ですか？",
+          "a": "ここは降峴面龍湖里にある東海沿いの海岸です。地図では雪岳海水浴場とティンナル2ギルを選びましょう。"
+        },
+        {
+          "q": "サーフィンをしなくても楽しめますか？",
+          "a": "乾いた砂浜から波が崩れる場所とボードが出入りする方向を眺めてみましょう。後津港へ歩くと、外海と港内の違いも見られます。"
+        },
+        {
+          "q": "ボードを持参したら、どこから入りますか？",
+          "a": "まず区画表示を見て、その日に指定されたサーフィンの入水場所を確認しましょう。レッスンの場合は、海辺へ向かう前にスクールとの集合場所を確認してください。"
+        },
+        {
+          "q": "トイレや駐車場はどちらから探しますか？",
+          "a": "龍湖里のティンナル2ギル側で海水浴場への案内を探しましょう。先に漁港に着いた場合は地図で海水浴場を選び直してください。"
+        }
+      ]
+    }
+  },
+  "jeongam-beach": {
+    "ko": {
+      "type": "모래와 자갈이 섞인 해변",
+      "duration": "30~50분",
+      "terrain": "포장 산책로, 분리된 자전거길, 모래와 자갈",
+      "discovery": "해변에 서면 파도가 돌아갈 때 둥근 돌이 부딪치는 소리와 소나무 띠가 함께 다가옵니다. 전망을 오래 보고 싶다면 해안길에서 낙산사 방향 곶을 바라보고, 가까운 질감을 보고 싶다면 마른 모래 쪽에서 돌과 모래의 경계를 찾아보세요.",
+      "faq": [
+        {
+          "q": "낙산해수욕장과 무엇이 다른가요?",
+          "a": "정암은 모래에 잔자갈이 섞이고 보행로 옆으로 자전거길이 이어집니다. 넓은 모래사장 대신 짧게 걸으며 파도 소리와 돌의 질감을 즐기고 싶을 때 고르세요."
+        },
+        {
+          "q": "유모차로 모래를 피해 바다를 볼 수 있나요?",
+          "a": "턱이 없는 주출입로에서 포장 산책로로 이어 가세요. 모래와 자갈로 내려가지 않아도 해안을 볼 수 있습니다."
+        },
+        {
+          "q": "자전거와 사람이 같은 길을 이용하나요?",
+          "a": "자전거길과 보행로가 나뉘어 있습니다. 자전거를 타면 자전거 표시를 따라가고 사진을 찍거나 쉴 때는 통행로를 비켜서세요."
+        },
+        {
+          "q": "자갈 해변에는 어떤 신발이 편한가요?",
+          "a": "모래와 작은 돌을 함께 밟게 되므로 발을 잘 잡아 주는 신발이 편합니다. 물가에 내려가지 않을 때는 포장 산책로에서 풍경을 보세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "沙砾混合海岸",
+      "duration": "30–50 分钟",
+      "terrain": "铺装步道、分设的自行车道、沙地与卵石",
+      "discovery": "站在海滩上，退浪带动圆石碰撞的声音和背后的松林都很有辨识度。想多看一会儿海景，可在滨海步道上望向洛山寺一侧的岬角；想看近景，可到干沙边找沙地与圆石交界。",
+      "faq": [
+        {
+          "q": "这里和洛山海水浴场有什么不同？",
+          "a": "正岩的海滩上沙子夹着小石子，滨海步道旁另设自行车道。想散一小段步，听浪拨动圆石时，可选这里。"
+        },
+        {
+          "q": "推婴儿车可以避开沙地看海吗？",
+          "a": "从无台阶的主入口进入，再沿铺装步道走。留在步道上也能看到海岸。"
+        },
+        {
+          "q": "骑车和步行走同一条路吗？",
+          "a": "自行车道和人行道分设。骑车请跟自行车标志，停下来拍照和休息时请给通行的人留出空间。"
+        },
+        {
+          "q": "走卵石沙滩穿什么鞋舒适？",
+          "a": "会同时踩到沙子和小石子，穿包脚、有固定性的鞋更舒服。只想看景时可留在铺装步道。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Sand-and-pebble shore",
+      "duration": "30–50 minutes",
+      "terrain": "Paved promenade, separate cycle track, sand and pebbles",
+      "discovery": "Listen for rounded stones rolling in the backwash with a belt of pines at your back. For a long view, look from the path toward the headland by Naksansa; for a close look, find the line where pebbles begin to mix into the dry sand.",
+      "faq": [
+        {
+          "q": "How is it different from Naksan Beach?",
+          "a": "Jeongam mixes sand and small stones and has a cycle track beside the promenade. Choose it for a short walk where the sound and texture of the pebble shore are part of the visit."
+        },
+        {
+          "q": "Can I see the sea with a stroller and avoid the sand?",
+          "a": "Use the step-free main approach and stay on the paved promenade. You can see the coast without taking the stroller onto sand and pebbles."
+        },
+        {
+          "q": "Do bicycles and walkers share the same track?",
+          "a": "There are distinct walking and cycling lanes. Follow the bicycle markings if riding, and step clear of the travel lanes when you stop to take photos or rest."
+        },
+        {
+          "q": "What footwear works on the pebbly shore?",
+          "a": "Shoes that hold your feet firmly are comfortable where loose stones mix with sand. Stay on the paved promenade if you only want the view."
+        }
+      ]
+    },
+    "ja": {
+      "type": "砂と小石が混じる海岸",
+      "duration": "30〜50分",
+      "terrain": "舗装された遊歩道、分離された自転車道、砂と小石",
+      "discovery": "背後に松林を背負い、引き波に丸い小石が転がる音を聞いてみましょう。遠景なら海沿いの道から洛山寺側の岬を、近くの質感なら乾いた砂に小石が混じり始める境を探してみてください。",
+      "faq": [
+        {
+          "q": "洛山海水浴場とどう違いますか？",
+          "a": "正岩では砂に小石が混じり、遊歩道の隣に自転車道があります。短く散歩し、波が小石を動かす音や浜の質感を楽しむならこちらです。"
+        },
+        {
+          "q": "ベビーカーで砂を避けて海を見られますか？",
+          "a": "段差のない主入口から舗装された遊歩道へ。砂や小石に入らなくても海岸を見渡せます。"
+        },
+        {
+          "q": "歩く人と自転車は同じ道を使いますか？",
+          "a": "歩行者用と自転車用の道が分かれています。自転車は表示に沿って走り、撮影や休憩で止まるときは通路を空けましょう。"
+        },
+        {
+          "q": "小石の浜ではどんな靴が歩きやすいですか？",
+          "a": "砂と小石を踏むので、足をしっかり固定できる靴が快適です。眺めを楽しむだけなら舗装路を使いましょう。"
+        }
+      ]
+    }
+  },
+  "yangyang-traditional-market": {
+    "ko": {
+      "type": "상설시장과 오일장",
+      "duration": "45~90분",
+      "terrain": "지붕 있는 시장 통로와 장날 골목",
+      "discovery": "시장 한 바퀴를 돌며 바다에서 온 해산물과 산자락에서 난 나물·버섯이 어떻게 나란히 진열되는지 보세요. 같은 품목을 두세 곳에서 비교해 보면 포장 크기와 손질 방식이 달라, 바로 먹을 것과 가져갈 것을 고르기 쉽습니다.",
+      "faq": [
+        {
+          "q": "오일장이 서는 날짜를 어떻게 챙길까요?",
+          "a": "달력에서 4일·9일·14일·19일·24일·29일을 보세요. 상설 점포만 둘러볼 계획이라면 장날이 아닌 날에도 가게별 운영 시간에 맞춰 방문할 수 있습니다."
+        },
+        {
+          "q": "비가 오면 어디부터 다닐까요?",
+          "a": "남문5길에서 지붕 있는 상설시장 통로로 들어가세요. 장날 바깥 매대는 비가 잦아들면 둘러보고, 여의치 않으면 통로 안 가게를 중심으로 보세요."
+        },
+        {
+          "q": "시장 구경과 점심을 함께 하려면 어디부터 볼까요?",
+          "a": "먼저 입구에서 통로 한 바퀴를 돌아 식사할 곳과 살 물건을 정하세요. 자리를 잡아 식사한 뒤 돌아가는 길에 장을 보면 짐을 오래 들고 다니지 않아도 됩니다."
+        },
+        {
+          "q": "농산물을 사기 전에 무엇을 물어볼까요?",
+          "a": "한 봉지 가격인지, 무게를 기준으로 한 가격인지 확인하세요. 필요한 양과 포장 방법은 결제 전에 이야기하는 편이 좋습니다."
+        }
+      ]
+    },
+    "zh": {
+      "type": "常设市场与五日集",
+      "duration": "45–90 分钟",
+      "terrain": "有顶棚的市场通道与逢集街巷",
+      "discovery": "沿市场逛一圈，可看到海产如何与山野菜、菌菇并排上摊。同一种商品可比较两三家，看分量和处理方式，方便分清哪些适合现吃，哪些适合带走。",
+      "faq": [
+        {
+          "q": "五日集是哪几天？",
+          "a": "看日历上的 4 日、9 日、14 日、19 日、24 日和 29 日。只逛常设商铺，也可在非集日按各店的营业时间到访。"
+        },
+        {
+          "q": "下雨从哪里开始逛？",
+          "a": "从南门 5 街进入有遮棚的常设市场通道。赶集时可等雨小了再看街上的摊位，雨不停就多逛室内的商铺。"
+        },
+        {
+          "q": "既逛市场又吃午饭，先做什么？",
+          "a": "从入口先绕一圈，选好用餐地点和要买的东西。坐下来吃完饭再顺路采购，不用一直提着袋子走。"
+        },
+        {
+          "q": "买农产品前该问什么？",
+          "a": "先问清是按袋还是按重量报价。付款前说明想要的分量和包装方式。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Covered market and five-day street market",
+      "duration": "45–90 minutes",
+      "terrain": "Covered arcades and outdoor market-day lanes",
+      "discovery": "Walk a circuit to see coastal seafood displayed alongside mountain greens and mushrooms. Compare two or three stalls for different portions and preparations before choosing what to eat right away and what to take with you.",
+      "faq": [
+        {
+          "q": "Which dates have the five-day market?",
+          "a": "Mark the 4th, 9th, 14th, 19th, 24th and 29th. On other days you can still visit the permanent shops during their own opening hours."
+        },
+        {
+          "q": "Where should I start if it rains?",
+          "a": "Enter the covered permanent arcade from Nammun 5-gil. On market days leave outdoor stalls for when the rain eases, or browse more shops inside if it continues."
+        },
+        {
+          "q": "How should I fit lunch into a market visit?",
+          "a": "Walk a circuit from the entrance first to choose where to eat and what to buy. Sit down for lunch, then shop on your way out so you don't have to carry bags for long."
+        },
+        {
+          "q": "What should I ask before buying fresh produce?",
+          "a": "Ask whether the price is per bag or by weight. Tell the vendor how much you want and how you'd like it packed before paying."
+        }
+      ]
+    },
+    "ja": {
+      "type": "常設市場と定期市",
+      "duration": "45〜90分",
+      "terrain": "屋根付きの市場通路と市の日の屋外通り",
+      "discovery": "ひと回りすると、海の魚介と山で採れる山菜やキノコが並ぶ様子が見られます。同じ品を二、三軒で見比べると、量や下ごしらえが異なり、その場で食べるものと持ち帰るものを選びやすくなります。",
+      "faq": [
+        {
+          "q": "定期市は何日に立ちますか？",
+          "a": "4日、9日、14日、19日、24日、29日です。それ以外の日も、各店の営業時間に合わせて常設店を訪ねられます。"
+        },
+        {
+          "q": "雨の日はどこから回るとよいですか？",
+          "a": "南門5ギルから屋根のある常設市場の通路へ。市の日の屋外の露店は小降りになってから回り、降り続くなら屋内の店を見て回りましょう。"
+        },
+        {
+          "q": "昼食と買い物の順はどうするとよいですか？",
+          "a": "入口からまずひと回りし、食べる店と買う品を決めましょう。座って昼食を取った後、帰り道に買い物をすると長く荷物を持ち歩かずに済みます。"
+        },
+        {
+          "q": "農産物を買う前に何を聞けばよいですか？",
+          "a": "袋当たりか重さ当たりの値段かを尋ねましょう。必要な量と包み方は支払い前に伝えてください。"
+        }
+      ]
+    }
+  },
+  "namdaecheon-ecological-trail": {
+    "ko": {
+      "type": "하구 갈대밭 생태 관찰로",
+      "duration": "30~60분",
+      "terrain": "데크 통로와 강변의 돌출 전망대",
+      "discovery": "낙산대교 가까이에서 물길의 방향을 확인한 뒤 데크를 걸으면, 갈대가 시야를 가리는 구간과 물이 크게 열리는 전망대가 번갈아 나타납니다. 바람 부는 날에는 전망대 한 곳에 잠시 멈춰 갈대 윗부분이 움직이는 방향과 강 수면에 생기는 물결을 비교해 보세요.",
+      "faq": [
+        {
+          "q": "남대천의 어느 구간을 검색해야 하나요?",
+          "a": "양양읍 조산리 86-8 또는 남대천 생태관찰로를 고르세요. 남대천 전체를 검색하면 상류의 다른 산책로나 도로가 표시될 수 있습니다."
+        },
+        {
+          "q": "유모차나 휠체어로 처음 몇 구간을 볼 수 있나요?",
+          "a": "공식 무장애 안내에는 입구까지 턱이 없는 접근로가 나옵니다. 넓은 전망대까지 가서 되돌아오는 동선을 잡고, 현장 통로 상태와 돌아설 공간을 보며 이동하세요."
+        },
+        {
+          "q": "새를 보려면 어디에서 기다릴까요?",
+          "a": "강 쪽으로 나온 전망대에서 통행을 비켜 조용히 물가를 바라보세요. 새를 따라 데크 밖으로 들어가기보다 망원경을 쓰면 됩니다."
+        },
+        {
+          "q": "걷는 시간을 줄이려면 어디서 돌아설까요?",
+          "a": "조산리 입구에서 첫 번째로 이용할 수 있는 강 쪽 전망대를 목표로 삼으세요. 갈대 사이 통로와 열린 수면을 모두 본 뒤 들어온 데크로 돌아오면 됩니다."
+        }
+      ]
+    },
+    "zh": {
+      "type": "河口芦苇荡生态步道",
+      "duration": "30–60 分钟",
+      "terrain": "木栈道与伸向河岸的观景平台",
+      "discovery": "在洛山大桥附近先辨清河水流向，再走上木栈道，视线会在密集芦苇和开阔河面的平台之间交替。起风时，可在一个观景台停一会儿，对照芦苇尖摆动的方向和河面泛起的涟漪。",
+      "faq": [
+        {
+          "q": "地图上要搜南大川的哪一段？",
+          "a": "选择襄阳邑造山里 86-8 或南大川生态观察步道。只搜南大川可能会出现上游的其他步道或道路。"
+        },
+        {
+          "q": "婴儿车或轮椅能走前面几段吗？",
+          "a": "官方无障碍指南列出的入口通道没有台阶。可按走到一处较宽的平台就折返的方式安排，现场留意路面和转身空间。"
+        },
+        {
+          "q": "想看水鸟，在哪里等？",
+          "a": "在伸向河岸的平台上给行人让出通道，安静观察水边。用望远镜看，避免追着鸟离开栈道。"
+        },
+        {
+          "q": "想少走一点，应在哪里折返？",
+          "a": "从造山里入口走到遇到的第一个可使用的河景平台。看过芦苇栈道和开阔河面后，沿来时的栈道返回。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Estuary reedbed boardwalk",
+      "duration": "30–60 minutes",
+      "terrain": "Boardwalk with projecting river platforms",
+      "discovery": "Use Naksan Bridge to orient yourself before stepping onto the boardwalk, where tall reeds and open river views alternate. On a breezy day, pause at a platform and compare the direction of the moving reed tops with the ripples forming on the water.",
+      "faq": [
+        {
+          "q": "Which stretch of the Namdaecheon should I put in my map?",
+          "a": "Choose Josan-ri 86-8 in Yangyang-eup or Namdaecheon Ecological Trail. Searching for the stream by itself can bring up other roads or paths farther upstream."
+        },
+        {
+          "q": "Can I visit the first stretch with a stroller or wheelchair?",
+          "a": "The official accessibility guide lists a step-free approach to the entrance. Plan to turn around at a broad platform, and check the surface and room to turn as you go."
+        },
+        {
+          "q": "Where should I wait to watch birds?",
+          "a": "Find a projecting river platform, leave room for people to pass and quietly watch the river edge. Use binoculars instead of following birds off the boardwalk."
+        },
+        {
+          "q": "Where should I turn back for a short walk?",
+          "a": "From the Josan-ri entrance, aim for the first river-facing platform open to visitors. Once you've seen both the reed-lined path and the open water, retrace the same boardwalk."
+        }
+      ]
+    },
+    "ja": {
+      "type": "河口のヨシ原を歩く自然観察路",
+      "duration": "30〜60分",
+      "terrain": "木道と川側に張り出す展望デッキ",
+      "discovery": "洛山大橋近くで川の流れる向きを確かめてから木道に入ると、ヨシの壁と水面が開ける展望台が交互に現れます。風がある日はデッキに立ち止まり、ヨシの穂が揺れる向きと水面に立つさざ波を見比べてみましょう。",
+      "faq": [
+        {
+          "q": "地図では南大川のどこを探せばよいですか？",
+          "a": "襄陽邑造山里86-8か南大川生態観察路を選びましょう。川の名前だけで検索すると、上流の別の歩道や道路が出ることがあります。"
+        },
+        {
+          "q": "ベビーカーや車椅子で最初の区間を見られますか？",
+          "a": "公式のバリアフリー案内では入口まで段差のない通路が紹介されています。広いデッキで折り返す計画にし、路面の状態と方向転換の余地を見ながら進みましょう。"
+        },
+        {
+          "q": "水鳥を見るにはどこで待てばよいですか？",
+          "a": "川に張り出したデッキで通行の邪魔にならない位置から静かに水辺を観察しましょう。木道を外れて鳥を追わず、双眼鏡を使うとよいでしょう。"
+        },
+        {
+          "q": "短い散歩ならどこで折り返しますか？",
+          "a": "造山里の入口から、利用できる最初の川側展望台を目指しましょう。ヨシ原の小道と開けた水面を見たら、同じ木道を戻ります。"
+        }
+      ]
+    }
+  },
+  "osaek-mineral-spring": {
+    "ko": {
+      "type": "계곡의 천연 약수터",
+      "duration": "20–40분",
+      "terrain": "마을길과 계곡 보행로, 물가의 노출 암반",
+      "discovery": "약수터에서는 계곡 물길과 바위 틈에서 솟아나는 약수를 한자리에서 볼 수 있습니다. 가까이 다가서기보다 보행로에서 두 물길이 만나는 모습을 살펴보세요.",
+      "faq": [
+        {
+          "q": "약수터와 오색온천은 같은 곳인가요?",
+          "a": "약수터는 계곡의 광천수 지점이고 온천은 별도의 방문지입니다. 지도에서 오색약수터를 선택하세요."
+        },
+        {
+          "q": "일행 일부가 산행을 하지 않아도 함께 갈 수 있나요?",
+          "a": "약수와 마을길만 보고 약수길로 돌아오세요. 산행을 원하는 일행은 안내판에서 주전골 방향을 확인하면 됩니다."
+        },
+        {
+          "q": "물을 담아 갈 수 있나요?",
+          "a": "채수 장소의 검사 결과와 이용 안내를 먼저 읽고 현장 지시에 따르세요. 마실 물은 별도로 가져가세요."
+        },
+        {
+          "q": "물가에 내려가지 않고 무엇을 볼 수 있나요?",
+          "a": "보행로에서 물이 흐르는 홈과 그 옆에 드러난 바위를 함께 보세요. 가까운 사진은 줌을 이용하세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "山谷天然矿泉",
+      "duration": "20–40 分钟",
+      "terrain": "村道与山谷步道，水边有裸露岩床",
+      "discovery": "站在步道上，可以同时看见山溪水流和从石缝涌出的矿泉。留意两股水在岩床相遇的位置。",
+      "faq": [
+        {
+          "q": "药水泉和五色温泉是同一个地方吗？",
+          "a": "药水泉是山溪旁的矿泉，温泉是另一处目的地。导航时选择“五色药水泉”。"
+        },
+        {
+          "q": "同行的人不爬山，也适合来吗？",
+          "a": "看完矿泉和村道就可沿药水路返回。想徒步的同行者可在导览牌确认铸钱谷方向。"
+        },
+        {
+          "q": "能装泉水带走吗？",
+          "a": "先看取水点公示的检测结果与取水规定，按现场要求操作。饮用水请另外备好。"
+        },
+        {
+          "q": "不到水边，有什么值得看？",
+          "a": "从步道看溪水冲出的岩槽和旁边裸露的岩床。想拍细节可以用变焦。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Natural mineral spring in a valley",
+      "duration": "20–40 minutes",
+      "terrain": "Village lanes and a valley walkway, with exposed rock at the water’s edge",
+      "discovery": "The walkway gives you a view of the brook and the mineral water emerging from cracks in the rock. Look for where the two flows meet across the streambed.",
+      "faq": [
+        {
+          "q": "Is this the same place as Osaek Hot Springs?",
+          "a": "The mineral spring is by the brook. The hot springs are a separate stop. Select Osaek Mineral Spring on your map."
+        },
+        {
+          "q": "Can I come with someone who does not want to hike?",
+          "a": "See the spring and village lanes, then return to Yaksu-gil. Hikers in the group can check the signboard for the route to Jujeongol."
+        },
+        {
+          "q": "Can I fill a bottle at the spring?",
+          "a": "Read the posted test results and collection instructions first and follow the signage. Bring your own drinking water."
+        },
+        {
+          "q": "What can I see without going down to the water?",
+          "a": "From the walkway, look for the grooves shaped by the brook beside the exposed rock. Zoom in to photograph the details."
+        }
+      ]
+    },
+    "ja": {
+      "type": "渓谷の天然鉱泉",
+      "duration": "20～40分",
+      "terrain": "集落の道と渓谷の遊歩道。水辺には露出した岩盤",
+      "discovery": "遊歩道からは、沢の流れと岩の割れ目から湧く鉱泉を同時に眺められます。二つの流れが岩盤で合わさる場所を探してみましょう。",
+      "faq": [
+        {
+          "q": "五色温泉と同じ場所ですか？",
+          "a": "薬水は沢沿いの鉱泉です。温泉は別の立ち寄り先なので、地図では五色薬水を選びましょう。"
+        },
+        {
+          "q": "登山をしない同行者と一緒に行けますか？",
+          "a": "鉱泉と集落の道を見てヤクスギルへ戻れます。歩き足りない人は案内板で鋳銭谷方面を確認しましょう。"
+        },
+        {
+          "q": "湧き水を持ち帰れますか？",
+          "a": "採水場所に掲示された検査結果と利用案内を読み、現地の表示に従いましょう。飲み水は別に持参してください。"
+        },
+        {
+          "q": "水辺に下りなくても見どころはありますか？",
+          "a": "遊歩道から沢の流れでできた溝と、その横の岩盤を一緒に観察できます。細部の写真はズームで撮りましょう。"
+        }
+      ]
+    }
+  },
+  "jujeongol-valley": {
+    "ko": {
+      "type": "설악산 계곡 탐방로",
+      "duration": "왕복 2시간에 관람 시간 추가",
+      "terrain": "완만한 초입, 목재 데크, 계곡 안쪽의 계단",
+      "discovery": "선녀탕에서는 물과 바위를 가까이 보고, 금강문 쪽에서는 암벽 사이로 좁아지는 골짜기의 형태를 살펴보세요. 주전골이라는 이름에는 이곳에서 엽전을 만들었다는 전설이 전해집니다.",
+      "faq": [
+        {
+          "q": "왕복 거리는 어느 정도인가요?",
+          "a": "약수터탐방지원센터에서 용소폭포탐방지원센터까지 편도 3.2km입니다. 같은 길로 돌아오면 6.4km로, 공단은 왕복 2시간을 안내합니다."
+        },
+        {
+          "q": "짧게 걷고 싶다면 어디서 돌아서면 좋나요?",
+          "a": "오색약수터 쪽 초입을 걸으며 첫 목재 데크 구간을 즐기세요. 계단이 부담스러워지기 전에 돌아서도 계곡 풍경을 볼 수 있습니다."
+        },
+        {
+          "q": "흘림골 입구로 가도 같은 산책이 되나요?",
+          "a": "흘림골은 도로변의 별도 출발점에서 시작하는 일방통행 코스입니다. 약수터에서 출발하려면 오색약수터탐방지원센터로 가세요."
+        },
+        {
+          "q": "비가 많이 온 뒤에도 들어갈 수 있나요?",
+          "a": "공단 탐방로 통제 공지와 입구 안내를 먼저 확인하세요. 통제 시에는 계곡 진입 대신 오색 마을에서 일정을 조정하세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "雪岳山山谷步道",
+      "duration": "往返约 2 小时，另留观景时间",
+      "terrain": "起点坡度较缓，有木栈道，深入山谷后有台阶",
+      "discovery": "到仙女汤看水与岩石相接，再往金刚门看两侧崖壁如何收窄谷地。铸钱谷得名于在谷中铸造铜钱的传说。",
+      "faq": [
+        {
+          "q": "往返距离有多长？",
+          "a": "五色药水泉探访支援中心到龙沼瀑布探访支援中心单程 3.2 公里。原路往返 6.4 公里，国立公园公团给出的步行时间约为 2 小时。"
+        },
+        {
+          "q": "只想走一小段，从哪里折返？",
+          "a": "从五色药水泉一侧入口走到前段木栈道。觉得台阶吃力前就折返，也能欣赏溪谷。"
+        },
+        {
+          "q": "从流林谷入口出发是同一条路线吗？",
+          "a": "流林谷从公路旁的另一处起点出发，是单向步道。从药水泉出发要前往五色药水泉探访支援中心。"
+        },
+        {
+          "q": "大雨后还能进谷吗？",
+          "a": "先看公园步道管制公告和入口标牌。步道封闭时，改在五色村安排行程。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Valley trail in Seoraksan National Park",
+      "duration": "About 2 hours round trip, plus time for stops",
+      "terrain": "A gentle start, sections of wooden boardwalk and steps farther into the valley",
+      "discovery": "At Seonnyeotang, look closely at the water against the rock, then see how the cliffs draw together near Geumgangmun. A local story links the name Jujeongol to coins once cast in the valley.",
+      "faq": [
+        {
+          "q": "How far is the round trip?",
+          "a": "It is 3.2 km one way from Mineral Spring Trail Support Center to Yongsopokpo Trail Support Center. Returning the same way makes it 6.4 km, which the park service estimates at two hours."
+        },
+        {
+          "q": "Where should I turn around for a short walk?",
+          "a": "Enter by Osaek Mineral Spring and follow the first stretch of boardwalk. You can see the valley and turn back before the steps become tiring."
+        },
+        {
+          "q": "Is the Heullimgol entrance the same walk?",
+          "a": "Heullimgol starts at a separate roadside trailhead and runs one way. For the spring-side walk, start at Osaek Mineral Spring Trail Support Center."
+        },
+        {
+          "q": "Can I enter after heavy rain?",
+          "a": "Read the park’s access notices and the signs at the entrance. If the trail is closed, adjust your plans in Osaek village."
+        }
+      ]
+    },
+    "ja": {
+      "type": "雪岳山国立公園の渓谷歩道",
+      "duration": "往復約2時間に見学時間を追加",
+      "terrain": "入口付近は緩斜面、途中に木道、渓谷の奥には階段",
+      "discovery": "仙女湯で水と岩が接するところを眺め、金剛門付近では崖が両側から谷を狭める地形を見ましょう。鋳銭谷の名には、この谷で銅銭を鋳造したという伝承があります。",
+      "faq": [
+        {
+          "q": "往復でどのくらい歩きますか？",
+          "a": "薬水探訪支援センターから龍沼瀑布探訪支援センターまでは片道3.2kmです。同じ道を戻ると6.4kmで、公団の目安は往復2時間です。"
+        },
+        {
+          "q": "短時間ならどこで折り返せばよいですか？",
+          "a": "五色薬水側の入口から手前の木道まで歩きましょう。階段が負担になる前に引き返しても渓谷を楽しめます。"
+        },
+        {
+          "q": "フルリムゴル渓谷入口から同じ道を歩けますか？",
+          "a": "フルリムゴル渓谷は道路沿いの別の入口から始まる一方通行のコースです。薬水側から歩くなら五色薬水探訪支援センターへ向かいましょう。"
+        },
+        {
+          "q": "大雨の後も入れますか？",
+          "a": "公園公団の通行規制と入口の掲示を先に確認しましょう。閉鎖中は五色の集落で行程を調整してください。"
+        }
+      ]
+    }
+  },
+  "heullimgol-valley": {
+    "ko": {
+      "type": "일방통행 산악 계곡 탐방로",
+      "duration": "공단 기준 편도 2시간 30분, 하산 및 이동 시간 별도",
+      "terrain": "가파른 오르내림과 계단이 있는 산길",
+      "discovery": "여심폭포 쪽에서는 절벽을 타고 흐르는 물이 눈에 들어오고, 등선대에서는 겹겹이 이어지는 암릉이 보입니다. 골짜기 가까이에서 본 바위와 높은 곳에서 본 능선을 비교하며 걸어보세요.",
+      "faq": [
+        {
+          "q": "예약 철에는 언제까지 신청하나요?",
+          "a": "10~11월 예약제 기간에는 공단 예약 시스템에서 방문 전날 14:00까지 신청하세요."
+        },
+        {
+          "q": "출발점에 차를 세울 수 있나요?",
+          "a": "44번 국도변에는 주차할 수 없습니다. 오색마을 주차장을 이용하고 탐방지원센터까지 이동편을 준비하세요."
+        },
+        {
+          "q": "용소폭포 삼거리에서 출발점으로 되돌아갈 수 있나요?",
+          "a": "흘림골 구간은 일방통행입니다. 삼거리부터는 당일 개방된 하산로와 교통편을 이용하세요."
+        },
+        {
+          "q": "예약 시간에 맞췄는데 기상특보가 발효되면 어떻게 하나요?",
+          "a": "기상특보가 발효되거나 통제 중이면 걷기를 시작하지 마세요. 탐방 중에는 공단 안내에 따라 하산하세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "单向山地峡谷步道",
+      "duration": "公园给出的单程时间为 2 小时 30 分钟，另计下山与接驳",
+      "terrain": "有陡坡及台阶的山路",
+      "discovery": "在女心瀑布一带看水贴着岩壁流下，在登仙台看层叠的岩脊。一路比较谷底的近景和高处的山脊轮廓。",
+      "faq": [
+        {
+          "q": "预约季最晚什么时候预约？",
+          "a": "10–11 月实行预约，请在到访前一天下午 14:00 前通过国立公园预约系统办理。"
+        },
+        {
+          "q": "起点旁边能停车吗？",
+          "a": "44 号国道沿线禁止停车。把车停在五色村停车场，再安排前往探访支援中心的交通。"
+        },
+        {
+          "q": "到龙沼瀑布岔路口后可以走回起点吗？",
+          "a": "流林谷段是单向步道。从岔路口沿当天开放的下山路线走，并提前安排接驳。"
+        },
+        {
+          "q": "预约成功后遇到气象警报怎么办？",
+          "a": "遇气象警报或步道管制时不要进山。已在步道上时，按公园公团指示下山。"
+        }
+      ]
+    },
+    "en": {
+      "type": "One-way mountain valley trail",
+      "duration": "Park estimate: 2 hours 30 minutes one way, plus onward descent and transport",
+      "terrain": "Mountain trail with steep climbs, descents and steps",
+      "discovery": "Near Yeosimpokpo Falls, look at water flowing down the rock face. At Deungseondae, compare the layered ridges with the rock formations you saw from inside the valley.",
+      "faq": [
+        {
+          "q": "When is the booking deadline in reservation season?",
+          "a": "In October and November, book through the national park system by 14:00 the day before your visit."
+        },
+        {
+          "q": "Can I park at the starting point?",
+          "a": "There is no parking along National Route 44. Use the Osaek village parking lot and arrange a ride to the trail support center."
+        },
+        {
+          "q": "Can I retrace my steps from the Yongsopokpo Falls junction?",
+          "a": "The Heullimgol section is one way. At the junction, follow the open exit route and use the transport you arranged in advance."
+        },
+        {
+          "q": "What if there is a weather alert after I book?",
+          "a": "Do not set out under a weather alert or trail closure. If already on the trail, follow the park service’s instructions for descending."
+        }
+      ]
+    },
+    "ja": {
+      "type": "一方通行の山岳渓谷歩道",
+      "duration": "公園公団の目安は片道2時間30分。下山・移動時間は別",
+      "terrain": "急な上り下りと階段のある山道",
+      "discovery": "ヨシム滝付近では岩壁を伝う水が見え、登仙台では岩稜が幾重にも重なります。谷から間近に見た岩と、高い場所から見渡す稜線を見比べましょう。",
+      "faq": [
+        {
+          "q": "予約制の時期はいつまでに申し込みますか？",
+          "a": "10～11月の予約制期間は、訪問前日の14:00までに国立公園の予約システムから申し込んでください。"
+        },
+        {
+          "q": "出発地点のそばに駐車できますか？",
+          "a": "国道44号沿いは駐車禁止です。五色の集落にある駐車場を使い、探訪支援センターまでの移動手段を手配しましょう。"
+        },
+        {
+          "q": "龍沼瀑布の分岐点から出発地点に戻れますか？",
+          "a": "フルリムゴル渓谷の区間は一方通行です。分岐点からは当日開いている下山ルートを使い、事前に手配した交通手段で移動しましょう。"
+        },
+        {
+          "q": "予約後に気象警報が出たらどうしますか？",
+          "a": "気象警報が出ている場合や通行規制中は入山しないでください。歩行中は公園公団の案内に沿って下山しましょう。"
+        }
+      ]
+    }
+  },
+  "micheongol-recreational-forest": {
+    "ko": {
+      "type": "국립 자연휴양림과 통일신라 절터",
+      "duration": "입구와 계곡 초입 1–2시간",
+      "terrain": "계곡 옆 숲길과 야외 석조 유적 관람 동선",
+      "discovery": "선림원지에서는 석탑이 서 있는 자리와 주변 산비탈을 한눈에 보며 산중 사찰이 들어섰던 공간을 가늠할 수 있습니다. 이어 골짜기로 들어가면 같은 산비탈에서 흘러내리는 물과 숲을 가까이에서 볼 수 있습니다.",
+      "faq": [
+        {
+          "q": "양양에서 버스로 올 수 있나요?",
+          "a": "양양시외버스터미널에서 갈천 방면 버스로 휴양림 입구 정류장에 내리면 매표소까지 약 1km를 걷습니다. 출발 전 가는 편과 돌아오는 편을 함께 확인하세요."
+        },
+        {
+          "q": "짧게 방문할 때 무엇부터 보면 좋나요?",
+          "a": "입구 쪽 선림원지에서 돌 유물을 보고, 계곡 초입의 열린 길을 따라 산책한 뒤 돌아오세요."
+        },
+        {
+          "q": "계곡 산책만 할 때도 숙박을 예약하나요?",
+          "a": "당일 관람은 입장 안내를 따르세요. 객실이나 야영장을 이용할 때 숲나들e에서 해당 시설을 따로 예약합니다."
+        },
+        {
+          "q": "어린이와 돌 유물을 볼 때 무엇을 지켜야 하나요?",
+          "a": "관람로에서 탑과 주변 돌의 차이를 찾아보세요. 돌 위에 올라가거나 조각을 만지지 않도록 아이와 함께 이동하세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "国立自然休养林与统一新罗寺院遗址",
+      "duration": "入口及溪谷前段约 1–2 小时",
+      "terrain": "沿溪谷的林道与露天石刻遗址参观路线",
+      "discovery": "在禅林院遗址把石塔和背后的山坡一起看，能体会昔日山寺如何利用谷地。接着进谷，近看同一侧山坡下汇聚的溪水和林木。",
+      "faq": [
+        {
+          "q": "从襄阳可以坐公交来吗？",
+          "a": "在襄阳长途汽车站搭乘往葛川方向的公交，在休养林入口下车，再走约 1 公里到售票处。出发前一并查好来回班次。"
+        },
+        {
+          "q": "时间不多，先看哪里？",
+          "a": "先看入口一带禅林院遗址的石刻，再沿溪谷前段开放的林道走一小段后返回。"
+        },
+        {
+          "q": "只进谷散步也要预约住宿吗？",
+          "a": "当日游按现场入园指引办理。使用客房或营地时，再通过韩国森林休养预约平台预订对应设施。"
+        },
+        {
+          "q": "带孩子看石刻时要注意什么？",
+          "a": "带孩子在参观路线上辨认石塔与周围石构件的差别，避免攀爬或触摸石雕。"
+        }
+      ]
+    },
+    "en": {
+      "type": "National recreational forest and Unified Silla temple site",
+      "duration": "1–2 hours around the entrance and lower valley",
+      "terrain": "Woodland paths beside the stream and an outdoor route around stone relics",
+      "discovery": "At Seollimwon, take in the pagoda and the hillside together to see how a mountain temple fitted into the valley. Continue upstream to see the woodland and water draining from that same slope.",
+      "faq": [
+        {
+          "q": "Can I get there by bus from Yangyang?",
+          "a": "Take a Galcheon-bound bus from Yangyang Intercity Bus Terminal to the recreation forest entrance. The ticket office is about 1 km on foot from the stop. Check both outbound and return services before leaving."
+        },
+        {
+          "q": "What should I see first on a short visit?",
+          "a": "Start with the stone relics at Seollimwon near the entrance, then take a short walk on the open trail beside the stream before turning back."
+        },
+        {
+          "q": "Do I need a lodging reservation for a day walk?",
+          "a": "Follow the day-entry instructions for a walk. Use Forest Trip to book a cabin or campsite separately if you are staying overnight."
+        },
+        {
+          "q": "How can children explore the stone relics?",
+          "a": "From the visitor path, look together for differences between the pagoda and the nearby stonework. Keep children off the stones and away from the carved surfaces."
+        }
+      ]
+    },
+    "ja": {
+      "type": "国立自然休養林と統一新羅の寺院跡",
+      "duration": "入口と渓谷手前で1～2時間",
+      "terrain": "渓谷沿いの林道と屋外の石造遺物見学路",
+      "discovery": "禅林院跡では石塔と背後の斜面を一緒に眺めると、山寺が谷の地形を生かしていた様子が分かります。谷へ進むと、同じ斜面から流れ込む沢と林を間近に見られます。",
+      "faq": [
+        {
+          "q": "襄陽からバスで行けますか？",
+          "a": "襄陽市外バスターミナルからカルチョン方面のバスに乗り、休養林入口で降りて券売所まで約1km歩きます。往復の時刻を事前に確認しましょう。"
+        },
+        {
+          "q": "時間が短いときはどこから回ればよいですか？",
+          "a": "入口近くの禅林院跡で石造遺物を見学し、渓谷手前の開放されている林道を少し歩いて折り返しましょう。"
+        },
+        {
+          "q": "散策だけでも宿泊の予約が必要ですか？",
+          "a": "日帰りは入場案内に従ってください。客室やキャンプ場を使う場合は、森林休養予約サイトから別途予約しましょう。"
+        },
+        {
+          "q": "子どもと石造遺物を見るときの注意点は？",
+          "a": "見学路から石塔と周辺の石材の違いを一緒に探しましょう。石に登ったり、彫刻に触れたりしないようにしてください。"
+        }
+      ]
+    }
+  },
+  "hangyeryeong-pass": {
+    "ko": {
+      "type": "설악산을 넘는 도로 고개",
+      "duration": "15–30분 (휴게소 정차)",
+      "terrain": "주차 구역과 지정 보행 공간, 주변은 급경사 산자락",
+      "discovery": "같은 자리에서 가까운 산비탈이 낮아지는 지점과 그 뒤로 이어지는 능선을 번갈아 보면 왜 도로가 여기를 넘는지 이해하기 쉽습니다. 오색에서 올라올 때는 물길을 따라 이어지던 계곡 풍경이 고개에서 여러 능선이 겹친 풍경으로 바뀝니다.",
+      "faq": [
+        {
+          "q": "내비게이션에 어떤 이름을 넣나요?",
+          "a": "휴게소에 정차하려면 한계령휴게소를 선택하세요. 양양 쪽에서는 같은 고개를 오색령이라고도 부릅니다."
+        },
+        {
+          "q": "산행을 하지 않아도 들를 수 있나요?",
+          "a": "지정 주차 구역에서 차를 세우고 허용된 보행 공간에서 고개와 능선을 보세요. 등산로 진입은 별도의 일정으로 잡으세요."
+        },
+        {
+          "q": "안개가 심하면 사진을 어디서 찍나요?",
+          "a": "시야가 흐릴 때는 도로변에 정차하지 말고 지정 주차 구역이나 휴게소에서만 쉬세요. 능선 사진은 시야가 트이는 날에 남기는 편이 좋습니다."
+        },
+        {
+          "q": "고개가 열려 있으면 휴게소도 이용할 수 있나요?",
+          "a": "고개를 지나가는 도로의 통행과 휴게소 매장 영업은 별개입니다. 식사나 구매가 목적이면 매장 영업 시간을 따로 보세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "翻越雪岳山的公路山口",
+      "duration": "15–30 分钟（休息站停车）",
+      "terrain": "指定停车与步行区域，周边为陡峭山坡",
+      "discovery": "从同一处交替观察近处山坡的低点和后方连续的山脊，就能看懂公路为何从这里翻山。从五色村开上来，沿溪山谷的近景在山口展开成重叠的山脊。",
+      "faq": [
+        {
+          "q": "地图上应搜哪个名字？",
+          "a": "停车休息请选“寒溪岭休息站”。在襄阳一侧，同一个山口也叫五色岭。"
+        },
+        {
+          "q": "不登山也能停下来看看吗？",
+          "a": "在指定车位停车，从允许步行的区域看山口和山脊。若要登山，另作徒步安排。"
+        },
+        {
+          "q": "浓雾时在哪里拍照？",
+          "a": "能见度低时勿在公路边临时停车，只在指定停车区或休息站停留。山脊照片留到视野开阔的时候拍。"
+        },
+        {
+          "q": "山口通车就能使用休息站吗？",
+          "a": "道路通行与休息站商家营业各有安排。以用餐或购物为目的，请另查商家时间。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Road pass across Seoraksan",
+      "duration": "15–30 minutes at the rest area",
+      "terrain": "Designated parking and pedestrian areas beside steep mountainsides",
+      "discovery": "Compare the low point on the near slope with the ridge rising behind it to see why the road crosses here. Coming up from Osaek, the close views along the stream valley open into overlapping ridges at the pass.",
+      "faq": [
+        {
+          "q": "Which name should I enter on the map?",
+          "a": "For a stop, select Hangyeryeong Rest Area. On the Yangyang side, the same pass is also called Osaengnyeong."
+        },
+        {
+          "q": "Can I stop without going on a hike?",
+          "a": "Park in a designated space and look across the pass from the permitted walking area. Plan entry to hiking trails as a separate activity."
+        },
+        {
+          "q": "Where should I stop if the pass is foggy?",
+          "a": "When visibility is poor, stop only in a designated parking area or rest area. Keep the shoulder clear and save ridge photos for a clear day."
+        },
+        {
+          "q": "Does an open road mean the rest area shops are open?",
+          "a": "Road access and shop hours are separate. Check shop hours if you are counting on a stop for food or supplies."
+        }
+      ]
+    },
+    "ja": {
+      "type": "雪岳山を越える道路の峠",
+      "duration": "15～30分（休憩所に立ち寄る場合）",
+      "terrain": "指定駐車区画と歩行区域。周囲は急斜面",
+      "discovery": "手前の斜面が低くなる場所と背後の稜線を見比べると、なぜ道路がここを越えるのか分かります。五色から上がると、沢沿いの近い景色が峠で幾重にも重なる稜線へと変わります。",
+      "faq": [
+        {
+          "q": "地図ではどの名前で検索すればよいですか？",
+          "a": "車を止めるなら寒渓嶺休憩所を選びましょう。襄陽側では同じ峠を五色嶺とも呼びます。"
+        },
+        {
+          "q": "登山をせずに立ち寄れますか？",
+          "a": "指定区画に駐車し、歩行可能な場所から峠と稜線を眺めましょう。登山道に入る場合は別の行程として計画してください。"
+        },
+        {
+          "q": "霧が濃い場合はどこで停車しますか？",
+          "a": "視界が悪いときは路肩に停車せず、指定駐車場か休憩所だけを使いましょう。稜線の撮影は視界が開けた日に向いています。"
+        },
+        {
+          "q": "道路が通行できれば休憩所の店も開いていますか？",
+          "a": "道路の通行と店の営業時間は別です。食事や買い物が目的なら、店の営業時間を確認しましょう。"
+        }
+      ]
+    }
+  },
+  "jinjeonsa-temple-site": {
+    "ko": {
+      "type": "통일신라 사찰 터의 국보 석탑",
+      "duration": "20–40분",
+      "terrain": "야외 관람로와 지정 관람 구역",
+      "discovery": "먼저 상층으로 갈수록 좁아지는 지붕돌을 보며 탑의 윤곽을 읽어보세요. 아래 기단과 위 기단의 인물을 차례로 비교하면 층마다 다르게 표현한 불교 조각을 볼 수 있습니다.",
+      "faq": [
+        {
+          "q": "삼층석탑과 승탑은 같은 유적인가요?",
+          "a": "별개의 유적입니다. 삼층석탑을 먼저 보려면 지도에서 둔전리 100-2의 삼층석탑을 선택하세요."
+        },
+        {
+          "q": "조각을 어느 순서로 보면 좋을까요?",
+          "a": "기단 아랫단의 천인상부터 보고 윗단의 팔부중상으로 시선을 옮겨보세요. 관람로를 따라 방향을 바꿔 여러 면을 비교하세요."
+        },
+        {
+          "q": "비가 오면 어디서 관람하나요?",
+          "a": "석탑은 야외 유적입니다. 비에 젖은 바닥을 피하며 관람로에서 보고, 오래 머물기 어려우면 낙산사 등 다른 방문 일정과 시간을 바꾸세요."
+        },
+        {
+          "q": "어디까지 다가가서 사진을 찍을 수 있나요?",
+          "a": "출입선 밖 관람로에서 촬영하세요. 기단 조각은 망원이나 줌을 쓰면 돌에 손을 대지 않고도 자세히 담을 수 있습니다."
+        }
+      ]
+    },
+    "zh": {
+      "type": "统一新罗寺址的国宝石塔",
+      "duration": "20–40 分钟",
+      "terrain": "露天参观步道与指定观览区",
+      "discovery": "先看屋盖石逐层收窄形成的塔身轮廓。再从下层基座看到上层基座，比较佛教人物雕刻在两层的不同表现。",
+      "faq": [
+        {
+          "q": "三层石塔和僧塔是同一件遗存吗？",
+          "a": "两者是不同遗存。先看三层石塔时，请导航至屯田里 100-2 的三层石塔。"
+        },
+        {
+          "q": "看基座雕刻有什么顺序？",
+          "a": "先找下层基座的天人像，再看上层的八部众像。沿参观步道换几个方向比较不同立面的雕刻。"
+        },
+        {
+          "q": "下雨时在哪里参观？",
+          "a": "石塔位于露天。沿指定步道参观并避开湿滑处，雨天不便久留时可与洛山寺等其他行程对调时段。"
+        },
+        {
+          "q": "拍细节时能走多近？",
+          "a": "在线外的参观步道拍摄。用长焦或变焦取下基座雕刻细节，无需靠近触摸石刻。"
+        }
+      ]
+    },
+    "en": {
+      "type": "National Treasure stone pagoda at a Unified Silla temple site",
+      "duration": "20–40 minutes",
+      "terrain": "Outdoor path and designated viewing areas",
+      "discovery": "Start with the profile of the pagoda and notice how the stone roofs narrow from one story to the next. Lower your gaze to compare the figures on the two tiers of the base and see how the carving changes from lower to upper tier.",
+      "faq": [
+        {
+          "q": "Are the three-story pagoda and the monk’s stupa the same monument?",
+          "a": "They are separate monuments. For the three-story pagoda, start at the map listing for 100-2 Dunjeon-ri."
+        },
+        {
+          "q": "In what order should I look at the carvings?",
+          "a": "Look for the celestial figures on the lower tier, then the eight guardian figures on the upper tier. Move along the visitor path to compare different faces of the base."
+        },
+        {
+          "q": "Where can I view the pagoda if it rains?",
+          "a": "The pagoda stands outdoors. Stay on the visitor path and avoid slick patches. If rain cuts the visit short, swap the order of your stops with somewhere else on your itinerary, such as Naksansa."
+        },
+        {
+          "q": "How close can I get for detail photos?",
+          "a": "Photograph from the visitor path outside the boundary. Use a longer lens or zoom to capture the carvings without touching the stone."
+        }
+      ]
+    },
+    "ja": {
+      "type": "統一新羅の寺院跡に立つ国宝の石塔",
+      "duration": "20～40分",
+      "terrain": "屋外の見学路と指定観覧区域",
+      "discovery": "まず上の層ほど幅が狭くなる屋蓋石を見て、塔の輪郭をとらえましょう。次に視線を基壇へ下ろし、上下の段で仏教彫刻の人物表現がどう異なるかを比べてみましょう。",
+      "faq": [
+        {
+          "q": "三層石塔と僧塔は同じ遺構ですか？",
+          "a": "別々の遺構です。三層石塔を先に見るなら、地図で屯田里100-2の三層石塔を選んでください。"
+        },
+        {
+          "q": "基壇の彫刻はどんな順番で見るとよいですか？",
+          "a": "下段の天人像を見てから上段の八部衆像へ視線を移しましょう。見学路に沿って立つ位置を変え、各面を比べられます。"
+        },
+        {
+          "q": "雨の日はどこで見学しますか？",
+          "a": "石塔は屋外にあります。見学路で滑りやすい箇所を避け、長く見られない雨なら洛山寺など別の訪問先と順番を入れ替えましょう。"
+        },
+        {
+          "q": "細部を撮るためにどこまで近づけますか？",
+          "a": "境界線の外側にある見学路から撮影しましょう。望遠レンズやズームを使えば、石を触らずに基壇の彫刻を撮れます。"
+        }
+      ]
+    }
+  },
+  "songi-valley-forest": {
+    "ko": {
+      "type": "송이 생태 전시와 산림 체험 공간",
+      "duration": "전시와 짧은 숲 산책 1–2시간",
+      "terrain": "실내 전시와 숲 데크, 연못 주변 보행로",
+      "discovery": "송이생태관에서 버섯이 자라는 소나무 숲의 모습을 먼저 살펴보고, 밖으로 나가 실제 숲 가장자리를 걸어보세요. 모형에서 본 나무와 낙엽층을 현장에서 찾아보면 전시 내용이 산책과 이어집니다.",
+      "faq": [
+        {
+          "q": "어린이와 방문하면 무엇부터 볼까요?",
+          "a": "송이생태관을 먼저 보고 연못 쪽 목재 데크를 짧게 걸으세요. 전시에서 본 소나무를 밖에서 찾아보는 것도 좋습니다."
+        },
+        {
+          "q": "짚라인을 타려면 휴양림 방문과 별도로 준비할 것이 있나요?",
+          "a": "방문 날짜의 운영 공지, 예약 방법, 이용 조건을 별도로 확인하세요. 짚라인 이용료는 입장과 별도입니다."
+        },
+        {
+          "q": "비가 와도 실내에서 볼거리가 있나요?",
+          "a": "당일 열려 있는 송이생태관에서 숲 모형을 관람하세요. 비가 내리면 나무 데크가 미끄러울 수 있으니 열린 구간만 걷거나 실내 관람 위주로 일정을 잡으세요."
+        },
+        {
+          "q": "숙박을 예약했다면 어디로 가야 하나요?",
+          "a": "고노동길 98-65로 이동한 후 예약 안내에 적힌 접수와 객실 동선을 따라가세요. 전시 관람 시간은 숙박 체크인과 별도로 확인하세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "松茸生态展与森林体验区",
+      "duration": "看展加短程森林散步 1–2 小时",
+      "terrain": "室内展厅、林中栈道与池塘边步道",
+      "discovery": "先在松茸生态馆认识松茸生长的松林，再出门走到真实的林缘。把模型里的松树和落叶层与户外景象对照起来看。",
+      "faq": [
+        {
+          "q": "带小朋友去，先看什么？",
+          "a": "先看松茸生态馆，再走一小段通往池塘的木栈道。试着在室外找出展厅里刚见过的松树。"
+        },
+        {
+          "q": "想玩滑索，要另外准备什么？",
+          "a": "出发前单独查当日运营公告、预约方式及参与条件。滑索另外收费。"
+        },
+        {
+          "q": "下雨还能看室内展吗？",
+          "a": "当日展馆开放时，可在松茸生态馆看森林模型。雨天木栈道容易湿滑，只走开放路段，也可把行程集中在室内。"
+        },
+        {
+          "q": "订好住宿后该去哪里？",
+          "a": "导航至 Gonodong-gil 98-65 号，再按住宿通知办理登记和前往客房。展馆开放时间与住宿入住时间分开查询。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Matsutake ecology exhibits and forest recreation",
+      "duration": "1–2 hours for the exhibits and a short forest walk",
+      "terrain": "Indoor exhibits, forest boardwalks and paths beside the pond",
+      "discovery": "Start with the pine woodland display at the mushroom ecology center, then walk out along the edge of the real forest. Look for the pines and leaf litter you saw in the model to connect the exhibit with the walk.",
+      "faq": [
+        {
+          "q": "What should we see first with children?",
+          "a": "Start at the mushroom ecology center and take a short walk along the wooden boardwalk toward the pond. Look for the pines you saw in the display outside."
+        },
+        {
+          "q": "Do I need to plan the zip line separately?",
+          "a": "Check the operating notice, booking method and participation conditions for your date. The zip line has a separate charge."
+        },
+        {
+          "q": "What can I see indoors if it rains?",
+          "a": "Visit the forest model at the mushroom ecology center when the exhibit is open. If the boardwalk is wet, stick to open paths or make the indoor exhibits the focus of your visit."
+        },
+        {
+          "q": "Where should I go if I booked accommodation?",
+          "a": "Navigate to 98-65 Gonodong-gil, then follow your booking instructions for check-in and directions to the room. Check exhibit hours separately from your lodging check-in time."
+        }
+      ]
+    },
+    "ja": {
+      "type": "松茸の生態展示と森林体験施設",
+      "duration": "展示と短い森林散策で1～2時間",
+      "terrain": "屋内展示、林の木道、池沿いの遊歩道",
+      "discovery": "松茸生態館で松茸が育つ松林の様子を見てから、実際の林の縁を歩きましょう。模型にあった松と落ち葉の層を屋外でも探すと、展示と散策がつながります。",
+      "faq": [
+        {
+          "q": "子どもと一緒なら何から見るとよいですか？",
+          "a": "松茸生態館を見て、池へ向かう木道を少し歩きましょう。展示で見た松を屋外でも探してみてください。"
+        },
+        {
+          "q": "ジップラインは別に準備が必要ですか？",
+          "a": "訪問日の営業案内、予約方法、利用条件を別に確認しましょう。ジップラインは別料金です。"
+        },
+        {
+          "q": "雨でも屋内で見られるものはありますか？",
+          "a": "開館していれば、松茸生態館の森林模型を見学できます。ぬれた木道では開放区間だけを歩くか、屋内見学を中心にしましょう。"
+        },
+        {
+          "q": "宿泊を予約しました。どこへ向かえばよいですか？",
+          "a": "コノドンギル98-65へ向かい、予約案内の受付と客室への道順に従いましょう。展示の開館時間はチェックイン時間と別に確認してください。"
+        }
+      ]
+    }
+  },
+  "jumunjin-fish-market": {
+    "ko": {
+      "type": "항구 수산시장",
+      "duration": "45~75분, 식사 제외",
+      "terrain": "지붕 있는 통로와 물기 있는 바닥",
+      "discovery": "수조와 얼음 진열대를 지나 건어물 쪽으로 가면 한 어항의 물산이 바로 먹는 회와 집에 가져갈 저장 식품으로 나뉘는 모습을 볼 수 있습니다. 시장 밖 공용 보행 구역에서 어선을 보면 진열대가 항구와 이어진다는 점도 눈에 들어옵니다.",
+      "faq": [
+        {
+          "q": "회 가격을 어떻게 비교하나요?",
+          "a": "양과 손질비, 자리에서 먹을 때 추가 요금이 있는지 같은 기준으로 물어보세요."
+        },
+        {
+          "q": "아이스박스 없이 뭘 사기 좋나요?",
+          "a": "포장된 건어물을 살펴보고 이동 시간에 맞는 보관법을 상인에게 물어보세요."
+        },
+        {
+          "q": "시장만 볼 때 어디부터 들어가나요?",
+          "a": "시장길 38 쪽에서 들어가 수조가 있는 통로부터 둘러보세요."
+        },
+        {
+          "q": "시장 밖에서 배를 봐도 되나요?",
+          "a": "공용 보행 구역에 서서 보고 어민이 짐을 싣고 내리는 곳은 비켜 주세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "渔港水产市场",
+      "duration": "45–75 分钟，不含用餐",
+      "terrain": "有顶棚的过道，地面有水迹",
+      "discovery": "从水槽和冰鲜摊走到干货区，就能看见同一个渔港的渔获如何分成即食生鱼片和便于带回家的干货。再从市场外的公共步行区看渔船，更容易理解摊位与码头的关系。",
+      "faq": [
+        {
+          "q": "怎样比较生鱼片的价格？",
+          "a": "统一问清分量、加工费和堂食是否另收费，再比较总价。"
+        },
+        {
+          "q": "没带保冷箱适合买什么？",
+          "a": "先看有包装的干货，并告诉摊主返程需要多久，问清保存方法。"
+        },
+        {
+          "q": "只逛市场从哪里进？",
+          "a": "从市场街 38 号一侧进入，先逛摆水槽的过道。"
+        },
+        {
+          "q": "可以到市场外看渔船吗？",
+          "a": "站在公共步行区观察，给上下货的渔民留出空间。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Harbor fish market",
+      "duration": "45–75 minutes before a meal",
+      "terrain": "Covered aisles with wet patches",
+      "discovery": "Walk from the tanks and iced displays to the dried-goods aisles to see how one port’s catch becomes both a meal and something to take home. The fishing boats visible from the public harbor walkway put the stalls in context.",
+      "faq": [
+        {
+          "q": "How do I compare prices for raw fish?",
+          "a": "Ask each vendor the same questions about portion size, preparation fees and any extra charge for eating at a table."
+        },
+        {
+          "q": "What travels well without a cooler?",
+          "a": "Look at packaged dried goods. Tell the vendor how long you will be traveling and ask about storage."
+        },
+        {
+          "q": "Where should I enter for a market-only visit?",
+          "a": "Enter near 38 Sijang-gil and start in the aisle with the seafood tanks."
+        },
+        {
+          "q": "Can I watch the boats outside the market?",
+          "a": "Watch from the public walkway and give crews room to load and unload."
+        }
+      ]
+    },
+    "ja": {
+      "type": "漁港の水産市場",
+      "duration": "食事を除いて45〜75分",
+      "terrain": "屋根付きの通路。ぬれた場所あり",
+      "discovery": "水槽や氷の上の鮮魚を見てから干物売り場へ歩くと、一つの漁港の魚がその場で食べる刺身と持ち帰り用の保存食品に分かれる様子がわかります。市場の外の公共歩道から船を見ると、売り場と港のつながりにも気づきます。",
+      "faq": [
+        {
+          "q": "刺身の値段はどう比べますか？",
+          "a": "量、調理代、店内で食べるときの追加料金を同じ条件で聞いて比べましょう。"
+        },
+        {
+          "q": "保冷箱なしで買うなら何が向いていますか？",
+          "a": "包装済みの干物を見て、移動にかかる時間を店の人に伝え、保存方法を聞きましょう。"
+        },
+        {
+          "q": "市場だけならどこから入りますか？",
+          "a": "市場キル38番地側から入り、水槽の並ぶ通路から見て回ります。"
+        },
+        {
+          "q": "市場の外で漁船を見られますか？",
+          "a": "公共歩道から眺め、漁師が荷を積み下ろす場所は空けてください。"
+        }
+      ]
+    }
+  },
+  "jumunjin-beach": {
+    "ko": {
+      "type": "소나무숲이 있는 모래 해변",
+      "duration": "45~75분, 물놀이 제외",
+      "terrain": "모래사장과 소나무숲 가장자리",
+      "discovery": "해안에서는 멀리 펼쳐진 바다를 보고, 숲 쪽으로 한 걸음 물러나면 나무 사이로 바다가 나뉘어 보입니다. 들어갈 때와 돌아올 때 다른 길을 고르면 짧은 산책에서도 두 풍경을 모두 볼 수 있습니다.",
+      "faq": [
+        {
+          "q": "아이와 가면 도착하자마자 뭘 확인하나요?",
+          "a": "입구에서 운영 안내와 물놀이 구역을 먼저 찾고, 모래사장으로 나가기 전에 그늘 쪽에서 다시 만날 지점을 정하세요."
+        },
+        {
+          "q": "수영하지 않아도 들를 만한가요?",
+          "a": "해변을 따라 걷다가 소나무숲 가장자리로 돌아오면 모래사장과 그늘을 한 번에 둘러볼 수 있습니다."
+        },
+        {
+          "q": "모래에서 많이 걷기 힘들면 어디로 가나요?",
+          "a": "소나무숲 가장자리에서 바다를 먼저 보고 모래 구간은 짧게 잡으세요."
+        },
+        {
+          "q": "캠핑 장비를 바로 펼쳐도 되나요?",
+          "a": "먼저 지정 캠핑장 입구를 찾고 이용 요금과 접수 방법을 확인하세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "松林沙滩",
+      "duration": "45–75 分钟，不含游泳",
+      "terrain": "沙地和松林边缘",
+      "discovery": "沿水边看的是开阔的海面，退到松林边，几排松树干又把海面分成一小幅一小幅。去程沿沙滩、回程走松林边，短途散步也能看到这两种景色。",
+      "faq": [
+        {
+          "q": "带孩子到了先看什么？",
+          "a": "在入口先看开放公告和游泳区边界，再到沙地前约好一个有树荫的集合点。"
+        },
+        {
+          "q": "不游泳也值得停留吗？",
+          "a": "沿沙滩走一段，再从松林边折返，一次走到海边和树荫。"
+        },
+        {
+          "q": "不方便在沙地走太久怎么办？",
+          "a": "先从松林边看海，把走进沙地的距离缩短。"
+        },
+        {
+          "q": "可以到场就搭露营装备吗？",
+          "a": "先找指定营地入口，问清费用和登记方式后再搭建。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Sandy beach with a pine grove",
+      "duration": "45–75 minutes before swimming",
+      "terrain": "Sand and the edge of a pine grove",
+      "discovery": "The waterline gives you a broad view of the sea. Step back among the pines and the trunks divide that same view into smaller frames, making the return walk feel different without covering much more distance.",
+      "faq": [
+        {
+          "q": "What should families check on arrival?",
+          "a": "Read the beach operating signs first, find the swimming boundaries and pick a meeting spot in the shade before going onto the sand."
+        },
+        {
+          "q": "Is it worth stopping without swimming?",
+          "a": "Yes. Walk the sandy shore and return along the pine edge to see both the open beach and the shaded grove."
+        },
+        {
+          "q": "What if I want a shorter walk on soft sand?",
+          "a": "Start with the sea view from the edge of the pines and keep the sandy stretch short."
+        },
+        {
+          "q": "Can I set up camping gear as soon as I arrive?",
+          "a": "Find the designated campsite entrance and check its fee and check-in arrangements before setting up."
+        }
+      ]
+    },
+    "ja": {
+      "type": "松林を背にした砂浜",
+      "duration": "遊泳を除いて45〜75分",
+      "terrain": "砂地と松林の縁",
+      "discovery": "波打ち際からは海が大きく広がって見えますが、松林の縁まで戻ると、幹の間に海が小さな額縁のように収まります。行きを砂浜、帰りを松林沿いにすれば、短い散歩で両方の景色を見られます。",
+      "faq": [
+        {
+          "q": "子ども連れで着いたら何を確認しますか？",
+          "a": "入口で運営案内と遊泳区画を確認し、砂浜へ出る前に日陰の集合場所を決めます。"
+        },
+        {
+          "q": "泳がなくても立ち寄れますか？",
+          "a": "砂浜を少し歩き、松林沿いに戻れば、開けた海岸と木陰を一度に楽しめます。"
+        },
+        {
+          "q": "柔らかい砂の上を長く歩けない場合は？",
+          "a": "先に松林の縁で海を眺め、砂浜を歩く距離を短くすると回りやすくなります。"
+        },
+        {
+          "q": "着いたらすぐにテントを設営できますか？",
+          "a": "指定キャンプ場の入口を確認し、料金と受付方法を確かめてから設営してください。"
+        }
+      ]
+    }
+  },
+  "sacheonjin-beach": {
+    "ko": {
+      "type": "어항 옆 모래 해변",
+      "duration": "45~75분, 식사 제외",
+      "terrain": "모래사장과 해안도로 쪽 보행 구간",
+      "discovery": "모래 위에서 항구 쪽을 보면 방파제와 어선이 해변 풍경 속에 들어오는 지점이 있습니다. 해안도로 쪽으로 되돌아와 카페가 있는 구간을 이어 걸으면 일하는 항구와 쉬어 가는 해안을 함께 볼 수 있습니다.",
+      "faq": [
+        {
+          "q": "사천해변과 주소가 어떻게 다른가요?",
+          "a": "사천진해변은 진리해변길 111입니다. 해안로 877은 별도의 사천해변입니다."
+        },
+        {
+          "q": "바다와 항구를 함께 보려면 어디로 걷나요?",
+          "a": "모래사장에서 항구 쪽을 바라본 다음 육지 쪽 보행로를 이용해 공용 구간으로 가세요."
+        },
+        {
+          "q": "아이와 갈 때 물놀이 계획은 어떻게 잡나요?",
+          "a": "당일 운영 표지와 지정 구역을 먼저 보고, 입수가 제한되면 모래 산책과 카페 휴식으로 바꾸세요."
+        },
+        {
+          "q": "모래가 묻은 신발로 카페에 가기 전 어디로 돌아오나요?",
+          "a": "해변에서 진리해변길 쪽으로 나와 보행 가능한 도로 구간을 따라가세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "渔港旁的沙滩",
+      "duration": "45–75 分钟，不含用餐",
+      "terrain": "沙地与沿海公路旁的步行路段",
+      "discovery": "站在沙地向港口望去，防波堤与渔船会和沙滩一起入眼。转回陆侧的公路再走到咖啡馆一带，可以把港口作业区和游客休憩的海岸分开游览。",
+      "faq": [
+        {
+          "q": "沙川津和沙川海滩的地址怎样区分？",
+          "a": "沙川津海滩的地址是真里海边路 111 号，海岸路 877 号对应另一处沙川海滩。"
+        },
+        {
+          "q": "怎样把海滩和渔港一起走？",
+          "a": "先从沙滩朝港口看，再沿陆侧步行路线进入港口公共区。"
+        },
+        {
+          "q": "带孩子如何安排玩水？",
+          "a": "先看当日公告和指定泳区，遇到禁止下水时改成沙滩散步和咖啡馆休息。"
+        },
+        {
+          "q": "走完沙滩怎样回到咖啡馆一带？",
+          "a": "从沙滩回到真里海边路一侧，沿公路旁可步行的路段走。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Sandy beach beside a fishing port",
+      "duration": "45–75 minutes before a meal",
+      "terrain": "Sand and pedestrian sections along the coastal road",
+      "discovery": "Look toward the harbor from the sand to see the breakwater and fishing boats in the same view as the beach. The landward route to the cafés lets you take in the working harbor and the leisure shore without crossing the quays.",
+      "faq": [
+        {
+          "q": "How do I distinguish Sacheonjin from Sacheon Beach on a map?",
+          "a": "Sacheonjin Beach is at 111 Jillihaebyeon-gil. The separate Sacheon Beach is at 877 Haean-ro."
+        },
+        {
+          "q": "How do I combine the beach and harbor in one walk?",
+          "a": "Look toward the harbor from the sand, then take the inland pedestrian route to the harbor’s public area."
+        },
+        {
+          "q": "How should I plan swimming with children?",
+          "a": "Read the day's signs and find the designated zone first. If water entry is closed, walk the beach and take a café break instead."
+        },
+        {
+          "q": "How do I get back to the cafés after walking the sand?",
+          "a": "Leave the sand toward Jillihaebyeon-gil and follow the pedestrian sections beside the coast road."
+        }
+      ]
+    },
+    "ja": {
+      "type": "漁港に隣接する砂浜",
+      "duration": "食事を除いて45〜75分",
+      "terrain": "砂地と海岸道路沿いの歩行区間",
+      "discovery": "砂浜から港の方を見れば、防波堤や漁船が浜の風景に重なります。陸側の道でカフェが並ぶ区間へ回れば、岸壁に入らずに漁港と海辺の休憩スポットの両方を楽しめます。",
+      "faq": [
+        {
+          "q": "沙川海岸とは住所がどう違いますか？",
+          "a": "沙川津海岸はチルリヘビョンギル111です。ヘアンロ877は別の沙川海岸です。"
+        },
+        {
+          "q": "海岸と漁港を一緒に歩くには？",
+          "a": "砂浜から港の方向を眺め、陸側の歩行ルートで港の一般開放区間へ回ります。"
+        },
+        {
+          "q": "子どもと遊泳するときは何を確認しますか？",
+          "a": "当日の掲示と指定区画を確認し、入水できない日は浜辺の散歩とカフェ休憩に切り替えます。"
+        },
+        {
+          "q": "砂浜を歩いた後はどうカフェ側へ戻りますか？",
+          "a": "チルリヘビョンギル側に出て、海岸道路の歩行可能な区間を通ります。"
+        }
+      ]
+    }
+  },
+  "yeongok-beach": {
+    "ko": {
+      "type": "하천 하류에 가까운 송림 해변",
+      "duration": "40~70분, 하천 산책 제외",
+      "terrain": "모래사장과 소나무숲, 하천 쪽 보행 구간",
+      "discovery": "바다 쪽으로 휘는 모래사장과 뒤편의 소나무 줄을 번갈아 따라가 보세요. 연곡천까지 이어서 볼 때는 모래와 하천 경계에 직접 내려가지 않아도 육지 쪽 길에서 해안과 하천 풍경이 어떻게 달라지는지 비교할 수 있습니다.",
+      "faq": [
+        {
+          "q": "짧게 볼 때 어디에 시간을 쓰나요?",
+          "a": "해안로 입구 쪽에서 송림과 모래가 만나는 구간을 왕복하세요. 하천 쪽 일정은 별도로 더하면 됩니다."
+        },
+        {
+          "q": "연곡천 하구로 걸어 내려가도 되나요?",
+          "a": "하구에 직접 들어가지 말고 육지 쪽 보행 구간에서 물과 모래의 경계를 보세요."
+        },
+        {
+          "q": "어느 주소로 찾아가나요?",
+          "a": "강릉시 연곡면 해안로 1282를 목적지로 하세요."
+        },
+        {
+          "q": "캠핑을 하려면 해변 어디든 이용할 수 있나요?",
+          "a": "지정 야영 구역과 그 구역의 운영 안내를 먼저 확인하세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "靠近溪流下游的松林沙滩",
+      "duration": "40–70 分钟，不含沿溪散步",
+      "terrain": "沙地、松林边和溪流方向的步行路段",
+      "discovery": "一段沿着向海弯去的沙岸走，另一段沿背后的松树走。想把连谷川也纳入行程时，可从陆侧步道比较海岸与河流两种景色，隔开入海口。",
+      "faq": [
+        {
+          "q": "时间短先走哪里？",
+          "a": "从海岸路入口往返松林和沙地相接的路段。连谷川留给有余裕的行程。"
+        },
+        {
+          "q": "能走下连谷川入海口吗？",
+          "a": "从陆侧步行段看水流与沙岸相接的位置，别下到河口。"
+        },
+        {
+          "q": "导航输入哪个地址？",
+          "a": "定位江陵市连谷面海岸路 1282 号。"
+        },
+        {
+          "q": "可以在沙滩随意扎营吗？",
+          "a": "先查指定营区的位置和该营区的运营公告。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Pine-backed beach near a river mouth",
+      "duration": "40–70 minutes before a riverside detour",
+      "terrain": "Sand, pine edge and inland pedestrian stretches",
+      "discovery": "Follow the curve of the sand on one leg and the line of pines on the other. If you add Yeongokcheon, the inland walking route lets you compare the shore and the stream without entering the mouth.",
+      "faq": [
+        {
+          "q": "Where should I spend my time on a short visit?",
+          "a": "Make an out-and-back from Haean-ro where the pines meet the sand. Add the stream as a separate stop if you have more time."
+        },
+        {
+          "q": "Can I walk down to the mouth of Yeongokcheon?",
+          "a": "Stay on the inland pedestrian route and view the line where the water meets the sand from there."
+        },
+        {
+          "q": "What address should I enter in the map?",
+          "a": "Use 1282 Haean-ro, Yeongok-myeon, Gangneung."
+        },
+        {
+          "q": "Can I camp anywhere on the sand?",
+          "a": "Look up the designated camping area and read its operating notices first."
+        }
+      ]
+    },
+    "ja": {
+      "type": "川の河口に近い松林の海岸",
+      "duration": "川沿いの散歩を除いて40〜70分",
+      "terrain": "砂地、松林の縁、川へ向かう歩行区間",
+      "discovery": "片道は弧を描く砂浜に沿い、帰りは松の並びに沿って歩いてみましょう。連谷川も回るなら、陸側の歩行区間から海岸と川の景色を見比べられます。",
+      "faq": [
+        {
+          "q": "時間が短いときはどこを歩きますか？",
+          "a": "海岸道路の入口から、松林と砂浜が接する区間を往復します。川沿いは時間があるときに追加しましょう。"
+        },
+        {
+          "q": "連谷川の河口まで下りてもよいですか？",
+          "a": "陸側の歩行区間にとどまり、砂と水の境をそこから眺めてください。"
+        },
+        {
+          "q": "どの住所を入力すればよいですか？",
+          "a": "江陵市連谷面ヘアンロ1282を指定します。"
+        },
+        {
+          "q": "砂浜ならどこでもキャンプできますか？",
+          "a": "指定キャンプ区画の場所と運営案内を先に確認します。"
+        }
+      ]
+    }
+  },
+  "sodol-adeul-rock-park": {
+    "ko": {
+      "type": "해안 암석 공원",
+      "duration": "30~50분",
+      "terrain": "해안 보행로와 바위 지대",
+      "discovery": "한 방향에서 코끼리처럼 보인 바위도 보는 자리를 옮기면 다른 윤곽으로 겹쳐 보입니다. 아들바위 전설을 떠올리며 이름 붙은 바위와 마을 앞 작은 포구를 함께 보면 이 해안이 마을 이야기의 무대가 된 이유를 알 수 있습니다.",
+      "faq": [
+        {
+          "q": "아들바위는 어디부터 찾나요?",
+          "a": "해안로 1976으로 찾아가 입구의 어두운 바위를 보고 보행로를 따라 전망 지점으로 가세요."
+        },
+        {
+          "q": "바위 모양은 어떻게 알아보기 쉬운가요?",
+          "a": "안전한 보행로 안에서 보는 방향을 조금씩 바꾸고 하늘이나 바다를 배경으로 윤곽을 비교해 보세요."
+        },
+        {
+          "q": "바위까지 내려가야 하나요?",
+          "a": "보행로에서 관찰할 수 있습니다. 젖은 바위와 파도가 닿는 구간에는 들어가지 마세요."
+        },
+        {
+          "q": "사진과 산책만 하면 얼마나 잡나요?",
+          "a": "약 30~50분을 잡고 전망 지점에서 바위를 본 뒤 같은 보행로로 돌아가세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "海岸礁石公园",
+      "duration": "30–50 分钟",
+      "terrain": "沿海步道与礁石地带",
+      "discovery": "从一个角度像大象的礁石，换个位置看，轮廓便与身后的岩石叠在一起。对照儿子岩的传说，再往小港方向望，能看清这些礁石怎样成为村民讲述海岸故事的标记。",
+      "faq": [
+        {
+          "q": "从哪里找儿子岩？",
+          "a": "导航到海岸路 1976 号，先找到入口的深色岩石，再沿步道到观景处。"
+        },
+        {
+          "q": "怎样容易看出动物形状？",
+          "a": "在安全步行路线上略换角度，以天空或海面为背景比较外轮廓。"
+        },
+        {
+          "q": "需要走下步道踩到礁石上吗？",
+          "a": "留在步道就可以观察。遇到湿岩或浪能打到的路段，就不要进入。"
+        },
+        {
+          "q": "只拍照散步要留多久？",
+          "a": "留约 30–50 分钟，到观景点看完礁石后沿原步道回程。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Coastal rock park",
+      "duration": "30–50 minutes",
+      "terrain": "Coastal walking path beside rock outcrops",
+      "discovery": "A rock that looks like an elephant from one angle overlaps differently with the outcrops behind it when you shift position. Set the named formations beside the story of Adeul Rock and the view of the little harbor to see how the village reads its shoreline.",
+      "faq": [
+        {
+          "q": "Where do I start looking for Adeul Rock?",
+          "a": "Navigate to 1976 Haean-ro. Look for the dark rock at the approach, then follow the walking path to the viewpoint."
+        },
+        {
+          "q": "How do I pick out animal shapes?",
+          "a": "Shift your view a little from within the safe walking route and compare the silhouettes against the sky or sea."
+        },
+        {
+          "q": "Do I need to climb onto the rocks?",
+          "a": "You can see the formations from the path. Keep off wet rocks and any stretch the waves reach."
+        },
+        {
+          "q": "How long should I leave for photos and a walk?",
+          "a": "Allow about 30–50 minutes to view the rocks and return by the same path."
+        }
+      ]
+    },
+    "ja": {
+      "type": "岩礁の海岸公園",
+      "duration": "30〜50分",
+      "terrain": "海沿いの歩道と岩場",
+      "discovery": "ある方角からゾウに見える岩も、立つ位置を変えると背後の岩と重なり、違う輪郭が現れます。アドゥル岩の伝説を思い出しながら名の付いた岩と小さな港を眺めると、村が海岸に託した物語が伝わります。",
+      "faq": [
+        {
+          "q": "アドゥル岩を探すならどこからですか？",
+          "a": "ヘアンロ1976を目印に入口の黒い岩を見つけ、歩道を通って展望地点へ向かいます。"
+        },
+        {
+          "q": "動物の形を見つけやすくするには？",
+          "a": "安全な歩道内で少しずつ見る方向を変え、空や海を背景に輪郭を比べてください。"
+        },
+        {
+          "q": "岩の上に下りる必要はありますか？",
+          "a": "歩道から観察できます。ぬれた岩や波が届く区間には立ち入らないでください。"
+        },
+        {
+          "q": "写真と散歩だけなら何分必要ですか？",
+          "a": "30〜50分ほどを目安に、展望地点で岩を見てから同じ歩道で戻ります。"
+        }
+      ]
+    }
+  },
+  "jumunjin-breakwater": {
+    "ko": {
+      "type": "해안 방파제 드라마 촬영지",
+      "duration": "15~30분",
+      "terrain": "육지 쪽 보행 구간과 방파제 주변",
+      "discovery": "해안도로 쪽에서 방파제와 수평선이 포개지는 구도를 보면 좁은 콘크리트 선만으로 화면 깊이를 만드는 방식이 드러납니다. 바로 앞 바다를 함께 넣으면 드라마 장면을 떠올리면서 실제 바람과 파도의 방향도 느낄 수 있습니다.",
+      "faq": [
+        {
+          "q": "주문진항이랑 목적지가 같은가요?",
+          "a": "시장이나 항구 대신 해안로 1609와 드라마 촬영지 표지를 찾으세요."
+        },
+        {
+          "q": "파도가 높을 때도 장면을 찍을 수 있나요?",
+          "a": "열려 있는 육지 쪽 보행 구간에서 방파제 끝과 수평선을 프레임에 넣으세요."
+        },
+        {
+          "q": "촬영 순서를 기다릴 때 어디에 서나요?",
+          "a": "진입로와 보행로를 막지 않는 육지 쪽에 서고 차도와 방파제 끝은 피하세요."
+        },
+        {
+          "q": "삼각대 없이 어떤 구도가 좋나요?",
+          "a": "육지 쪽에서 방파제 축에 맞춰 낮게 들고, 콘크리트 선이 바다를 향해 좁아지게 잡으세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "海岸防波堤影视取景地",
+      "duration": "15–30 分钟",
+      "terrain": "陆侧步行路段与防波堤附近",
+      "discovery": "从海岸路一侧把防波堤与海平线对齐，就能看懂剧中用一条窄窄的混凝土线拉出纵深的构图。视野稍放宽把近处海面纳入，还能看到现场的风浪与画面有什么不同。",
+      "faq": [
+        {
+          "q": "跟导航去注文津港是同一个位置吗？",
+          "a": "目的地用海岸路 1609 号，现场找取景地标志，避开港口和市场的入口。"
+        },
+        {
+          "q": "浪大时还能拍摄吗？",
+          "a": "在开放的陆侧步行路段取景，把堤端和海平线一起收入画面。"
+        },
+        {
+          "q": "等拍摄轮到自己时在哪里站？",
+          "a": "在陆侧找不挡出入口和行人的位置，避开车道和堤端。"
+        },
+        {
+          "q": "不用三脚架怎么拍出纵深？",
+          "a": "在陆侧对准防波堤中轴，稍放低镜头，让两边线条向海面收拢。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Coastal breakwater filming location",
+      "duration": "15–30 minutes",
+      "terrain": "Land-side pedestrian area near the breakwater",
+      "discovery": "Line up the breakwater and the horizon from the coastal road to see how a narrow strip of concrete gives the scene depth. Widen the view to include nearby water and notice how wind and waves change the real setting.",
+      "faq": [
+        {
+          "q": "Is this the same destination as Jumunjin Port?",
+          "a": "Use 1609 Haean-ro and look for the filming-site signs; the port and market have separate entrances."
+        },
+        {
+          "q": "Can I take a photo in rough surf?",
+          "a": "Frame the end of the breakwater and the horizon from an open land-side pedestrian area."
+        },
+        {
+          "q": "Where should I wait for a turn to take a photo?",
+          "a": "Use a place on land that leaves entrances and foot traffic clear. Keep out of the road and away from the end of the breakwater."
+        },
+        {
+          "q": "How can I get the perspective without a tripod?",
+          "a": "From land, line up with the axis of the breakwater, hold the camera lower and let its edges converge toward the sea."
+        }
+      ]
+    },
+    "ja": {
+      "type": "海岸の防波堤にあるドラマロケ地",
+      "duration": "15〜30分",
+      "terrain": "陸側の歩行区間と防波堤周辺",
+      "discovery": "海岸道路側から防波堤と水平線を重ねると、コンクリートの細い線が画面に奥行きを作る様子がわかります。手前の海も入れて見ると、風や波が現地の景色をどのように変えるか感じられます。",
+      "faq": [
+        {
+          "q": "注文津港と同じ目的地ですか？",
+          "a": "港や市場ではなく、ヘアンロ1609とロケ地の標識を目印にしてください。"
+        },
+        {
+          "q": "波が高くても写真は撮れますか？",
+          "a": "開いている陸側の歩行区間から、防波堤の先と水平線を画面に入れます。"
+        },
+        {
+          "q": "順番を待つときはどこに立ちますか？",
+          "a": "出入口や歩道をふさがない陸側の場所で待ち、車道と防波堤の先には近づかないでください。"
+        },
+        {
+          "q": "三脚なしで奥行きを出すには？",
+          "a": "陸側で防波堤の軸に合わせ、カメラをやや低く構えて縁の線を海へ向けます。"
+        }
+      ]
+    }
+  },
+  "sacheon-beach": {
+    "ko": {
+      "type": "솔숲이 있는 작은 백사장",
+      "duration": "25~45분, 물놀이 제외",
+      "terrain": "완만한 모래사장과 소나무숲 가장자리",
+      "discovery": "백사장 폭을 가로질러 보면 물가에서 소나무 그늘까지 풍경이 몇 걸음 사이에 크게 달라집니다. 숲 가장자리에서 돌아보면 흰 모래와 어두운 줄기가 대비되어 이 해변의 짧은 산책 코스가 한눈에 들어옵니다.",
+      "faq": [
+        {
+          "q": "사천진해변 대신 사천해변을 어떻게 찾나요?",
+          "a": "해안로 877로 검색하고 입구에서 사천해변 표지를 확인하세요."
+        },
+        {
+          "q": "물놀이를 하지 않을 때 뭐가 좋나요?",
+          "a": "소나무 그늘에서 쉬었다가 모래사장을 짧게 걷고 같은 길로 돌아오세요."
+        },
+        {
+          "q": "사진 찍을 때 물가까지 가야 하나요?",
+          "a": "물가에서 물러나 소나무숲과 하얀 모래를 한 프레임에 담으면 됩니다."
+        },
+        {
+          "q": "카페와 항구까지 한꺼번에 보려면 어떻게 하나요?",
+          "a": "사천해변을 짧은 산책으로 잡고, 항구와 카페는 별도 목적지인 사천진 쪽 일정에 넣으세요."
+        }
+      ]
+    },
+    "zh": {
+      "type": "松林旁的小型白沙滩",
+      "duration": "25–45 分钟，不含玩水",
+      "terrain": "缓坡沙地与松林边缘",
+      "discovery": "横着看沙滩，从浪边到松树荫，几步之间景色就变了。从林缘回望，深色树干和亮白沙地形成对照，也能一眼看清散步的短路线。",
+      "faq": [
+        {
+          "q": "怎样找到沙川海滩，避免与沙川津混淆？",
+          "a": "导航输入海岸路 877 号，到入口确认沙川海滩的标志。"
+        },
+        {
+          "q": "不玩水时有什么安排？",
+          "a": "在松树荫下歇一会，再走一小段沙地，然后原路回去。"
+        },
+        {
+          "q": "拍照需要走到水边吗？",
+          "a": "在离水线远一些的位置，把白沙和背后的松林纳入同一个画面。"
+        },
+        {
+          "q": "想逛咖啡馆和渔港怎样安排？",
+          "a": "把沙川海滩作为短停散步，港口和咖啡馆安排在另一个目的地沙川津。"
+        }
+      ]
+    },
+    "en": {
+      "type": "Small white-sand beach beside pines",
+      "duration": "25–45 minutes before swimming",
+      "terrain": "Gently sloping sand and pine-grove edge",
+      "discovery": "Look across the width of the sand to see how quickly the setting changes between the waves and the shade of the pines. From the grove edge, dark trunks and bright sand make the route of a short walk visible at a glance.",
+      "faq": [
+        {
+          "q": "How do I find Sacheon Beach rather than Sacheonjin?",
+          "a": "Enter 877 Haean-ro and look for the Sacheon Beach sign at the approach."
+        },
+        {
+          "q": "What can I do without going in the water?",
+          "a": "Rest under the pines, take a short walk across the sand and come back the same way."
+        },
+        {
+          "q": "Do I have to go to the waterline for a photo?",
+          "a": "Stay back from the water and frame the white sand with the pine grove behind it."
+        },
+        {
+          "q": "How can I add cafés and a fishing harbor?",
+          "a": "Make Sacheon Beach a short walking stop and plan the cafés and harbor at the separate Sacheonjin destination."
+        }
+      ]
+    },
+    "ja": {
+      "type": "松林に沿う小さな白砂の浜",
+      "duration": "水遊びを除いて25〜45分",
+      "terrain": "緩やかに傾斜する砂地と松林の縁",
+      "discovery": "砂浜を横に見渡すと、波打ち際から松の木陰までわずかな距離で景色が変わります。林の縁から振り返れば、暗い松の幹と白い砂が対照をなし、短い散歩道を一望できます。",
+      "faq": [
+        {
+          "q": "沙川津海岸と間違えずに行くには？",
+          "a": "ヘアンロ877を指定し、入口で沙川海岸の標識を確認します。"
+        },
+        {
+          "q": "泳がずに何ができますか？",
+          "a": "松の木陰で休み、砂浜を少し歩いて同じ道で戻ります。"
+        },
+        {
+          "q": "撮影には波打ち際まで行く必要がありますか？",
+          "a": "水辺から離れたところで、白砂とその背後の松林を一枚に収めます。"
+        },
+        {
+          "q": "カフェや漁港も回るならどう組み合わせますか？",
+          "a": "沙川海岸は短い散歩にし、カフェと港は別の目的地である沙川津で巡ります。"
+        }
+      ]
+    }
+  }
+}
