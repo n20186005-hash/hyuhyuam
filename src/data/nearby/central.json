@@ -87,8 +87,13 @@
       "ja": "襄陽郡"
     },
     "operatorSource": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?VdkVgwKey=15%2C00680000%2C32&pageNo=1_1_1_0",
-    "photoCredit": "Korea Tourism Organization",
-    "group": 1
+    "group": 1,
+    "photoSourceName": {
+      "ko": "한국관광공사",
+      "zh": "韩国观光公社",
+      "en": "Korea Tourism Organization",
+      "ja": "韓国観光公社"
+    }
   },
   {
     "slug": "hajodae-beach",
@@ -178,8 +183,13 @@
       "ja": "襄陽郡"
     },
     "operatorSource": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=1667575",
-    "photoCredit": "Korea Tourism Organization",
-    "group": 1
+    "group": 1,
+    "photoSourceName": {
+      "ko": "한국관광공사",
+      "zh": "韩国观光公社",
+      "en": "Korea Tourism Organization",
+      "ja": "韓国観光公社"
+    }
   },
   {
     "slug": "osan-ri-prehistory-museum",
@@ -269,8 +279,13 @@
       "ja": "襄陽郡"
     },
     "operatorSource": "https://www.law.go.kr/LSW/ordinInfoR.do?mode=0&ordinSeq=1987187",
-    "photoCredit": "Yangyang County",
-    "group": 1
+    "group": 1,
+    "photoSourceName": {
+      "ko": "양양군",
+      "zh": "襄阳郡",
+      "en": "Yangyang County",
+      "ja": "襄陽郡"
+    }
   },
   {
     "slug": "yangyang-dongho-beach",
@@ -360,8 +375,13 @@
       "ja": "襄陽郡"
     },
     "operatorSource": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=1667575",
-    "photoCredit": "Korea Tourism Organization",
-    "group": 1
+    "group": 1,
+    "photoSourceName": {
+      "ko": "한국관광공사",
+      "zh": "韩国观光公社",
+      "en": "Korea Tourism Organization",
+      "ja": "韓国観光公社"
+    }
   },
   {
     "slug": "gisamun-port",
@@ -451,8 +471,13 @@
       "ja": "襄陽郡"
     },
     "operatorSource": "https://www.yangyang.go.kr/gw/portal/yyc_yyintro_cguide_business?curPage=2&mode=listForm&searchGroup=43510560000",
-    "photoCredit": "Yangyang County",
-    "group": 1
+    "group": 1,
+    "photoSourceName": {
+      "ko": "양양군",
+      "zh": "襄阳郡",
+      "en": "Yangyang County",
+      "ja": "襄陽郡"
+    }
   },
   {
     "slug": "susan-harbor",
@@ -542,7 +567,12 @@
       "ja": "襄陽郡"
     },
     "operatorSource": "https://www.law.go.kr/법령/어촌ㆍ어항법/제35조",
-    "photoCredit": "Korea Tourism Organization",
-    "group": 1
+    "group": 1,
+    "photoSourceName": {
+      "ko": "한국관광공사",
+      "zh": "韩国观光公社",
+      "en": "Korea Tourism Organization",
+      "ja": "韓国観光公社"
+    }
   }
 ]

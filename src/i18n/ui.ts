@@ -7,10 +7,10 @@ export const defaultLang = 'ko';
 export const languagesList = ['ko', 'zh', 'en', 'ja'] as const;
 
 export const languages: Record<string, string> = {
-  ko: 'ko',
-  zh: '中',
-  en: 'en',
-  ja: 'jp',
+  ko: '한국어',
+  zh: '中文',
+  en: 'English',
+  ja: '日本語',
 };
 
 const ui: Record<string, any> = { zh, en, ja, ko };

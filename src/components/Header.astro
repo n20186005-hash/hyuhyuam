@@ -32,18 +32,18 @@ const switchTo = (l: string) => (pageSeg ? `/${l}/${pageSeg}/` : localeHref(l));
     </nav>
 
     <div class="flex items-center gap-2 sm:gap-3">
-      <button type="button" id="mobile-menu-toggle" class="lg:hidden w-9 h-9 rounded-lg border flex items-center justify-center text-lg" style="border-color: var(--border-color); color: var(--text-primary);" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+      <button type="button" id="mobile-menu-toggle" class="lg:hidden w-9 h-9 rounded-lg border flex items-center justify-center text-lg" style="border-color: var(--border-color); color: var(--text-primary);" aria-label={common.toggleMenu} aria-expanded="false" aria-controls="mobile-menu">
         ☰
       </button>
 
       <!-- Language toggle -->
       <div class="relative hidden sm:block">
         <button type="button" class="text-sm px-3 py-1.5 rounded-lg border" style="border-color: var(--border-color); color: var(--text-primary);" onclick="this.nextElementSibling.classList.toggle('hidden')" aria-label={common.changeLanguage}>
-          <span set:html={languages[lang]}></span> ▾
+          <span lang={lang}>{languages[lang]}</span> ▾
         </button>
         <div class="hidden absolute right-0 mt-2 w-40 rounded-xl border bg-[var(--card-bg)] shadow-lg overflow-hidden" style="border-color: var(--border-color);" data-lang-dropdown>
           {languagesList.map((l) => (
-            <a href={switchTo(l)} class="block px-4 py-2 text-sm hover:bg-white/10" style="color: var(--text-primary);">
+            <a href={switchTo(l)} lang={l} hreflang={l} aria-current={l === lang ? "page" : undefined} class="block px-4 py-2 text-sm hover:bg-white/10" style="color: var(--text-primary);">
               {languages[l]}
             </a>
           ))}
@@ -75,7 +75,7 @@ const switchTo = (l: string) => (pageSeg ? `/${l}/${pageSeg}/` : localeHref(l));
       <p class="text-xs uppercase tracking-[0.18em] mb-3" style="color: var(--text-muted);">{common.changeLanguage}</p>
       <div class="grid grid-cols-2 gap-2">
         {languagesList.map((l) => (
-          <a href={switchTo(l)} class="rounded-lg px-3 py-2 text-sm border hover:opacity-80" style="border-color: var(--border-color); color: var(--text-primary);">
+          <a href={switchTo(l)} lang={l} hreflang={l} aria-current={l === lang ? "page" : undefined} class="rounded-lg px-3 py-2 text-sm border hover:opacity-80" style="border-color: var(--border-color); color: var(--text-primary);">
             {languages[l]}
           </a>
         ))}

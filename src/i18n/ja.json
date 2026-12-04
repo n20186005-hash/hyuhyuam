@@ -17,6 +17,7 @@
     "backToHome": "ホームへ戻る"
   },
   "common": {
+    "toggleMenu": "メニューを開閉",
     "changeLanguage": "言語を切り替え",
     "toggleTheme": "テーマを切り替え"
   },
