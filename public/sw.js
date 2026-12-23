@@ -6,7 +6,7 @@
  */
 // 站点统一使用带尾斜杠的路径（astro.config.mjs → trailingSlash: 'always'），
 // 预缓存清单必须与之一致，否则离线时匹配不到缓存页面。
-const CACHE = 'hyuhyuam-v2';
+const CACHE = 'hyuhyuam-v5';
 const OFFLINE_URLS = ['/ko/', '/zh/', '/en/', '/ja/', '/manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {
@@ -33,7 +33,15 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
 
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;
+  if (url.origin !== self.location.origin || url.pathname.startsWith('/api/')) return;
+  if (url.pathname === '/analytics-consent.js') return;
+  if (/^\/+analytics-frame(?:\/|$)/.test(url.pathname)) {
+    event.respondWith(fetch(req).catch(() => new Response(null, {
+      status: 503,
+      headers: { 'Cache-Control': 'no-store, no-transform' },
+    })));
+    return;
+  }
 
   if (req.mode === 'navigate') {
     event.respondWith(

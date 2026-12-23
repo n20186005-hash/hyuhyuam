@@ -1,8 +1,9 @@
 ---
 import { getI18n } from '../i18n/ui';
-const { messages } = getI18n(Astro.url);
+const { lang, messages } = getI18n(Astro.url);
 const l = messages.lodging;
 const options = l.options ?? [];
+const tripUrl = 'https://www.trip.com/hotels/yangyang-hotel-detail-113900276/yangyang-stay-yeonwa/?Allianceid=7974128&SID=300882170&trip_sub1=hyuhyuam&trip_sub3=D22536229';
 ---
 
 <section id="lodging" class="section-padding" style="background: var(--bg-secondary);">
@@ -40,6 +41,18 @@ const options = l.options ?? [];
       ))}
     </div>
 
+    {lang === 'en' && (
+      <article class="rounded-2xl p-6 md:p-8 border mb-8" style="background: var(--card-bg); border-color: var(--border-color);">
+        <h3 class="font-display text-xl font-semibold mb-2">Yangyang Stay Yeonwa</h3>
+        <p class="text-sm sm:text-base leading-relaxed mb-4" style="color: var(--text-secondary);">
+          This is an optional overnight stay in Hyeonnam-myeon, Yangyang. Hyuhyuam is free to visit on your own, with no admission ticket or accommodation booking required.
+          Check the property's address and use the <a href="#transport" class="underline underline-offset-4">local transport guide</a> to plan your connection.
+        </p>
+        <p id="stay-affiliate-disclosure" class="mb-2 text-sm" style="color: var(--text-secondary);">Affiliate disclosure: we may earn a commission if you book through this link.</p>
+        <a class="stay-booking" href={tripUrl} rel="sponsored" aria-describedby="stay-affiliate-disclosure">Check this stay on Trip.com</a>
+      </article>
+    )}
+
     <div class="rounded-2xl p-6 md:p-8 border mb-8" style="background: var(--bg-tertiary); border-color: var(--border-color);">
       <h3 class="font-semibold text-xl mb-2" style="color: var(--accent);">{l.peakTitle}</h3>
       <p class="text-base leading-relaxed" style="color: var(--text-secondary);">{l.peak}</p>
@@ -55,3 +68,31 @@ const options = l.options ?? [];
     </div>
   </div>
 </section>
+
+<style>
+  .stay-booking {
+    display: inline-flex;
+    min-height: 64px;
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 20px;
+    border: 2px solid #f3ebc9;
+    border-radius: 12px;
+    background: #164538;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+  }
+  .stay-booking:hover { background: #103a2e; color: #fff; }
+  .stay-booking:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 7px #0e3027;
+  }
+  @media (min-width: 640px) {
+    .stay-booking { width: auto; min-width: 280px; }
+  }
+</style>

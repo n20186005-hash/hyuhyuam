@@ -22,8 +22,8 @@
     "toggleTheme": "Toggle theme"
   },
   "nonprofitBanner": {
-    "text": "This is a non-profit independent guide put together by travel enthusiasts, offering the most objective visitor information on Hyuhyuam free of charge, affiliated with no organization.",
-    "dataSource": "All information on this site is cross-checked against public materials from Gangwon State, Yangyang-gun, and the Korea Tourism Organization (VisitKorea), with no commercial endorsements."
+    "text": "An independent guide by travel enthusiasts. Hyuhyuam visitor information is free, and the guide is independent of government agencies and official organizations.",
+    "dataSource": "All information on this site is cross-checked against public materials from Gangwon State, Yangyang-gun, and the Korea Tourism Organization (VisitKorea)."
   },
   "mission": {
     "title": "Our Mission",
@@ -83,13 +83,13 @@
     "factsSource": { "label": "Hours & transport per Yangyang-gun official info", "url": "https://tour.yangyang.go.kr" },
     "liveInfo": { "weather": "Current weather", "sunset": "Today's sunset" },
     "sunsetPlanner": {
-      "eyebrow": "Golden Hour Calculator · Light Tool",
+      "eyebrow": "Golden hour planning",
       "title": "Hyuhyuam faces the open East Sea, so the sea sunrise is the headline. To catch the first light on the reclining Gwaneum rock and Yeonhwa Terrace, arrive about 60 minutes before sunrise. If you also want the soft dusk light and blue hour, arriving about 60 minutes before sunset works well.",
       "note": "The hermitage faces the open East Sea, with the warmest light from dawn to dusk. On weekends or clear days, allow extra time to avoid crowds.",
       "seaGlare": "Sunrise tip: Hyuhyuam faces the East Sea and is a popular spot for sea sunrise. The moment the first light touches the reclining Gwaneum rock and Yeonhwa Terrace is the golden window for photography; early winter mornings are cold, so watch the sea breeze.",
       "arriveLabel": "Arrive by",
       "blueHourLabel": "Blue hour",
-      "lightCaption": "Light calculated live from today's sunrise and sunset"
+      "officialTimes": "Look up sunrise and sunset · Korea Astronomy and Space Science Institute (Korean)"
     }
   },
   "quickFactsDashboard": {
@@ -591,10 +591,10 @@
     ],
     "officialNoteText": "For official updates and regional tourism information, visit",
     "officialLinkLabel": "the Yangyang-gun Official Tourism Portal",
-    "independenceNote": "This guide is an independent, non-profit visitor-information project and is not affiliated with any government agency or official organization; external links are provided for reference only."
+    "independenceNote": "This guide is independent of government agencies and official organizations. The sources above are provided for reference."
   },
   "weather": {
-    "title": "Live Weather & 7-Day Forecast",
+    "title": "Weather for your visit",
     "subtitle": "Check today's temperature, rain probability, wind and UV before you set out. A seaside hermitage feels cooler and windier than inland.",
     "nowLabel": "Hyuhyuam right now",
     "feels": "Feels like",
@@ -672,7 +672,8 @@
     "next12Title": "Rain probability, next 12 hours",
     "daysTitle": "Next 7 days",
     "footnote": "Forecasts change through the day. Check on-site notices and official weather warnings too, and keep off the shore when swell or typhoon warnings are in force.",
-    "placeholder": "Loading"
+    "placeholder": "Loading",
+    "officialForecast": "Official short-range forecast · Korea Meteorological Administration"
   },
   "climateStrategy": {
     "title": "Season-by-Season Visit Strategy",
@@ -814,7 +815,7 @@
     "title": "Visitor Facilities & Nearby Infrastructure",
     "subtitle": "Practical questions — are there restrooms, where do I park, where can I eat — answered by facility type.",
     "neutralityLabel": "Neutral guidance · ",
-    "neutralityText": "This is a non-profit information site. We do not recommend or advertise any specific business. The notes below describe what type of facility you can expect; actual operation, prices and opening hours vary by the time of your visit.",
+    "neutralityText": "The notes below describe types of facilities. Actual operations, prices and opening hours vary by the time of your visit.",
     "groups": [
       {
         "icon": "🚻",
@@ -925,8 +926,10 @@
       { "icon": "🔭", "title": "Spring and neap tides", "text": "At new and full moon the solar and lunar pulls line up and the range peaks — a spring tide. At the first and last quarters the two forces act at right angles and the range is smallest — a neap tide. The cycle runs about two weeks, and the range trend above reads the coming days to judge which phase you are in." },
       { "icon": "⚠️", "title": "When tide meets swell", "text": "A long-period swell arriving at high tide pushes the real water level far above the tide table and over the rock slabs. Conversely, high pressure with an offshore wind can hold the level down. Treat the table as guidance and read the actual wave height and period on site first." }
     ],
-    "footnote": "※ Tide and sea-state figures are modelled estimates for the nearby sea and refresh about every 15 minutes. Weather warnings and on-site conditions can differ from them, so always defer to the notices on site.",
-    "placeholder": "Loading"
+    "footnote": "Check official tide predictions, marine forecasts and on-site notices before approaching the shore.",
+    "placeholder": "Loading",
+    "officialTide": "Official tide predictions · Korea Hydrographic and Oceanographic Agency (Korean)",
+    "officialMarine": "Official marine forecast · Korea Meteorological Administration (Korean)"
   },
   "footer": {
     "siteName": "Hyuhyuam Hermitage (Yangyang, Gangwon)",
@@ -950,13 +953,13 @@
       { "name": "Gangwon State Government", "url": "https://state.gwd.go.kr" }
     ],
     "imageCopyright": "Image credits: all images displayed on this website remain the property and copyright of their respective photographers.",
-    "disclaimer": "This website is an independent non-profit visitor-information project. We are not affiliated with any government agency or official organization.",
-    "dataSource": "Information cited on this site is cross-checked against public materials from Gangwon State, Yangyang-gun, and the Korea Tourism Organization (VisitKorea), with no commercial endorsements.",
+    "disclaimer": "This website is an independent visitor-information project, unaffiliated with government agencies or official organizations.",
+    "dataSource": "Information cited on this site is cross-checked against public materials from Gangwon State, Yangyang-gun, and the Korea Tourism Organization (VisitKorea).",
     "dataSourceLabel": "Data Source"
   },
   "privacy": {
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: June 2026",
+    "lastUpdated": "Last updated: December 2026",
     "sections": [
       {
         "heading": "1. Information Collection",
@@ -968,7 +971,7 @@
       },
       {
         "heading": "3. Cookies & Tracking",
-        "content": "We use cookies and similar tracking technologies to record activity on the site and store certain information. You can instruct your browser to refuse all cookies or to alert you when a cookie is sent."
+        "content": "Your analytics choice is stored on this device. Google Analytics loads only if you enable analytics under Cookie Settings. You can withdraw consent there at any time. When you follow the optional Trip.com link in the English lodging guide, Trip.com may use the link’s affiliate identifier and its own cookies or similar technologies under its privacy policy. Trip.com handles booking information under its own policy."
       },
       {
         "heading": "4. Data Security",
@@ -978,7 +981,7 @@
   },
   "terms": {
     "title": "Terms of Service",
-    "lastUpdated": "Last updated: June 2026",
+    "lastUpdated": "Last updated: December 2026",
     "sections": [
       {
         "heading": "1. Acceptance of Terms",
@@ -986,7 +989,7 @@
       },
       {
         "heading": "2. Use of Service",
-        "content": "This website is an independent non-profit visitor-information project. The information provided is for general informational purposes only. You agree to use the website responsibly and lawfully."
+        "content": "This independent website provides general visitor information free of charge. Use the site responsibly and lawfully. The English lodging guide includes a disclosed affiliate link to Trip.com. We may earn a commission if you book through it. The listing is provided as an optional accommodation search and carries no endorsement. Trip.com and the lodging provider handle bookings under their applicable terms. Hyuhyuam admission is free."
       },
       {
         "heading": "3. Intellectual Property",
@@ -1015,7 +1018,8 @@
       "description": "Used to track visitors across websites."
     },
     "save": "Save preferences",
-    "saved": "Preferences saved!"
+    "saved": "Your preference has been saved.",
+    "saveFailed": "Your browser could not save your preference."
   },
   "faq": {
     "title": "Frequently Asked Questions",
@@ -1336,7 +1340,7 @@
   },
   "lodging": {
     "title": "Lodging Guide: Stay Close, or Stay Convenient",
-    "subtitle": "Yangyang is a small East Coast city where 'sea, mountains, and fishing villages' coexist. We don't recommend specific hotels but help you parse two lodging patterns to choose what fits.",
+    "subtitle": "Yangyang is a small East Coast city where 'sea, mountains, and fishing villages' coexist. Compare two lodging areas and use the optional stay lookup if it suits your plans.",
     "scenarioTitle": "Two choices, how to choose",
     "options": [
       {

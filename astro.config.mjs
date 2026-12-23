@@ -10,7 +10,7 @@ export default defineConfig({
   site: 'https://hyuhyuam.com',
   trailingSlash: 'always',
   // 内容页面继续以静态方式产出（首屏速度与抓取友好），
-  // 仅 /api/weather 通过 prerender = false 走 Workers 按需渲染。
+  // 已停用的天气与潮汐接口通过 Workers 返回 410。
   output: 'static',
   adapter: cloudflare(),
   i18n: {
@@ -29,7 +29,7 @@ export default defineConfig({
       // 已设 noindex 的页面（法律页与根跳转页）不应出现在站点地图中
       filter: (page) =>
         page !== 'https://hyuhyuam.com/' &&
-        !/\/(privacy-policy|terms-of-service|cookie-settings)\/?$/.test(page),
+        !/\/(privacy-policy|terms-of-service|cookie-settings|analytics-frame)\/?$/.test(page),
     }),
   ],
   vite: {

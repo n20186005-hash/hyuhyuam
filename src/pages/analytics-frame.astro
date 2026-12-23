@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Analytics</title>
+  </head>
+  <body>
+    <script is:inline>
+      (() => {
+        if (window.parent === window || window.parent !== window.top) return;
+        const origin = window.location.origin;
+        const key = 'hyuhyuam-analytics-consent';
+        const id = 'G-HXM22WWPKP';
+        const disabled = 'ga-disable-' + id;
+        let started = false;
+        window[disabled] = true;
+
+        function consentGranted() {
+          try {
+            return localStorage.getItem(key) === 'granted';
+          } catch {
+            return false;
+          }
+        }
+
+        function referrerOrigin(value) {
+          try {
+            const referrer = new URL(value);
+            return ['http:', 'https:'].includes(referrer.protocol) ? referrer.origin + '/' : '';
+          } catch {
+            return '';
+          }
+        }
+
+        function disable() {
+          window[disabled] = true;
+        }
+
+        window.addEventListener('storage', (event) => {
+          if ((event.key === key || event.key === null) && !consentGranted()) disable();
+        });
+        window.addEventListener('pagehide', disable);
+        window.addEventListener('message', (event) => {
+          if (started || event.origin !== origin || event.source !== window.parent ||
+              event.data?.type !== 'hyuhyuam:analytics-start' || !consentGranted()) return;
+
+          const page = window.parent;
+          const view = {
+            page_location: page.location.origin + page.location.pathname,
+            page_title: page.document.title,
+            page_referrer: referrerOrigin(page.document.referrer),
+          };
+          started = true;
+          window[disabled] = false;
+          window.dataLayer = window.dataLayer || [];
+          function gtag() { window.dataLayer.push(arguments); }
+
+          const ads = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
+          gtag('consent', 'default', { ...ads, analytics_storage: 'denied' });
+          gtag('consent', 'update', { ...ads, analytics_storage: 'granted' });
+          gtag('js', new Date());
+          gtag('config', id, {
+            ...view,
+            send_page_view: false,
+            allow_google_signals: false,
+            allow_ad_personalization_signals: false,
+          });
+          if (event.data.recordPage === true) gtag('event', 'page_view', { ...view, send_to: id });
+
+          const loader = document.createElement('script');
+          loader.async = true;
+          loader.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+          document.head.append(loader);
+        });
+        window.parent.postMessage('hyuhyuam:analytics-ready', origin);
+      })();
+    </script>
+  </body>
+</html>
